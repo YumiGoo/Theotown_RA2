@@ -1,0 +1,54 @@
+[
+  {
+    "id": "$ra2.ya.pwr_idle.anim",
+    "type": "animation",
+    "width": 2,
+    "height": 2,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "YAPWR_IDLE_bmp_000000.png"},
+      {"bmp": "YAPWR_IDLE_bmp_000001.png"},
+      {"bmp": "YAPWR_IDLE_bmp_000002.png"},
+      {"bmp": "YAPWR_IDLE_bmp_000003.png"},
+      {"bmp": "YAPWR_IDLE_bmp_000004.png"}
+    ]
+  },
+  {
+    "id": "$ra2.ya.pwr_idle.anim.winter",
+    "type": "animation",
+    "width": 2,
+    "height": 2,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "YAPWR_IDLE_w_bmp_000000.png"},
+      {"bmp": "YAPWR_IDLE_w_bmp_000001.png"},
+      {"bmp": "YAPWR_IDLE_w_bmp_000002.png"},
+      {"bmp": "YAPWR_IDLE_w_bmp_000003.png"},
+      {"bmp": "YAPWR_IDLE_w_bmp_000004.png"}
+    ]
+  },
+  {
+    "id": "$ra2.ya.pwr_idle",
+    "author": "Westwood",
+    "title": "Bio Reactor (Empty)[zh]生化反应炉（空载）",
+    "text": "Bio Reactor waiting for volunteers.[zh]生化反应炉，快抓几个新兵蛋子进去猛蹬。",
+    "type": "decoration",
+    "category": "$ra2.ya.main.cat",
+    "ordinal": 30,
+    "width": 2,
+    "height": 2,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "dummy.png"}
+    ],
+    "preview frames": [
+      {"bmp": "YAPWR_IDLE_bmp_000000.png"}
+    ],
+    "animation": [
+      {"id": "$ra2.ya.pwr_idle.anim", "x": 0, "y": -52},
+      {"id": "$ra2.ya.pwr_idle.anim.winter", "in winter": true, "x": 0, "y": -52}
+    ]
+  }
+]

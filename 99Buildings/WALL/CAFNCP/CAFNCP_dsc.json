@@ -1,0 +1,155 @@
+[
+  {
+    "id": "$ra2.wall.cafncp",
+    "author": "Westwood",
+    "title": "Prison Camp Fence[zh]铁丝网",
+    "text": "High barbed-wire security fence.[zh]高耸的带刺铁丝网围栏，军事基地与战俘营隔离区标配。",
+    "type": "decoration",
+    "category": "$ra2.wall.cat",
+    "ordinal": 70,
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frame alignment": true,
+    "frames": [
+      {"bmp": "CAFNCP_conn_00.png"},
+      {"bmp": "CAFNCP_conn_02.png"},
+      {"bmp": "CAFNCP_conn_01.png"},
+      {"bmp": "CAFNCP_conn_03.png"},
+      {"bmp": "CAFNCP_conn_08.png"},
+      {"bmp": "CAFNCP_conn_10.png"},
+      {"bmp": "CAFNCP_conn_09.png"},
+      {"bmp": "CAFNCP_conn_11.png"},
+      {"bmp": "CAFNCP_conn_04.png"},
+      {"bmp": "CAFNCP_conn_06.png"},
+      {"bmp": "CAFNCP_conn_05.png"},
+      {"bmp": "CAFNCP_conn_07.png"},
+      {"bmp": "CAFNCP_conn_12.png"},
+      {"bmp": "CAFNCP_conn_14.png"},
+      {"bmp": "CAFNCP_conn_13.png"},
+      {"bmp": "CAFNCP_conn_15.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CAFNCP_w_conn_00.png"},
+      {"bmp": "CAFNCP_w_conn_02.png"},
+      {"bmp": "CAFNCP_w_conn_01.png"},
+      {"bmp": "CAFNCP_w_conn_03.png"},
+      {"bmp": "CAFNCP_w_conn_08.png"},
+      {"bmp": "CAFNCP_w_conn_10.png"},
+      {"bmp": "CAFNCP_w_conn_09.png"},
+      {"bmp": "CAFNCP_w_conn_11.png"},
+      {"bmp": "CAFNCP_w_conn_04.png"},
+      {"bmp": "CAFNCP_w_conn_06.png"},
+      {"bmp": "CAFNCP_w_conn_05.png"},
+      {"bmp": "CAFNCP_w_conn_07.png"},
+      {"bmp": "CAFNCP_w_conn_12.png"},
+      {"bmp": "CAFNCP_w_conn_14.png"},
+      {"bmp": "CAFNCP_w_conn_13.png"},
+      {"bmp": "CAFNCP_w_conn_15.png"}
+    ],
+    "preview frames": [{"bmp": "CAFNCP_conn_05.png"}]
+  },
+  {
+    "id": "$ra2.wall.cafncp.post",
+    "author": "Westwood",
+    "title": "Prison Fence Post[zh]铁丝网·单柱",
+    "text": "Single decorative wall pillar.[zh]单独铁丝网立柱，方便造景。",
+    "type": "decoration",
+    "category": "$ra2.wall.man.cat",
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frames": [{"bmp": "CAFNCP_conn_00.png"}],
+    "frames winter": [{"bmp": "CAFNCP_w_conn_00.png"}]
+  },
+  {
+    "id": "$ra2.wall.cafncp.line",
+    "author": "Westwood",
+    "title": "Prison Fence Straight[zh]铁丝网·直段",
+    "text": "Straight wall segments (2 directions).[zh]铁丝网直段（2向可选），不自动拼接，方便造景。",
+    "type": "decoration",
+    "category": "$ra2.wall.man.cat",
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "CAFNCP_conn_05.png"},
+      {"bmp": "CAFNCP_conn_10.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CAFNCP_w_conn_05.png"},
+      {"bmp": "CAFNCP_w_conn_10.png"}
+    ]
+  },
+  {
+    "id": "$ra2.wall.cafncp.end",
+    "author": "Westwood",
+    "title": "Prison Fence End[zh]铁丝网·端头",
+    "text": "Wall end caps (4 directions).[zh]铁丝网端头（4向可选），方便造景。",
+    "type": "decoration",
+    "category": "$ra2.wall.man.cat",
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "CAFNCP_conn_01.png"},
+      {"bmp": "CAFNCP_conn_02.png"},
+      {"bmp": "CAFNCP_conn_04.png"},
+      {"bmp": "CAFNCP_conn_08.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CAFNCP_w_conn_01.png"},
+      {"bmp": "CAFNCP_w_conn_02.png"},
+      {"bmp": "CAFNCP_w_conn_04.png"},
+      {"bmp": "CAFNCP_w_conn_08.png"}
+    ]
+  },
+  {
+    "id": "$ra2.wall.cafncp.corner",
+    "author": "Westwood",
+    "title": "Prison Fence Corner[zh]铁丝网·转角",
+    "text": "Wall corners (4 directions).[zh]铁丝网转角（4向可选），方便造景。",
+    "type": "decoration",
+    "category": "$ra2.wall.man.cat",
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "CAFNCP_conn_03.png"},
+      {"bmp": "CAFNCP_conn_06.png"},
+      {"bmp": "CAFNCP_conn_09.png"},
+      {"bmp": "CAFNCP_conn_12.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CAFNCP_w_conn_03.png"},
+      {"bmp": "CAFNCP_w_conn_06.png"},
+      {"bmp": "CAFNCP_w_conn_09.png"},
+      {"bmp": "CAFNCP_w_conn_12.png"}
+    ]
+  },
+  {
+    "id": "$ra2.wall.cafncp.junction",
+    "author": "Westwood",
+    "title": "Prison Fence Junction[zh]铁丝网·T字/十字",
+    "text": "T-junctions and 4-way cross wall pieces.[zh]铁丝网T字口与十字口（5种可选），方便造景。",
+    "type": "decoration",
+    "category": "$ra2.wall.man.cat",
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "CAFNCP_conn_07.png"},
+      {"bmp": "CAFNCP_conn_11.png"},
+      {"bmp": "CAFNCP_conn_13.png"},
+      {"bmp": "CAFNCP_conn_14.png"},
+      {"bmp": "CAFNCP_conn_15.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CAFNCP_w_conn_07.png"},
+      {"bmp": "CAFNCP_w_conn_11.png"},
+      {"bmp": "CAFNCP_w_conn_13.png"},
+      {"bmp": "CAFNCP_w_conn_14.png"},
+      {"bmp": "CAFNCP_w_conn_15.png"}
+    ]
+  }
+]

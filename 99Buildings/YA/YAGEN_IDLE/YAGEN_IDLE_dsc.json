@@ -1,0 +1,20 @@
+[
+  {
+    "id": "$ra2.ya.gen_idle",
+    "author": "Westwood",
+    "title": "Genetic Mutator (Idle)[zh]基因突变器（待机）",
+    "text": "Genetic Mutator charging.[zh]基因突变器，还没充好电，奴隶们暂时还能继续挖矿。",
+    "type": "decoration",
+    "category": "$ra2.ya.supp.cat",
+    "ordinal": 60,
+    "width": 3,
+    "height": 3,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "YAGEN_IDLE_bmp.png"}
+    ],
+    "frames winter": [
+      {"bmp": "YAGEN_IDLE_w_bmp.png"}
+    ]
+  }
+]

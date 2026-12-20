@@ -1,0 +1,27 @@
+[
+  {
+    "id": "$ra2.land.cacolo01",
+    "author": "Westwood",
+    "title": "Air Force Academy Chapel[zh]美国空军学院礼拜堂",
+    "text": "US Air Force Academy Chapel in Colorado Springs.[zh]科罗拉多州美国空军学院礼拜堂，十七座银灰尖塔，盟军火箭飞行兵的摇篮。",
+    "type": "decoration",
+    "category": "$ra2.land.cat",
+    "ordinal": 160,
+    "width": 5,
+    "height": 3,
+    "draw ground": true,
+    "rotation aware": true,
+    "frames": [
+      {"bmp": "CACOLO01_bmp.png"},
+      {"bmp": "CACOLO01_bmp_mir.png"},
+      {"bmp": "CACOLO01_bmp.png"},
+      {"bmp": "CACOLO01_bmp_mir.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CACOLO01_w_bmp.png"},
+      {"bmp": "CACOLO01_w_bmp_mir.png"},
+      {"bmp": "CACOLO01_w_bmp.png"},
+      {"bmp": "CACOLO01_w_bmp_mir.png"}
+    ]
+  }
+]

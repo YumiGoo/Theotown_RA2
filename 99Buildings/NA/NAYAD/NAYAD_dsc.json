@@ -1,0 +1,76 @@
+[
+  {
+    "id": "$ra2.na.yad.anim",
+    "type": "animation",
+    "width": 4,
+    "height": 4,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "NAYAD_bmp_000000.png"},
+      {"bmp": "NAYAD_bmp_000001.png"},
+      {"bmp": "NAYAD_bmp_000002.png"},
+      {"bmp": "NAYAD_bmp_000003.png"},
+      {"bmp": "NAYAD_bmp_000004.png"},
+      {"bmp": "NAYAD_bmp_000005.png"},
+      {"bmp": "NAYAD_bmp_000006.png"},
+      {"bmp": "NAYAD_bmp_000007.png"},
+      {"bmp": "NAYAD_bmp_000008.png"},
+      {"bmp": "NAYAD_bmp_000009.png"},
+      {"bmp": "NAYAD_bmp_000010.png"},
+      {"bmp": "NAYAD_bmp_000011.png"},
+      {"bmp": "NAYAD_bmp_000012.png"},
+      {"bmp": "NAYAD_bmp_000013.png"},
+      {"bmp": "NAYAD_bmp_000014.png"}
+    ]
+  },
+  {
+    "id": "$ra2.na.yad.anim.winter",
+    "type": "animation",
+    "width": 4,
+    "height": 4,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "NAYAD_w_bmp_000000.png"},
+      {"bmp": "NAYAD_w_bmp_000001.png"},
+      {"bmp": "NAYAD_w_bmp_000002.png"},
+      {"bmp": "NAYAD_w_bmp_000003.png"},
+      {"bmp": "NAYAD_w_bmp_000004.png"},
+      {"bmp": "NAYAD_w_bmp_000005.png"},
+      {"bmp": "NAYAD_w_bmp_000006.png"},
+      {"bmp": "NAYAD_w_bmp_000007.png"},
+      {"bmp": "NAYAD_w_bmp_000008.png"},
+      {"bmp": "NAYAD_w_bmp_000009.png"},
+      {"bmp": "NAYAD_w_bmp_000010.png"},
+      {"bmp": "NAYAD_w_bmp_000011.png"},
+      {"bmp": "NAYAD_w_bmp_000012.png"},
+      {"bmp": "NAYAD_w_bmp_000013.png"},
+      {"bmp": "NAYAD_w_bmp_000014.png"}
+    ]
+  },
+  {
+    "id": "$ra2.na.yad",
+    "author": "Westwood",
+    "title": "Soviet Naval Shipyard[zh]苏军船坞",
+    "text": "Soviet Naval Shipyard. Produces submarines and dreadnoughts.[zh]苏军船坞，建造台风潜艇与无畏级战舰。",
+    "type": "decoration",
+    "category": "$ra2.na.main.cat",
+    "ordinal": 70,
+    "width": 4,
+    "height": 4,
+    "needs land": false,
+    "needs water": true,
+    "draw ground": false,
+    "frames": [
+      {"bmp": "dummy.png"}
+    ],
+    "preview frames": [
+      {"bmp": "NAYAD_bmp_000000.png"}
+    ],
+    "animation": [
+      {"id": "$ra2.na.yad.anim", "x": 0, "y": -82},
+      {"id": "$ra2.na.yad.anim.winter", "in winter": true, "x": 0, "y": -82}
+    ]
+  }
+]

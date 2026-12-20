@@ -1,0 +1,30 @@
+[
+  {
+    "id": "$ra2.ore.gemore",
+    "author": "Westwood",
+    "title": "Gems[zh]宝石矿",
+    "text": "High-value gem deposit.[zh]高价值彩色宝石矿，一车顶两车，为了它能打成绞肉机。",
+    "type": "tree",
+    "category": "$ra2.ore.cat",
+    "ordinal": 20,
+    "price": 10,
+    "influence nature": 0,
+    "frames per tree": 1,
+    "frames": [
+      {"bmp": "GEMORE_rot_0.png"},
+      {"bmp": "GEMORE_rot_1.png"},
+      {"bmp": "GEMORE_rot_2.png"},
+      {"bmp": "GEMORE_rot_3.png"},
+      {"bmp": "GEMORE_rot_4.png"},
+      {"bmp": "GEMORE_rot_5.png"}
+    ],
+    "frames winter": [
+      {"bmp": "GEMORE_w_rot_0.png"},
+      {"bmp": "GEMORE_w_rot_1.png"},
+      {"bmp": "GEMORE_w_rot_2.png"},
+      {"bmp": "GEMORE_w_rot_3.png"},
+      {"bmp": "GEMORE_w_rot_4.png"},
+      {"bmp": "GEMORE_w_rot_5.png"}
+    ]
+  }
+]

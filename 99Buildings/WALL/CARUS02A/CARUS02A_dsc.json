@@ -1,0 +1,20 @@
+[
+  {
+    "id": "$ra2.wall.carus02a",
+    "author": "Westwood",
+    "title": "Kremlin Large Tower[zh]克里姆林宫大角楼",
+    "text": "Garrisonable large Kremlin corner tower.[zh]克里姆林宫大角楼，莫斯科战役里往里塞动员兵的绝佳制高点。",
+    "type": "decoration",
+    "category": "$ra2.wall.cat",
+    "ordinal": 40,
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "CARUS02A_bmp.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CARUS02A_w_bmp.png"}
+    ]
+  }
+]

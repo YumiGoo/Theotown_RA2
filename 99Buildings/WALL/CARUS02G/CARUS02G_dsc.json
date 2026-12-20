@@ -1,0 +1,20 @@
+[
+  {
+    "id": "$ra2.wall.carus02g",
+    "author": "Westwood",
+    "title": "Kremlin Clock Tower[zh]克里姆林宫钟楼",
+    "text": "Spasskaya Clock Tower of the Kremlin.[zh]斯帕斯克钟楼，克里姆林宫正门C位担当，敲钟啦！",
+    "type": "decoration",
+    "category": "$ra2.wall.cat",
+    "ordinal": 60,
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "CARUS02G_bmp.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CARUS02G_w_bmp.png"}
+    ]
+  }
+]

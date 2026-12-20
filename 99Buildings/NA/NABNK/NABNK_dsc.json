@@ -1,0 +1,22 @@
+[
+  {
+    "id": "$ra2.na.bnk",
+    "author": "Westwood",
+    "title": "Soviet Battle Bunker[zh]苏军碉堡",
+    "text": "Soviet Battle Bunker. Turns garrisoned infantry into a frenzy.[zh]苏军碉堡，可令进驻的步兵疯狂屠戮。",
+    "type": "decoration",
+    "category": "$ra2.na.supp.cat",
+    "ordinal": 30,
+    "width": 2,
+    "height": 2,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "NABNK_rot_0.png"},
+      {"bmp": "NABNK_rot_1.png"}
+    ],
+    "frames winter": [
+      {"bmp": "NABNK_w_rot_0.png"},
+      {"bmp": "NABNK_w_rot_1.png"}
+    ]
+  }
+]

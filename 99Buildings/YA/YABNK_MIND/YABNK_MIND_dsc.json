@@ -1,0 +1,26 @@
+[
+  {
+    "id": "$ra2.ya.bnk_mind",
+    "author": "Westwood",
+    "title": "Tank Bunker (Mastermind)[zh]坦克碉堡·精神控制车",
+    "text": "Shouldn't fit in here, yet here I am.[zh]原本不应该进得来，但是现在我进来了你得叫我什么？",
+    "type": "decoration",
+    "category": "$ra2.ya.tbnk.cat",
+    "ordinal": 50,
+    "width": 2,
+    "height": 2,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "YABNK_MIND_rot_0.png"},
+      {"bmp": "YABNK_MIND_rot_1.png"},
+      {"bmp": "YABNK_MIND_rot_2.png"},
+      {"bmp": "YABNK_MIND_rot_3.png"}
+    ],
+    "frames winter": [
+      {"bmp": "YABNK_MIND_rot_0.png"},
+      {"bmp": "YABNK_MIND_rot_1.png"},
+      {"bmp": "YABNK_MIND_rot_2.png"},
+      {"bmp": "YABNK_MIND_rot_3.png"}
+    ]
+  }
+]

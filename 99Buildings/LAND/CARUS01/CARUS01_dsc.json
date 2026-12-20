@@ -1,0 +1,20 @@
+[
+  {
+    "id": "$ra2.land.carus01",
+    "author": "Westwood",
+    "title": "St. Basil's Cathedral[zh]圣瓦西里大教堂",
+    "text": "St. Basil's Cathedral on Red Square.[zh]莫斯科红场圣瓦西里大教堂，标志性彩色洋葱头穹顶。",
+    "type": "decoration",
+    "category": "$ra2.land.cat",
+    "ordinal": 380,
+    "width": 4,
+    "height": 4,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "CARUS01_bmp.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CARUS01_w_bmp.png"}
+    ]
+  }
+]

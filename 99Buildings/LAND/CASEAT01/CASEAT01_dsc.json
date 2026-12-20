@@ -1,0 +1,20 @@
+[
+  {
+    "id": "$ra2.land.caseat01",
+    "author": "Westwood",
+    "title": "Seattle Space Needle[zh]西雅图太空针塔",
+    "text": "Seattle Space Needle.[zh]西雅图太空针塔，小心别被核弹顺手带走。",
+    "type": "decoration",
+    "category": "$ra2.land.cat",
+    "ordinal": 170,
+    "width": 2,
+    "height": 2,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "CASEAT01_bmp.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CASEAT01_w_bmp.png"}
+    ]
+  }
+]

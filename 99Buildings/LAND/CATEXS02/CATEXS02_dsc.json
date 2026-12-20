@@ -1,0 +1,20 @@
+[
+  {
+    "id": "$ra2.land.catexs02",
+    "author": "Westwood",
+    "title": "The Alamo[zh]阿拉莫要塞",
+    "text": "Isn't this the Poplar Cabin?[zh]这不是白杨木屋？",
+    "type": "decoration",
+    "category": "$ra2.land.cat",
+    "ordinal": 150,
+    "width": 4,
+    "height": 4,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "CATEXS02_bmp.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CATEXS02_w_bmp.png"}
+    ]
+  }
+]

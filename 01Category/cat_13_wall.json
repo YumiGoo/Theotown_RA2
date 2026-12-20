@@ -1,0 +1,11 @@
+[
+  {
+    "id": "$ra2.wall.cat",
+    "type": "category",
+    "category": "$ra2.cat",
+    "ordinal": 9,
+    "frames": [{"bmp": "WALL.png"}],
+    "title": "Walls & Fences[zh]围墙",
+    "text": "Sandbags, Kremlin walls & towers, fences, and anti-tank barricades.[zh]沙袋、克里姆林宫围墙与角楼钟楼、铁丝网、栅栏及反坦克拒马。"
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "$ra2.na.psb.anim",
+    "type": "animation",
+    "width": 2,
+    "height": 2,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "NAPSB_bmp_000000.png"},
+      {"bmp": "NAPSB_bmp_000001.png"},
+      {"bmp": "NAPSB_bmp_000002.png"},
+      {"bmp": "NAPSB_bmp_000003.png"},
+      {"bmp": "NAPSB_bmp_000004.png"},
+      {"bmp": "NAPSB_bmp_000005.png"},
+      {"bmp": "NAPSB_bmp_000006.png"},
+      {"bmp": "NAPSB_bmp_000007.png"},
+      {"bmp": "NAPSB_bmp_000008.png"},
+      {"bmp": "NAPSB_bmp_000009.png"},
+      {"bmp": "NAPSB_bmp_000010.png"},
+      {"bmp": "NAPSB_bmp_000011.png"},
+      {"bmp": "NAPSB_bmp_000012.png"},
+      {"bmp": "NAPSB_bmp_000013.png"}
+    ]
+  },
+  {
+    "id": "$ra2.na.psb.anim.winter",
+    "type": "animation",
+    "width": 2,
+    "height": 2,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "NAPSB_w_bmp_000000.png"},
+      {"bmp": "NAPSB_w_bmp_000001.png"},
+      {"bmp": "NAPSB_w_bmp_000002.png"},
+      {"bmp": "NAPSB_w_bmp_000003.png"},
+      {"bmp": "NAPSB_w_bmp_000004.png"},
+      {"bmp": "NAPSB_w_bmp_000005.png"},
+      {"bmp": "NAPSB_w_bmp_000006.png"},
+      {"bmp": "NAPSB_w_bmp_000007.png"},
+      {"bmp": "NAPSB_w_bmp_000008.png"},
+      {"bmp": "NAPSB_w_bmp_000009.png"},
+      {"bmp": "NAPSB_w_bmp_000010.png"},
+      {"bmp": "NAPSB_w_bmp_000011.png"},
+      {"bmp": "NAPSB_w_bmp_000012.png"},
+      {"bmp": "NAPSB_w_bmp_000013.png"}
+    ]
+  },
+  {
+    "id": "$ra2.na.psb",
+    "author": "Westwood",
+    "title": "Psychic Beacon[zh]心灵信标",
+    "text": "Psychic Beacon. Area paint brush.[zh]心灵信标，范围刷漆工具。",
+    "type": "decoration",
+    "category": "$ra2.na.supp.cat",
+    "ordinal": 110,
+    "width": 2,
+    "height": 2,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "dummy.png"}
+    ],
+    "preview frames": [
+      {"bmp": "NAPSB_bmp_000000.png"}
+    ],
+    "animation": [
+      {"id": "$ra2.na.psb.anim", "x": 0, "y": -75},
+      {"id": "$ra2.na.psb.anim.winter", "in winter": true, "x": 0, "y": -75}
+    ]
+  }
+]

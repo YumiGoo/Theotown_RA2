@@ -1,0 +1,11 @@
+[
+  {
+    "id": "$ra2.ore.cat",
+    "type": "category",
+    "category": "$ra2.cat",
+    "ordinal": 8,
+    "frames": [{"bmp": "ORE.png"}],
+    "title": "Ores & Mines[zh]矿物",
+    "text": "Gold ore, gems, and ore drills.[zh]金矿、宝石矿与矿井。"
+  }
+]

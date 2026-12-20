@@ -1,0 +1,11 @@
+[
+  {
+    "id": "$ra2.ya.wall.cat",
+    "type": "category",
+    "category": "$ra2.ya.supp.cat",
+    "ordinal": 1,
+    "frames": [{"bmp": "YR_WALL.png"}],
+    "title": "Yuri Walls[zh]尤里围墙",
+    "text": "Yuri decorative wall segments.[zh]尤里单段造景围墙。"
+  }
+]

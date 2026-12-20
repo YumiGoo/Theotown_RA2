@@ -1,0 +1,26 @@
+[
+  {
+    "id": "$ra2.ya.bnk_fv_mg",
+    "author": "Westwood",
+    "title": "Tank Bunker (IFV - MG)[zh]坦克碉堡·多功能步兵车（步兵）",
+    "text": "IFV in a bunker.[zh]里面到底塞了狙击手还是谭雅，拆开才知道。",
+    "type": "decoration",
+    "category": "$ra2.ya.tbnk.cat",
+    "ordinal": 150,
+    "width": 2,
+    "height": 2,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "YABNK_FV_MG_rot_0.png"},
+      {"bmp": "YABNK_FV_MG_rot_1.png"},
+      {"bmp": "YABNK_FV_MG_rot_2.png"},
+      {"bmp": "YABNK_FV_MG_rot_3.png"}
+    ],
+    "frames winter": [
+      {"bmp": "YABNK_FV_MG_rot_0.png"},
+      {"bmp": "YABNK_FV_MG_rot_1.png"},
+      {"bmp": "YABNK_FV_MG_rot_2.png"},
+      {"bmp": "YABNK_FV_MG_rot_3.png"}
+    ]
+  }
+]

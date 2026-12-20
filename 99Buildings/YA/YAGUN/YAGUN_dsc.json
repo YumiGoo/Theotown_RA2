@@ -1,0 +1,34 @@
+[
+  {
+    "id": "$ra2.ya.gun",
+    "author": "Westwood",
+    "title": "Gatling Cannon[zh]盖特机炮",
+    "text": "Yuri Gatling Cannon. Let the bullets fly![zh]尤里盖特机炮，哒  哒  哒  哒  哒 哒 哒 哒 哒 哒 哒哒哒哒哒哒哒哒哒哒哒哒哒哒！",
+    "type": "decoration",
+    "category": "$ra2.ya.supp.cat",
+    "ordinal": 20,
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "YAGUN_rot_0.png"},
+      {"bmp": "YAGUN_rot_1.png"},
+      {"bmp": "YAGUN_rot_2.png"},
+      {"bmp": "YAGUN_rot_3.png"},
+      {"bmp": "YAGUN_rot_4.png"},
+      {"bmp": "YAGUN_rot_5.png"},
+      {"bmp": "YAGUN_rot_6.png"},
+      {"bmp": "YAGUN_rot_7.png"}
+    ],
+    "frames winter": [
+      {"bmp": "YAGUN_rot_0.png"},
+      {"bmp": "YAGUN_rot_1.png"},
+      {"bmp": "YAGUN_rot_2.png"},
+      {"bmp": "YAGUN_rot_3.png"},
+      {"bmp": "YAGUN_rot_4.png"},
+      {"bmp": "YAGUN_rot_5.png"},
+      {"bmp": "YAGUN_rot_6.png"},
+      {"bmp": "YAGUN_rot_7.png"}
+    ]
+  }
+]

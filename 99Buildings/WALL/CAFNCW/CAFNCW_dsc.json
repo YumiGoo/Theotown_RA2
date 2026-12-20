@@ -1,0 +1,155 @@
+[
+  {
+    "id": "$ra2.wall.cafncw",
+    "author": "Westwood",
+    "title": "White Picket Fence[zh]白色木栅栏",
+    "text": "Suburban white wooden picket fence.[zh]美式郊区白色木栅栏，看着很和平，直到基洛夫飞过来。",
+    "type": "decoration",
+    "category": "$ra2.wall.cat",
+    "ordinal": 90,
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frame alignment": true,
+    "frames": [
+      {"bmp": "CAFNCW_conn_00.png"},
+      {"bmp": "CAFNCW_conn_02.png"},
+      {"bmp": "CAFNCW_conn_01.png"},
+      {"bmp": "CAFNCW_conn_03.png"},
+      {"bmp": "CAFNCW_conn_08.png"},
+      {"bmp": "CAFNCW_conn_10.png"},
+      {"bmp": "CAFNCW_conn_09.png"},
+      {"bmp": "CAFNCW_conn_11.png"},
+      {"bmp": "CAFNCW_conn_04.png"},
+      {"bmp": "CAFNCW_conn_06.png"},
+      {"bmp": "CAFNCW_conn_05.png"},
+      {"bmp": "CAFNCW_conn_07.png"},
+      {"bmp": "CAFNCW_conn_12.png"},
+      {"bmp": "CAFNCW_conn_14.png"},
+      {"bmp": "CAFNCW_conn_13.png"},
+      {"bmp": "CAFNCW_conn_15.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CAFNCW_w_conn_00.png"},
+      {"bmp": "CAFNCW_w_conn_02.png"},
+      {"bmp": "CAFNCW_w_conn_01.png"},
+      {"bmp": "CAFNCW_w_conn_03.png"},
+      {"bmp": "CAFNCW_w_conn_08.png"},
+      {"bmp": "CAFNCW_w_conn_10.png"},
+      {"bmp": "CAFNCW_w_conn_09.png"},
+      {"bmp": "CAFNCW_w_conn_11.png"},
+      {"bmp": "CAFNCW_w_conn_04.png"},
+      {"bmp": "CAFNCW_w_conn_06.png"},
+      {"bmp": "CAFNCW_w_conn_05.png"},
+      {"bmp": "CAFNCW_w_conn_07.png"},
+      {"bmp": "CAFNCW_w_conn_12.png"},
+      {"bmp": "CAFNCW_w_conn_14.png"},
+      {"bmp": "CAFNCW_w_conn_13.png"},
+      {"bmp": "CAFNCW_w_conn_15.png"}
+    ],
+    "preview frames": [{"bmp": "CAFNCW_conn_05.png"}]
+  },
+  {
+    "id": "$ra2.wall.cafncw.post",
+    "author": "Westwood",
+    "title": "White Fence Post[zh]白色木栅栏·单柱",
+    "text": "Single decorative wall pillar.[zh]单独白色木栅栏立柱，方便造景。",
+    "type": "decoration",
+    "category": "$ra2.wall.man.cat",
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frames": [{"bmp": "CAFNCW_conn_00.png"}],
+    "frames winter": [{"bmp": "CAFNCW_w_conn_00.png"}]
+  },
+  {
+    "id": "$ra2.wall.cafncw.line",
+    "author": "Westwood",
+    "title": "White Fence Straight[zh]白色木栅栏·直段",
+    "text": "Straight wall segments (2 directions).[zh]白色木栅栏直段（2向可选），不自动拼接，方便造景。",
+    "type": "decoration",
+    "category": "$ra2.wall.man.cat",
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "CAFNCW_conn_05.png"},
+      {"bmp": "CAFNCW_conn_10.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CAFNCW_w_conn_05.png"},
+      {"bmp": "CAFNCW_w_conn_10.png"}
+    ]
+  },
+  {
+    "id": "$ra2.wall.cafncw.end",
+    "author": "Westwood",
+    "title": "White Fence End[zh]白色木栅栏·端头",
+    "text": "Wall end caps (4 directions).[zh]白色木栅栏端头（4向可选），方便造景。",
+    "type": "decoration",
+    "category": "$ra2.wall.man.cat",
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "CAFNCW_conn_01.png"},
+      {"bmp": "CAFNCW_conn_02.png"},
+      {"bmp": "CAFNCW_conn_04.png"},
+      {"bmp": "CAFNCW_conn_08.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CAFNCW_w_conn_01.png"},
+      {"bmp": "CAFNCW_w_conn_02.png"},
+      {"bmp": "CAFNCW_w_conn_04.png"},
+      {"bmp": "CAFNCW_w_conn_08.png"}
+    ]
+  },
+  {
+    "id": "$ra2.wall.cafncw.corner",
+    "author": "Westwood",
+    "title": "White Fence Corner[zh]白色木栅栏·转角",
+    "text": "Wall corners (4 directions).[zh]白色木栅栏转角（4向可选），方便造景。",
+    "type": "decoration",
+    "category": "$ra2.wall.man.cat",
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "CAFNCW_conn_03.png"},
+      {"bmp": "CAFNCW_conn_06.png"},
+      {"bmp": "CAFNCW_conn_09.png"},
+      {"bmp": "CAFNCW_conn_12.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CAFNCW_w_conn_03.png"},
+      {"bmp": "CAFNCW_w_conn_06.png"},
+      {"bmp": "CAFNCW_w_conn_09.png"},
+      {"bmp": "CAFNCW_w_conn_12.png"}
+    ]
+  },
+  {
+    "id": "$ra2.wall.cafncw.junction",
+    "author": "Westwood",
+    "title": "White Fence Junction[zh]白色木栅栏·T字/十字",
+    "text": "T-junctions and 4-way cross wall pieces.[zh]白色木栅栏T字口与十字口（5种可选），方便造景。",
+    "type": "decoration",
+    "category": "$ra2.wall.man.cat",
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "CAFNCW_conn_07.png"},
+      {"bmp": "CAFNCW_conn_11.png"},
+      {"bmp": "CAFNCW_conn_13.png"},
+      {"bmp": "CAFNCW_conn_14.png"},
+      {"bmp": "CAFNCW_conn_15.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CAFNCW_w_conn_07.png"},
+      {"bmp": "CAFNCW_w_conn_11.png"},
+      {"bmp": "CAFNCW_w_conn_13.png"},
+      {"bmp": "CAFNCW_w_conn_14.png"},
+      {"bmp": "CAFNCW_w_conn_15.png"}
+    ]
+  }
+]

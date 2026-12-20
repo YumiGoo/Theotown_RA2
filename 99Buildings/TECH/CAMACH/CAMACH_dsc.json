@@ -1,0 +1,76 @@
+[
+  {
+    "id": "$ra2.tech.camach.anim",
+    "type": "animation",
+    "width": 3,
+    "height": 3,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "CAMACH_bmp_000000.png"},
+      {"bmp": "CAMACH_bmp_000001.png"},
+      {"bmp": "CAMACH_bmp_000002.png"},
+      {"bmp": "CAMACH_bmp_000003.png"},
+      {"bmp": "CAMACH_bmp_000004.png"},
+      {"bmp": "CAMACH_bmp_000005.png"},
+      {"bmp": "CAMACH_bmp_000006.png"},
+      {"bmp": "CAMACH_bmp_000007.png"},
+      {"bmp": "CAMACH_bmp_000008.png"},
+      {"bmp": "CAMACH_bmp_000009.png"},
+      {"bmp": "CAMACH_bmp_000010.png"},
+      {"bmp": "CAMACH_bmp_000011.png"},
+      {"bmp": "CAMACH_bmp_000012.png"},
+      {"bmp": "CAMACH_bmp_000013.png"},
+      {"bmp": "CAMACH_bmp_000014.png"},
+      {"bmp": "CAMACH_bmp_000015.png"}
+    ]
+  },
+  {
+    "id": "$ra2.tech.camach.anim.winter",
+    "type": "animation",
+    "width": 3,
+    "height": 3,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "CAMACH_bmp_000000.png"},
+      {"bmp": "CAMACH_bmp_000001.png"},
+      {"bmp": "CAMACH_bmp_000002.png"},
+      {"bmp": "CAMACH_bmp_000003.png"},
+      {"bmp": "CAMACH_bmp_000004.png"},
+      {"bmp": "CAMACH_bmp_000005.png"},
+      {"bmp": "CAMACH_bmp_000006.png"},
+      {"bmp": "CAMACH_bmp_000007.png"},
+      {"bmp": "CAMACH_bmp_000008.png"},
+      {"bmp": "CAMACH_bmp_000009.png"},
+      {"bmp": "CAMACH_bmp_000010.png"},
+      {"bmp": "CAMACH_bmp_000011.png"},
+      {"bmp": "CAMACH_bmp_000012.png"},
+      {"bmp": "CAMACH_bmp_000013.png"},
+      {"bmp": "CAMACH_bmp_000014.png"},
+      {"bmp": "CAMACH_bmp_000015.png"}
+    ]
+  },
+  {
+    "id": "$ra2.tech.camach",
+    "author": "Westwood",
+    "title": "Tech Machine Shop[zh]科技机器商店",
+    "text": "Tech Machine Shop. Auto-repairs all vehicles.[zh]科技机器商店，全图载具自动回血神器。",
+    "type": "decoration",
+    "category": "$ra2.tech.cat",
+    "ordinal": 40,
+    "width": 3,
+    "height": 3,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "dummy.png"}
+    ],
+    "preview frames": [
+      {"bmp": "CAMACH_bmp_000000.png"}
+    ],
+    "animation": [
+      {"id": "$ra2.tech.camach.anim", "x": 0, "y": -48},
+      {"id": "$ra2.tech.camach.anim.winter", "in winter": true, "x": 0, "y": -48}
+    ]
+  }
+]

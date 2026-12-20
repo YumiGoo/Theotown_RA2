@@ -1,0 +1,20 @@
+[
+  {
+    "id": "$ra2.land.calunr01",
+    "author": "Westwood",
+    "title": "Apollo Lunar Lander[zh]阿波罗登月舱",
+    "text": "One small step for an astronaut, one giant leap for the Soviets![zh]某宇航员的一小步，苏俄的一大步！",
+    "type": "decoration",
+    "category": "$ra2.land.cat",
+    "ordinal": 410,
+    "width": 2,
+    "height": 2,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "CALUNR01_bmp.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CALUNR01_w_bmp.png"}
+    ]
+  }
+]

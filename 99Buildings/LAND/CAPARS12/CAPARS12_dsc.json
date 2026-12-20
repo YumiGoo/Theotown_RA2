@@ -1,0 +1,27 @@
+[
+  {
+    "id": "$ra2.land.capars12",
+    "author": "Westwood",
+    "title": "Notre-Dame de Paris[zh]巴黎圣母院",
+    "text": "Notre-Dame Cathedral of Paris.[zh]巴黎圣母院，精美的哥特式双塔大教堂。",
+    "type": "decoration",
+    "category": "$ra2.land.cat",
+    "ordinal": 340,
+    "width": 3,
+    "height": 5,
+    "draw ground": true,
+    "rotation aware": true,
+    "frames": [
+      {"bmp": "CAPARS12_bmp.png"},
+      {"bmp": "CAPARS12_bmp_mir.png"},
+      {"bmp": "CAPARS12_bmp.png"},
+      {"bmp": "CAPARS12_bmp_mir.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CAPARS12_w_bmp.png"},
+      {"bmp": "CAPARS12_w_bmp_mir.png"},
+      {"bmp": "CAPARS12_w_bmp.png"},
+      {"bmp": "CAPARS12_w_bmp_mir.png"}
+    ]
+  }
+]

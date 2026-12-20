@@ -1,0 +1,66 @@
+[
+  {
+    "id": "$ra2.ya.grd.anim",
+    "type": "animation",
+    "width": 3,
+    "height": 3,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "YAGRD_bmp_000000.png"},
+      {"bmp": "YAGRD_bmp_000001.png"},
+      {"bmp": "YAGRD_bmp_000002.png"},
+      {"bmp": "YAGRD_bmp_000003.png"},
+      {"bmp": "YAGRD_bmp_000004.png"},
+      {"bmp": "YAGRD_bmp_000005.png"},
+      {"bmp": "YAGRD_bmp_000006.png"},
+      {"bmp": "YAGRD_bmp_000007.png"},
+      {"bmp": "YAGRD_bmp_000008.png"},
+      {"bmp": "YAGRD_bmp_000009.png"},
+      {"bmp": "YAGRD_bmp_000010.png"}
+    ]
+  },
+  {
+    "id": "$ra2.ya.grd.anim.winter",
+    "type": "animation",
+    "width": 3,
+    "height": 3,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "YAGRD_w_bmp_000000.png"},
+      {"bmp": "YAGRD_w_bmp_000001.png"},
+      {"bmp": "YAGRD_w_bmp_000002.png"},
+      {"bmp": "YAGRD_w_bmp_000003.png"},
+      {"bmp": "YAGRD_w_bmp_000004.png"},
+      {"bmp": "YAGRD_w_bmp_000005.png"},
+      {"bmp": "YAGRD_w_bmp_000006.png"},
+      {"bmp": "YAGRD_w_bmp_000007.png"},
+      {"bmp": "YAGRD_w_bmp_000008.png"},
+      {"bmp": "YAGRD_w_bmp_000009.png"},
+      {"bmp": "YAGRD_w_bmp_000010.png"}
+    ]
+  },
+  {
+    "id": "$ra2.ya.grd",
+    "author": "Westwood",
+    "title": "Grinder[zh]部队回收厂",
+    "text": "Grinder. Turns mind-controlled Apocalypses into cash.[zh]部队回收厂，什么都能往里塞，包括对面心控过来的天启。",
+    "type": "decoration",
+    "category": "$ra2.ya.main.cat",
+    "ordinal": 80,
+    "width": 3,
+    "height": 3,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "dummy.png"}
+    ],
+    "preview frames": [
+      {"bmp": "YAGRD_bmp_000000.png"}
+    ],
+    "animation": [
+      {"id": "$ra2.ya.grd.anim", "x": 0, "y": -50},
+      {"id": "$ra2.ya.grd.anim.winter", "in winter": true, "x": 0, "y": -50}
+    ]
+  }
+]

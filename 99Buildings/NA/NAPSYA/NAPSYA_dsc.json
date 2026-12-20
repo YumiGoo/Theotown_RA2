@@ -1,0 +1,72 @@
+[
+  {
+    "id": "$ra2.na.psya.anim",
+    "type": "animation",
+    "width": 4,
+    "height": 4,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "NAPSYA_bmp_000000.png"},
+      {"bmp": "NAPSYA_bmp_000001.png"},
+      {"bmp": "NAPSYA_bmp_000002.png"},
+      {"bmp": "NAPSYA_bmp_000003.png"},
+      {"bmp": "NAPSYA_bmp_000004.png"},
+      {"bmp": "NAPSYA_bmp_000005.png"},
+      {"bmp": "NAPSYA_bmp_000006.png"},
+      {"bmp": "NAPSYA_bmp_000007.png"},
+      {"bmp": "NAPSYA_bmp_000008.png"},
+      {"bmp": "NAPSYA_bmp_000009.png"},
+      {"bmp": "NAPSYA_bmp_000010.png"},
+      {"bmp": "NAPSYA_bmp_000011.png"},
+      {"bmp": "NAPSYA_bmp_000012.png"},
+      {"bmp": "NAPSYA_bmp_000013.png"}
+    ]
+  },
+  {
+    "id": "$ra2.na.psya.anim.winter",
+    "type": "animation",
+    "width": 4,
+    "height": 4,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "NAPSYA_bmp_000000.png"},
+      {"bmp": "NAPSYA_bmp_000001.png"},
+      {"bmp": "NAPSYA_bmp_000002.png"},
+      {"bmp": "NAPSYA_bmp_000003.png"},
+      {"bmp": "NAPSYA_bmp_000004.png"},
+      {"bmp": "NAPSYA_bmp_000005.png"},
+      {"bmp": "NAPSYA_bmp_000006.png"},
+      {"bmp": "NAPSYA_bmp_000007.png"},
+      {"bmp": "NAPSYA_bmp_000008.png"},
+      {"bmp": "NAPSYA_bmp_000009.png"},
+      {"bmp": "NAPSYA_bmp_000010.png"},
+      {"bmp": "NAPSYA_bmp_000011.png"},
+      {"bmp": "NAPSYA_bmp_000012.png"},
+      {"bmp": "NAPSYA_bmp_000013.png"}
+    ]
+  },
+  {
+    "id": "$ra2.na.psya",
+    "author": "Westwood",
+    "title": "Psychic Amplifier[zh]心灵增幅器",
+    "text": "Psychic Amplifier. Bucket fill tool.[zh]心灵增幅器，填色工具。",
+    "type": "decoration",
+    "category": "$ra2.na.supp.cat",
+    "ordinal": 120,
+    "width": 4,
+    "height": 4,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "dummy.png"}
+    ],
+    "preview frames": [
+      {"bmp": "NAPSYA_bmp_000000.png"}
+    ],
+    "animation": [
+      {"id": "$ra2.na.psya.anim", "x": 0, "y": -91},
+      {"id": "$ra2.na.psya.anim.winter", "in winter": true, "x": 0, "y": -91}
+    ]
+  }
+]

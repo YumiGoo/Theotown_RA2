@@ -1,0 +1,26 @@
+[
+  {
+    "id": "$ra2.ya.bnk_fv",
+    "author": "Westwood",
+    "title": "Tank Bunker (IFV)[zh]坦克碉堡·多功能步兵车",
+    "text": "Loaded a flex-mobile![zh]装了装逼车！",
+    "type": "decoration",
+    "category": "$ra2.ya.tbnk.cat",
+    "ordinal": 140,
+    "width": 2,
+    "height": 2,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "YABNK_FV_rot_0.png"},
+      {"bmp": "YABNK_FV_rot_1.png"},
+      {"bmp": "YABNK_FV_rot_2.png"},
+      {"bmp": "YABNK_FV_rot_3.png"}
+    ],
+    "frames winter": [
+      {"bmp": "YABNK_FV_rot_0.png"},
+      {"bmp": "YABNK_FV_rot_1.png"},
+      {"bmp": "YABNK_FV_rot_2.png"},
+      {"bmp": "YABNK_FV_rot_3.png"}
+    ]
+  }
+]

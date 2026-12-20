@@ -1,0 +1,27 @@
+[
+  {
+    "id": "$ra2.land.cala13",
+    "author": "Westwood",
+    "title": "Hollywood Sign (WOOD)[zh]好莱坞标志（右·WOOD）",
+    "text": "WOOD[zh]坞",
+    "type": "decoration",
+    "category": "$ra2.land.cat",
+    "ordinal": 230,
+    "width": 3,
+    "height": 2,
+    "draw ground": true,
+    "rotation aware": true,
+    "frames": [
+      {"bmp": "CALA13_bmp.png"},
+      {"bmp": "CALA13_bmp_mir.png"},
+      {"bmp": "CALA13_bmp.png"},
+      {"bmp": "CALA13_bmp_mir.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CALA13_w_bmp.png"},
+      {"bmp": "CALA13_w_bmp_mir.png"},
+      {"bmp": "CALA13_w_bmp.png"},
+      {"bmp": "CALA13_w_bmp_mir.png"}
+    ]
+  }
+]

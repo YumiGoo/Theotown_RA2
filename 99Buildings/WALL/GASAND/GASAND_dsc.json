@@ -1,0 +1,155 @@
+[
+  {
+    "id": "$ra2.wall.gasand",
+    "author": "Westwood",
+    "title": "Sandbags[zh]沙袋",
+    "text": "Sandbag barrier. Classic cheap cover against infantry.[zh]沙袋掩体，经典低成本防线，挡步兵挡子弹，就是怕坦克压。",
+    "type": "decoration",
+    "category": "$ra2.wall.cat",
+    "ordinal": 10,
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frame alignment": true,
+    "frames": [
+      {"bmp": "GASAND_conn_00.png"},
+      {"bmp": "GASAND_conn_02.png"},
+      {"bmp": "GASAND_conn_01.png"},
+      {"bmp": "GASAND_conn_03.png"},
+      {"bmp": "GASAND_conn_08.png"},
+      {"bmp": "GASAND_conn_10.png"},
+      {"bmp": "GASAND_conn_09.png"},
+      {"bmp": "GASAND_conn_11.png"},
+      {"bmp": "GASAND_conn_04.png"},
+      {"bmp": "GASAND_conn_06.png"},
+      {"bmp": "GASAND_conn_05.png"},
+      {"bmp": "GASAND_conn_07.png"},
+      {"bmp": "GASAND_conn_12.png"},
+      {"bmp": "GASAND_conn_14.png"},
+      {"bmp": "GASAND_conn_13.png"},
+      {"bmp": "GASAND_conn_15.png"}
+    ],
+    "frames winter": [
+      {"bmp": "GASAND_w_conn_00.png"},
+      {"bmp": "GASAND_w_conn_02.png"},
+      {"bmp": "GASAND_w_conn_01.png"},
+      {"bmp": "GASAND_w_conn_03.png"},
+      {"bmp": "GASAND_w_conn_08.png"},
+      {"bmp": "GASAND_w_conn_10.png"},
+      {"bmp": "GASAND_w_conn_09.png"},
+      {"bmp": "GASAND_w_conn_11.png"},
+      {"bmp": "GASAND_w_conn_04.png"},
+      {"bmp": "GASAND_w_conn_06.png"},
+      {"bmp": "GASAND_w_conn_05.png"},
+      {"bmp": "GASAND_w_conn_07.png"},
+      {"bmp": "GASAND_w_conn_12.png"},
+      {"bmp": "GASAND_w_conn_14.png"},
+      {"bmp": "GASAND_w_conn_13.png"},
+      {"bmp": "GASAND_w_conn_15.png"}
+    ],
+    "preview frames": [{"bmp": "GASAND_conn_05.png"}]
+  },
+  {
+    "id": "$ra2.wall.gasand.post",
+    "author": "Westwood",
+    "title": "Sandbags Post[zh]沙袋·单柱",
+    "text": "Single decorative wall pillar.[zh]单独沙袋立柱，方便造景。",
+    "type": "decoration",
+    "category": "$ra2.wall.man.cat",
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frames": [{"bmp": "GASAND_conn_00.png"}],
+    "frames winter": [{"bmp": "GASAND_w_conn_00.png"}]
+  },
+  {
+    "id": "$ra2.wall.gasand.line",
+    "author": "Westwood",
+    "title": "Sandbags Straight[zh]沙袋·直段",
+    "text": "Straight wall segments (2 directions).[zh]沙袋直段（2向可选），不自动拼接，方便造景。",
+    "type": "decoration",
+    "category": "$ra2.wall.man.cat",
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "GASAND_conn_05.png"},
+      {"bmp": "GASAND_conn_10.png"}
+    ],
+    "frames winter": [
+      {"bmp": "GASAND_w_conn_05.png"},
+      {"bmp": "GASAND_w_conn_10.png"}
+    ]
+  },
+  {
+    "id": "$ra2.wall.gasand.end",
+    "author": "Westwood",
+    "title": "Sandbags End[zh]沙袋·端头",
+    "text": "Wall end caps (4 directions).[zh]沙袋端头（4向可选），方便造景。",
+    "type": "decoration",
+    "category": "$ra2.wall.man.cat",
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "GASAND_conn_01.png"},
+      {"bmp": "GASAND_conn_02.png"},
+      {"bmp": "GASAND_conn_04.png"},
+      {"bmp": "GASAND_conn_08.png"}
+    ],
+    "frames winter": [
+      {"bmp": "GASAND_w_conn_01.png"},
+      {"bmp": "GASAND_w_conn_02.png"},
+      {"bmp": "GASAND_w_conn_04.png"},
+      {"bmp": "GASAND_w_conn_08.png"}
+    ]
+  },
+  {
+    "id": "$ra2.wall.gasand.corner",
+    "author": "Westwood",
+    "title": "Sandbags Corner[zh]沙袋·转角",
+    "text": "Wall corners (4 directions).[zh]沙袋转角（4向可选），方便造景。",
+    "type": "decoration",
+    "category": "$ra2.wall.man.cat",
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "GASAND_conn_03.png"},
+      {"bmp": "GASAND_conn_06.png"},
+      {"bmp": "GASAND_conn_09.png"},
+      {"bmp": "GASAND_conn_12.png"}
+    ],
+    "frames winter": [
+      {"bmp": "GASAND_w_conn_03.png"},
+      {"bmp": "GASAND_w_conn_06.png"},
+      {"bmp": "GASAND_w_conn_09.png"},
+      {"bmp": "GASAND_w_conn_12.png"}
+    ]
+  },
+  {
+    "id": "$ra2.wall.gasand.junction",
+    "author": "Westwood",
+    "title": "Sandbags Junction[zh]沙袋·T字/十字",
+    "text": "T-junctions and 4-way cross wall pieces.[zh]沙袋T字口与十字口（5种可选），方便造景。",
+    "type": "decoration",
+    "category": "$ra2.wall.man.cat",
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "GASAND_conn_07.png"},
+      {"bmp": "GASAND_conn_11.png"},
+      {"bmp": "GASAND_conn_13.png"},
+      {"bmp": "GASAND_conn_14.png"},
+      {"bmp": "GASAND_conn_15.png"}
+    ],
+    "frames winter": [
+      {"bmp": "GASAND_w_conn_07.png"},
+      {"bmp": "GASAND_w_conn_11.png"},
+      {"bmp": "GASAND_w_conn_13.png"},
+      {"bmp": "GASAND_w_conn_14.png"},
+      {"bmp": "GASAND_w_conn_15.png"}
+    ]
+  }
+]

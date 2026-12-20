@@ -1,0 +1,34 @@
+[
+  {
+    "id": "$ra2.ga.pat",
+    "author": "Westwood",
+    "title": "Patriot Missile[zh]爱国者导弹",
+    "text": "Patriot Missile. Great vs Kirovs, misses Rocketeers.[zh]爱国者导弹，打基洛夫还行，打火箭飞行兵容易描边。",
+    "type": "decoration",
+    "category": "$ra2.ga.supp.cat",
+    "ordinal": 30,
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "GAPAT_rot_0.png"},
+      {"bmp": "GAPAT_rot_1.png"},
+      {"bmp": "GAPAT_rot_2.png"},
+      {"bmp": "GAPAT_rot_3.png"},
+      {"bmp": "GAPAT_rot_4.png"},
+      {"bmp": "GAPAT_rot_5.png"},
+      {"bmp": "GAPAT_rot_6.png"},
+      {"bmp": "GAPAT_rot_7.png"}
+    ],
+    "frames winter": [
+      {"bmp": "GAPAT_rot_0.png"},
+      {"bmp": "GAPAT_rot_1.png"},
+      {"bmp": "GAPAT_rot_2.png"},
+      {"bmp": "GAPAT_rot_3.png"},
+      {"bmp": "GAPAT_rot_4.png"},
+      {"bmp": "GAPAT_rot_5.png"},
+      {"bmp": "GAPAT_rot_6.png"},
+      {"bmp": "GAPAT_rot_7.png"}
+    ]
+  }
+]

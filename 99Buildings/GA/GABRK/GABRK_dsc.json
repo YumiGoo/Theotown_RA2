@@ -1,0 +1,136 @@
+[
+  {
+    "id": "$ra2.ga.brk.anim",
+    "type": "animation",
+    "width": 3,
+    "height": 2,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "GABRK_bmp_000000.png"},
+      {"bmp": "GABRK_bmp_000001.png"},
+      {"bmp": "GABRK_bmp_000002.png"},
+      {"bmp": "GABRK_bmp_000003.png"},
+      {"bmp": "GABRK_bmp_000004.png"},
+      {"bmp": "GABRK_bmp_000005.png"},
+      {"bmp": "GABRK_bmp_000006.png"},
+      {"bmp": "GABRK_bmp_000007.png"},
+      {"bmp": "GABRK_bmp_000008.png"},
+      {"bmp": "GABRK_bmp_000009.png"},
+      {"bmp": "GABRK_bmp_000010.png"},
+      {"bmp": "GABRK_bmp_000011.png"},
+      {"bmp": "GABRK_bmp_000012.png"},
+      {"bmp": "GABRK_bmp_000013.png"},
+      {"bmp": "GABRK_bmp_000014.png"}
+    ]
+  },
+  {
+    "id": "$ra2.ga.brk.anim.winter",
+    "type": "animation",
+    "width": 3,
+    "height": 2,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "GABRK_w_bmp_000000.png"},
+      {"bmp": "GABRK_w_bmp_000001.png"},
+      {"bmp": "GABRK_w_bmp_000002.png"},
+      {"bmp": "GABRK_w_bmp_000003.png"},
+      {"bmp": "GABRK_w_bmp_000004.png"},
+      {"bmp": "GABRK_w_bmp_000005.png"},
+      {"bmp": "GABRK_w_bmp_000006.png"},
+      {"bmp": "GABRK_w_bmp_000007.png"},
+      {"bmp": "GABRK_w_bmp_000008.png"},
+      {"bmp": "GABRK_w_bmp_000009.png"},
+      {"bmp": "GABRK_w_bmp_000010.png"},
+      {"bmp": "GABRK_w_bmp_000011.png"},
+      {"bmp": "GABRK_w_bmp_000012.png"},
+      {"bmp": "GABRK_w_bmp_000013.png"},
+      {"bmp": "GABRK_w_bmp_000014.png"}
+    ]
+  },
+  {
+    "id": "$ra2.ga.brk.anim.mir",
+    "type": "animation",
+    "width": 2,
+    "height": 3,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "GABRK_bmp_000000_mir.png"},
+      {"bmp": "GABRK_bmp_000001_mir.png"},
+      {"bmp": "GABRK_bmp_000002_mir.png"},
+      {"bmp": "GABRK_bmp_000003_mir.png"},
+      {"bmp": "GABRK_bmp_000004_mir.png"},
+      {"bmp": "GABRK_bmp_000005_mir.png"},
+      {"bmp": "GABRK_bmp_000006_mir.png"},
+      {"bmp": "GABRK_bmp_000007_mir.png"},
+      {"bmp": "GABRK_bmp_000008_mir.png"},
+      {"bmp": "GABRK_bmp_000009_mir.png"},
+      {"bmp": "GABRK_bmp_000010_mir.png"},
+      {"bmp": "GABRK_bmp_000011_mir.png"},
+      {"bmp": "GABRK_bmp_000012_mir.png"},
+      {"bmp": "GABRK_bmp_000013_mir.png"},
+      {"bmp": "GABRK_bmp_000014_mir.png"}
+    ]
+  },
+  {
+    "id": "$ra2.ga.brk.anim.mir.winter",
+    "type": "animation",
+    "width": 2,
+    "height": 3,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "GABRK_w_bmp_000000_mir.png"},
+      {"bmp": "GABRK_w_bmp_000001_mir.png"},
+      {"bmp": "GABRK_w_bmp_000002_mir.png"},
+      {"bmp": "GABRK_w_bmp_000003_mir.png"},
+      {"bmp": "GABRK_w_bmp_000004_mir.png"},
+      {"bmp": "GABRK_w_bmp_000005_mir.png"},
+      {"bmp": "GABRK_w_bmp_000006_mir.png"},
+      {"bmp": "GABRK_w_bmp_000007_mir.png"},
+      {"bmp": "GABRK_w_bmp_000008_mir.png"},
+      {"bmp": "GABRK_w_bmp_000009_mir.png"},
+      {"bmp": "GABRK_w_bmp_000010_mir.png"},
+      {"bmp": "GABRK_w_bmp_000011_mir.png"},
+      {"bmp": "GABRK_w_bmp_000012_mir.png"},
+      {"bmp": "GABRK_w_bmp_000013_mir.png"},
+      {"bmp": "GABRK_w_bmp_000014_mir.png"}
+    ]
+  },
+  {
+    "id": "$ra2.ga.brk",
+    "author": "Westwood",
+    "title": "Allied Barracks[zh]盟军兵营",
+    "text": "Allied Barracks. I'm all packed up![zh]盟军兵营，一种基地扩展载具。",
+    "type": "decoration",
+    "category": "$ra2.ga.main.cat",
+    "ordinal": 40,
+    "width": 3,
+    "height": 2,
+    "draw ground": true,
+    "rotation aware": true,
+    "frames": [
+      {"bmp": "dummy.png"},
+      {"bmp": "dummy.png"},
+      {"bmp": "dummy.png"},
+      {"bmp": "dummy.png"}
+    ],
+    "preview frames": [
+      {"bmp": "GABRK_bmp_000000.png"}
+    ],
+    "animation": [
+      {"id": "$ra2.ga.brk.anim", "x": 0, "y": -45},
+      {"id": "$ra2.ga.brk.anim.winter", "in winter": true, "x": 0, "y": -45},
+      {"id": "$ra2.ga.brk.anim.mir", "x": 0, "y": -53},
+      {"id": "$ra2.ga.brk.anim.mir.winter", "in winter": true, "x": 0, "y": -53}
+    ],
+    "frame animation indices": [
+      [0, 1],
+      [2, 3],
+      [0, 1],
+      [2, 3]
+    ]
+  }
+]

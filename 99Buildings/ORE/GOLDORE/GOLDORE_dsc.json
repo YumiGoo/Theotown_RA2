@@ -1,0 +1,30 @@
+[
+  {
+    "id": "$ra2.ore.goldore",
+    "author": "Westwood",
+    "title": "Gold Ore[zh]金矿",
+    "text": "Rich golden ore field.[zh]金灿灿的黄金矿脉，采矿车见了走不动道。",
+    "type": "tree",
+    "category": "$ra2.ore.cat",
+    "ordinal": 10,
+    "price": 10,
+    "influence nature": 0,
+    "frames per tree": 1,
+    "frames": [
+      {"bmp": "GOLDORE_rot_0.png"},
+      {"bmp": "GOLDORE_rot_1.png"},
+      {"bmp": "GOLDORE_rot_2.png"},
+      {"bmp": "GOLDORE_rot_3.png"},
+      {"bmp": "GOLDORE_rot_4.png"},
+      {"bmp": "GOLDORE_rot_5.png"}
+    ],
+    "frames winter": [
+      {"bmp": "GOLDORE_w_rot_0.png"},
+      {"bmp": "GOLDORE_w_rot_1.png"},
+      {"bmp": "GOLDORE_w_rot_2.png"},
+      {"bmp": "GOLDORE_w_rot_3.png"},
+      {"bmp": "GOLDORE_w_rot_4.png"},
+      {"bmp": "GOLDORE_w_rot_5.png"}
+    ]
+  }
+]

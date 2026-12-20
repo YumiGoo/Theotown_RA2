@@ -1,0 +1,84 @@
+[
+  {
+    "id": "$ra2.land.caseat02.anim",
+    "type": "animation",
+    "width": 4,
+    "height": 4,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "CASEAT02_bmp_000000.png"},
+      {"bmp": "CASEAT02_bmp_000001.png"},
+      {"bmp": "CASEAT02_bmp_000002.png"},
+      {"bmp": "CASEAT02_bmp_000003.png"},
+      {"bmp": "CASEAT02_bmp_000004.png"},
+      {"bmp": "CASEAT02_bmp_000005.png"},
+      {"bmp": "CASEAT02_bmp_000006.png"},
+      {"bmp": "CASEAT02_bmp_000007.png"},
+      {"bmp": "CASEAT02_bmp_000008.png"},
+      {"bmp": "CASEAT02_bmp_000009.png"},
+      {"bmp": "CASEAT02_bmp_000010.png"},
+      {"bmp": "CASEAT02_bmp_000011.png"},
+      {"bmp": "CASEAT02_bmp_000012.png"},
+      {"bmp": "CASEAT02_bmp_000013.png"},
+      {"bmp": "CASEAT02_bmp_000014.png"},
+      {"bmp": "CASEAT02_bmp_000015.png"},
+      {"bmp": "CASEAT02_bmp_000016.png"},
+      {"bmp": "CASEAT02_bmp_000017.png"},
+      {"bmp": "CASEAT02_bmp_000018.png"},
+      {"bmp": "CASEAT02_bmp_000019.png"}
+    ]
+  },
+  {
+    "id": "$ra2.land.caseat02.anim.winter",
+    "type": "animation",
+    "width": 4,
+    "height": 4,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "CASEAT02_w_bmp_000000.png"},
+      {"bmp": "CASEAT02_w_bmp_000001.png"},
+      {"bmp": "CASEAT02_w_bmp_000002.png"},
+      {"bmp": "CASEAT02_w_bmp_000003.png"},
+      {"bmp": "CASEAT02_w_bmp_000004.png"},
+      {"bmp": "CASEAT02_w_bmp_000005.png"},
+      {"bmp": "CASEAT02_w_bmp_000006.png"},
+      {"bmp": "CASEAT02_w_bmp_000007.png"},
+      {"bmp": "CASEAT02_w_bmp_000008.png"},
+      {"bmp": "CASEAT02_w_bmp_000009.png"},
+      {"bmp": "CASEAT02_w_bmp_000010.png"},
+      {"bmp": "CASEAT02_w_bmp_000011.png"},
+      {"bmp": "CASEAT02_w_bmp_000012.png"},
+      {"bmp": "CASEAT02_w_bmp_000013.png"},
+      {"bmp": "CASEAT02_w_bmp_000014.png"},
+      {"bmp": "CASEAT02_w_bmp_000015.png"},
+      {"bmp": "CASEAT02_w_bmp_000016.png"},
+      {"bmp": "CASEAT02_w_bmp_000017.png"},
+      {"bmp": "CASEAT02_w_bmp_000018.png"},
+      {"bmp": "CASEAT02_w_bmp_000019.png"}
+    ]
+  },
+  {
+    "id": "$ra2.land.caseat02",
+    "author": "Westwood",
+    "title": "MassiveSoft Campus[zh]巨软总部",
+    "text": "MassiveSoft Campus. Protect the programmers![zh]巨软（MassiveSoft）总部，西雅图战役里拼手速救下来的大金主，差点连程序员都被尤里拐走了。",
+    "type": "decoration",
+    "category": "$ra2.land.cat",
+    "ordinal": 180,
+    "width": 4,
+    "height": 4,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "dummy.png"}
+    ],
+    "preview frames": [
+      {"bmp": "CASEAT02_bmp_000000.png"}
+    ],
+    "animation": [
+      {"id": "$ra2.land.caseat02.anim", "x": 0, "y": -69},
+      {"id": "$ra2.land.caseat02.anim.winter", "in winter": true, "x": 0, "y": -69}
+    ]
+  }
+]

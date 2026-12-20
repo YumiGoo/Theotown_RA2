@@ -1,0 +1,64 @@
+[
+  {
+    "id": "$ra2.na.iro.anim",
+    "type": "animation",
+    "width": 3,
+    "height": 3,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "NAIRO_bmp_000000.png"},
+      {"bmp": "NAIRO_bmp_000001.png"},
+      {"bmp": "NAIRO_bmp_000002.png"},
+      {"bmp": "NAIRO_bmp_000003.png"},
+      {"bmp": "NAIRO_bmp_000004.png"},
+      {"bmp": "NAIRO_bmp_000005.png"},
+      {"bmp": "NAIRO_bmp_000006.png"},
+      {"bmp": "NAIRO_bmp_000007.png"},
+      {"bmp": "NAIRO_bmp_000008.png"},
+      {"bmp": "NAIRO_bmp_000009.png"}
+    ]
+  },
+  {
+    "id": "$ra2.na.iro.anim.winter",
+    "type": "animation",
+    "width": 3,
+    "height": 3,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "NAIRO_w_bmp_000000.png"},
+      {"bmp": "NAIRO_w_bmp_000001.png"},
+      {"bmp": "NAIRO_w_bmp_000002.png"},
+      {"bmp": "NAIRO_w_bmp_000003.png"},
+      {"bmp": "NAIRO_w_bmp_000004.png"},
+      {"bmp": "NAIRO_w_bmp_000005.png"},
+      {"bmp": "NAIRO_w_bmp_000006.png"},
+      {"bmp": "NAIRO_w_bmp_000007.png"},
+      {"bmp": "NAIRO_w_bmp_000008.png"},
+      {"bmp": "NAIRO_w_bmp_000009.png"}
+    ]
+  },
+  {
+    "id": "$ra2.na.iro",
+    "author": "Westwood",
+    "title": "Iron Curtain (Charged)[zh]铁幕装置（就绪）",
+    "text": "Iron Curtain is here![zh]我铁幕来了！",
+    "type": "decoration",
+    "category": "$ra2.na.supp.cat",
+    "ordinal": 70,
+    "width": 3,
+    "height": 3,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "dummy.png"}
+    ],
+    "preview frames": [
+      {"bmp": "NAIRO_bmp_000000.png"}
+    ],
+    "animation": [
+      {"id": "$ra2.na.iro.anim", "x": 0, "y": -36},
+      {"id": "$ra2.na.iro.anim.winter", "in winter": true, "x": 0, "y": -36}
+    ]
+  }
+]

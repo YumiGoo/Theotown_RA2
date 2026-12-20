@@ -1,0 +1,66 @@
+[
+  {
+    "id": "$ra2.na.clo.anim",
+    "type": "animation",
+    "width": 2,
+    "height": 2,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "NACLO_bmp_000000.png"},
+      {"bmp": "NACLO_bmp_000001.png"},
+      {"bmp": "NACLO_bmp_000002.png"},
+      {"bmp": "NACLO_bmp_000003.png"},
+      {"bmp": "NACLO_bmp_000004.png"},
+      {"bmp": "NACLO_bmp_000005.png"},
+      {"bmp": "NACLO_bmp_000006.png"},
+      {"bmp": "NACLO_bmp_000007.png"},
+      {"bmp": "NACLO_bmp_000008.png"},
+      {"bmp": "NACLO_bmp_000009.png"},
+      {"bmp": "NACLO_bmp_000010.png"}
+    ]
+  },
+  {
+    "id": "$ra2.na.clo.anim.winter",
+    "type": "animation",
+    "width": 2,
+    "height": 2,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "NACLO_bmp_000000.png"},
+      {"bmp": "NACLO_bmp_000001.png"},
+      {"bmp": "NACLO_bmp_000002.png"},
+      {"bmp": "NACLO_bmp_000003.png"},
+      {"bmp": "NACLO_bmp_000004.png"},
+      {"bmp": "NACLO_bmp_000005.png"},
+      {"bmp": "NACLO_bmp_000006.png"},
+      {"bmp": "NACLO_bmp_000007.png"},
+      {"bmp": "NACLO_bmp_000008.png"},
+      {"bmp": "NACLO_bmp_000009.png"},
+      {"bmp": "NACLO_bmp_000010.png"}
+    ]
+  },
+  {
+    "id": "$ra2.na.clo",
+    "author": "Westwood",
+    "title": "Soviet Cloning Vats[zh]苏军复制中心",
+    "text": "Original RA2 Soviet Cloning Vats. Double infantry for one price.[zh]原版红警2苏军复制中心，买一送一，双倍动员兵快乐。",
+    "type": "decoration",
+    "category": "$ra2.na.main.cat",
+    "ordinal": 120,
+    "width": 2,
+    "height": 2,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "dummy.png"}
+    ],
+    "preview frames": [
+      {"bmp": "NACLO_bmp_000000.png"}
+    ],
+    "animation": [
+      {"id": "$ra2.na.clo.anim", "x": 0, "y": -59},
+      {"id": "$ra2.na.clo.anim.winter", "in winter": true, "x": 0, "y": -59}
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "id": "$ra2.land.camiam08_water",
+    "author": "Westwood",
+    "title": "USS Arizona Memorial (Water)[zh]亚利桑那号纪念馆（水上）",
+    "text": "USS Arizona Memorial over the sunken battleship hull.[zh]这下真在水上了——连着水下亚利桑那号战列舰残骸的完整珍珠港纪念馆。",
+    "type": "decoration",
+    "category": "$ra2.land.cat",
+    "ordinal": 250,
+    "width": 3,
+    "height": 5,
+    "needs land": false,
+    "needs water": true,
+    "draw ground": false,
+    "rotation aware": true,
+    "frames": [
+      {"bmp": "CAMIAM08_WATER_bmp.png"},
+      {"bmp": "CAMIAM08_WATER_bmp_mir.png"},
+      {"bmp": "CAMIAM08_WATER_bmp.png"},
+      {"bmp": "CAMIAM08_WATER_bmp_mir.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CAMIAM08_WATER_w_bmp.png"},
+      {"bmp": "CAMIAM08_WATER_w_bmp_mir.png"},
+      {"bmp": "CAMIAM08_WATER_w_bmp.png"},
+      {"bmp": "CAMIAM08_WATER_w_bmp_mir.png"}
+    ]
+  }
+]

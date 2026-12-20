@@ -1,0 +1,20 @@
+[
+  {
+    "id": "$ra2.land.cawash14",
+    "author": "Westwood",
+    "title": "Jefferson Memorial[zh]杰斐逊纪念堂",
+    "text": "Jefferson Memorial. Yet another crate pinata.[zh]杰斐逊纪念堂，白白净净的圆顶，拆迁队眼里的又一个盲盒箱子。",
+    "type": "decoration",
+    "category": "$ra2.land.cat",
+    "ordinal": 80,
+    "width": 3,
+    "height": 3,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "CAWASH14_bmp.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CAWASH14_w_bmp.png"}
+    ]
+  }
+]

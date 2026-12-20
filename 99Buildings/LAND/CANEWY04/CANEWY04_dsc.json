@@ -1,0 +1,20 @@
+[
+  {
+    "id": "$ra2.land.canewy04",
+    "author": "Westwood",
+    "title": "Statue of Liberty[zh]自由女神像",
+    "text": "Statue of Liberty. Don't let Soviet Dreadnoughts near her.[zh]自由女神像，盟军第一关经典地标，别让无畏级战舰靠近她！",
+    "type": "decoration",
+    "category": "$ra2.land.cat",
+    "ordinal": 10,
+    "width": 2,
+    "height": 2,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "CANEWY04_bmp.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CANEWY04_w_bmp.png"}
+    ]
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "id": "$ra2.land.cala03",
+    "author": "Westwood",
+    "title": "Hollywood Sign (HOLLY)[zh]好莱坞标志（左·HOLLY）",
+    "text": "HOLLY[zh]好莱",
+    "type": "decoration",
+    "category": "$ra2.land.cat",
+    "ordinal": 220,
+    "width": 3,
+    "height": 2,
+    "draw ground": true,
+    "rotation aware": true,
+    "frames": [
+      {"bmp": "CALA03_bmp.png"},
+      {"bmp": "CALA03_bmp_mir.png"},
+      {"bmp": "CALA03_bmp.png"},
+      {"bmp": "CALA03_bmp_mir.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CALA03_w_bmp.png"},
+      {"bmp": "CALA03_w_bmp_mir.png"},
+      {"bmp": "CALA03_w_bmp.png"},
+      {"bmp": "CALA03_w_bmp_mir.png"}
+    ]
+  }
+]

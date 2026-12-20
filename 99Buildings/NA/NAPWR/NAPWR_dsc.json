@@ -1,0 +1,148 @@
+[
+  {
+    "id": "$ra2.na.pwr.anim",
+    "type": "animation",
+    "width": 3,
+    "height": 2,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "NAPWR_bmp_000000.png"},
+      {"bmp": "NAPWR_bmp_000001.png"},
+      {"bmp": "NAPWR_bmp_000002.png"},
+      {"bmp": "NAPWR_bmp_000003.png"},
+      {"bmp": "NAPWR_bmp_000004.png"},
+      {"bmp": "NAPWR_bmp_000005.png"},
+      {"bmp": "NAPWR_bmp_000006.png"},
+      {"bmp": "NAPWR_bmp_000007.png"},
+      {"bmp": "NAPWR_bmp_000008.png"},
+      {"bmp": "NAPWR_bmp_000009.png"},
+      {"bmp": "NAPWR_bmp_000010.png"},
+      {"bmp": "NAPWR_bmp_000011.png"},
+      {"bmp": "NAPWR_bmp_000012.png"},
+      {"bmp": "NAPWR_bmp_000013.png"},
+      {"bmp": "NAPWR_bmp_000014.png"},
+      {"bmp": "NAPWR_bmp_000015.png"},
+      {"bmp": "NAPWR_bmp_000016.png"},
+      {"bmp": "NAPWR_bmp_000017.png"}
+    ]
+  },
+  {
+    "id": "$ra2.na.pwr.anim.winter",
+    "type": "animation",
+    "width": 3,
+    "height": 2,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "NAPWR_w_bmp_000000.png"},
+      {"bmp": "NAPWR_w_bmp_000001.png"},
+      {"bmp": "NAPWR_w_bmp_000002.png"},
+      {"bmp": "NAPWR_w_bmp_000003.png"},
+      {"bmp": "NAPWR_w_bmp_000004.png"},
+      {"bmp": "NAPWR_w_bmp_000005.png"},
+      {"bmp": "NAPWR_w_bmp_000006.png"},
+      {"bmp": "NAPWR_w_bmp_000007.png"},
+      {"bmp": "NAPWR_w_bmp_000008.png"},
+      {"bmp": "NAPWR_w_bmp_000009.png"},
+      {"bmp": "NAPWR_w_bmp_000010.png"},
+      {"bmp": "NAPWR_w_bmp_000011.png"},
+      {"bmp": "NAPWR_w_bmp_000012.png"},
+      {"bmp": "NAPWR_w_bmp_000013.png"},
+      {"bmp": "NAPWR_w_bmp_000014.png"},
+      {"bmp": "NAPWR_w_bmp_000015.png"},
+      {"bmp": "NAPWR_w_bmp_000016.png"},
+      {"bmp": "NAPWR_w_bmp_000017.png"}
+    ]
+  },
+  {
+    "id": "$ra2.na.pwr.anim.mir",
+    "type": "animation",
+    "width": 2,
+    "height": 3,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "NAPWR_bmp_000000_mir.png"},
+      {"bmp": "NAPWR_bmp_000001_mir.png"},
+      {"bmp": "NAPWR_bmp_000002_mir.png"},
+      {"bmp": "NAPWR_bmp_000003_mir.png"},
+      {"bmp": "NAPWR_bmp_000004_mir.png"},
+      {"bmp": "NAPWR_bmp_000005_mir.png"},
+      {"bmp": "NAPWR_bmp_000006_mir.png"},
+      {"bmp": "NAPWR_bmp_000007_mir.png"},
+      {"bmp": "NAPWR_bmp_000008_mir.png"},
+      {"bmp": "NAPWR_bmp_000009_mir.png"},
+      {"bmp": "NAPWR_bmp_000010_mir.png"},
+      {"bmp": "NAPWR_bmp_000011_mir.png"},
+      {"bmp": "NAPWR_bmp_000012_mir.png"},
+      {"bmp": "NAPWR_bmp_000013_mir.png"},
+      {"bmp": "NAPWR_bmp_000014_mir.png"},
+      {"bmp": "NAPWR_bmp_000015_mir.png"},
+      {"bmp": "NAPWR_bmp_000016_mir.png"},
+      {"bmp": "NAPWR_bmp_000017_mir.png"}
+    ]
+  },
+  {
+    "id": "$ra2.na.pwr.anim.mir.winter",
+    "type": "animation",
+    "width": 2,
+    "height": 3,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "NAPWR_w_bmp_000000_mir.png"},
+      {"bmp": "NAPWR_w_bmp_000001_mir.png"},
+      {"bmp": "NAPWR_w_bmp_000002_mir.png"},
+      {"bmp": "NAPWR_w_bmp_000003_mir.png"},
+      {"bmp": "NAPWR_w_bmp_000004_mir.png"},
+      {"bmp": "NAPWR_w_bmp_000005_mir.png"},
+      {"bmp": "NAPWR_w_bmp_000006_mir.png"},
+      {"bmp": "NAPWR_w_bmp_000007_mir.png"},
+      {"bmp": "NAPWR_w_bmp_000008_mir.png"},
+      {"bmp": "NAPWR_w_bmp_000009_mir.png"},
+      {"bmp": "NAPWR_w_bmp_000010_mir.png"},
+      {"bmp": "NAPWR_w_bmp_000011_mir.png"},
+      {"bmp": "NAPWR_w_bmp_000012_mir.png"},
+      {"bmp": "NAPWR_w_bmp_000013_mir.png"},
+      {"bmp": "NAPWR_w_bmp_000014_mir.png"},
+      {"bmp": "NAPWR_w_bmp_000015_mir.png"},
+      {"bmp": "NAPWR_w_bmp_000016_mir.png"},
+      {"bmp": "NAPWR_w_bmp_000017_mir.png"}
+    ]
+  },
+  {
+    "id": "$ra2.na.pwr",
+    "author": "Westwood",
+    "title": "Tesla Reactor[zh]磁能反应炉",
+    "text": "Soviet Tesla Reactor. Yet another small power plant.[zh]苏军磁能反应炉，只是个小电。",
+    "type": "decoration",
+    "category": "$ra2.na.main.cat",
+    "ordinal": 20,
+    "width": 3,
+    "height": 2,
+    "draw ground": true,
+    "rotation aware": true,
+    "frames": [
+      {"bmp": "dummy.png"},
+      {"bmp": "dummy.png"},
+      {"bmp": "dummy.png"},
+      {"bmp": "dummy.png"}
+    ],
+    "preview frames": [
+      {"bmp": "NAPWR_bmp_000000.png"}
+    ],
+    "animation": [
+      {"id": "$ra2.na.pwr.anim", "x": 0, "y": -31},
+      {"id": "$ra2.na.pwr.anim.winter", "in winter": true, "x": 0, "y": -31},
+      {"id": "$ra2.na.pwr.anim.mir", "x": 0, "y": -39},
+      {"id": "$ra2.na.pwr.anim.mir.winter", "in winter": true, "x": 0, "y": -39}
+    ],
+    "frame animation indices": [
+      [0, 1],
+      [2, 3],
+      [0, 1],
+      [2, 3]
+    ]
+  }
+]

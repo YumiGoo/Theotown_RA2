@@ -1,0 +1,60 @@
+[
+  {
+    "id": "$ra2.ga.pwr.anim",
+    "type": "animation",
+    "width": 2,
+    "height": 2,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "GAPWR_bmp_000000.png"},
+      {"bmp": "GAPWR_bmp_000001.png"},
+      {"bmp": "GAPWR_bmp_000002.png"},
+      {"bmp": "GAPWR_bmp_000003.png"},
+      {"bmp": "GAPWR_bmp_000004.png"},
+      {"bmp": "GAPWR_bmp_000005.png"},
+      {"bmp": "GAPWR_bmp_000006.png"},
+      {"bmp": "GAPWR_bmp_000007.png"}
+    ]
+  },
+  {
+    "id": "$ra2.ga.pwr.anim.winter",
+    "type": "animation",
+    "width": 2,
+    "height": 2,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "GAPWR_w_bmp_000000.png"},
+      {"bmp": "GAPWR_w_bmp_000001.png"},
+      {"bmp": "GAPWR_w_bmp_000002.png"},
+      {"bmp": "GAPWR_w_bmp_000003.png"},
+      {"bmp": "GAPWR_w_bmp_000004.png"},
+      {"bmp": "GAPWR_w_bmp_000005.png"},
+      {"bmp": "GAPWR_w_bmp_000006.png"},
+      {"bmp": "GAPWR_w_bmp_000007.png"}
+    ]
+  },
+  {
+    "id": "$ra2.ga.pwr",
+    "author": "Westwood",
+    "title": "Allied Power Plant[zh]盟军发电厂",
+    "text": "Allied Power Plant. Slow to build.[zh]盟军发电厂，你会度过一个相对缓慢的开局。",
+    "type": "decoration",
+    "category": "$ra2.ga.main.cat",
+    "ordinal": 20,
+    "width": 2,
+    "height": 2,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "dummy.png"}
+    ],
+    "preview frames": [
+      {"bmp": "GAPWR_bmp_000000.png"}
+    ],
+    "animation": [
+      {"id": "$ra2.ga.pwr.anim", "x": 0, "y": -37},
+      {"id": "$ra2.ga.pwr.anim.winter", "in winter": true, "x": 0, "y": -37}
+    ]
+  }
+]

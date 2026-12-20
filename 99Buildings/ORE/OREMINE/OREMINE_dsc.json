@@ -1,0 +1,66 @@
+[
+  {
+    "id": "$ra2.ore.emine.anim",
+    "type": "animation",
+    "width": 1,
+    "height": 1,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "OREMINE_bmp_000000.png"},
+      {"bmp": "OREMINE_bmp_000001.png"},
+      {"bmp": "OREMINE_bmp_000002.png"},
+      {"bmp": "OREMINE_bmp_000003.png"},
+      {"bmp": "OREMINE_bmp_000004.png"},
+      {"bmp": "OREMINE_bmp_000005.png"},
+      {"bmp": "OREMINE_bmp_000006.png"},
+      {"bmp": "OREMINE_bmp_000007.png"},
+      {"bmp": "OREMINE_bmp_000008.png"},
+      {"bmp": "OREMINE_bmp_000009.png"},
+      {"bmp": "OREMINE_bmp_000010.png"}
+    ]
+  },
+  {
+    "id": "$ra2.ore.emine.anim.winter",
+    "type": "animation",
+    "width": 1,
+    "height": 1,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "OREMINE_w_bmp_000000.png"},
+      {"bmp": "OREMINE_w_bmp_000001.png"},
+      {"bmp": "OREMINE_w_bmp_000002.png"},
+      {"bmp": "OREMINE_w_bmp_000003.png"},
+      {"bmp": "OREMINE_w_bmp_000004.png"},
+      {"bmp": "OREMINE_w_bmp_000005.png"},
+      {"bmp": "OREMINE_w_bmp_000006.png"},
+      {"bmp": "OREMINE_w_bmp_000007.png"},
+      {"bmp": "OREMINE_w_bmp_000008.png"},
+      {"bmp": "OREMINE_w_bmp_000009.png"},
+      {"bmp": "OREMINE_w_bmp_000010.png"}
+    ]
+  },
+  {
+    "id": "$ra2.ore.emine",
+    "author": "Westwood",
+    "title": "Ore Drill[zh]矿井",
+    "text": "Ore Drill that spawns gold ore (Sir, that'll take a lot of nukes).[zh]生生不息喷吐金矿的矿井，千万别手滑拿超武把它炸没了（先生，这可得废不少核弹）。",
+    "type": "decoration",
+    "category": "$ra2.ore.cat",
+    "ordinal": 30,
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "dummy.png"}
+    ],
+    "preview frames": [
+      {"bmp": "OREMINE_bmp_000000.png"}
+    ],
+    "animation": [
+      {"id": "$ra2.ore.emine.anim", "x": 0, "y": -21},
+      {"id": "$ra2.ore.emine.anim.winter", "in winter": true, "x": 0, "y": -21}
+    ]
+  }
+]

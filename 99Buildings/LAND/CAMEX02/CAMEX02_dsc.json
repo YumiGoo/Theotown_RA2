@@ -1,0 +1,27 @@
+[
+  {
+    "id": "$ra2.land.camex02",
+    "author": "Westwood",
+    "title": "Mayan Castillo Pyramid[zh]玛雅城堡金字塔",
+    "text": "Chichen Itza Mayan Castillo.[zh]奇琴伊察玛雅城堡大金字塔，气势恢宏的阶梯神殿。",
+    "type": "decoration",
+    "category": "$ra2.land.cat",
+    "ordinal": 300,
+    "width": 6,
+    "height": 4,
+    "draw ground": true,
+    "rotation aware": true,
+    "frames": [
+      {"bmp": "CAMEX02_bmp.png"},
+      {"bmp": "CAMEX02_bmp_mir.png"},
+      {"bmp": "CAMEX02_bmp.png"},
+      {"bmp": "CAMEX02_bmp_mir.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CAMEX02_w_bmp.png"},
+      {"bmp": "CAMEX02_w_bmp_mir.png"},
+      {"bmp": "CAMEX02_w_bmp.png"},
+      {"bmp": "CAMEX02_w_bmp_mir.png"}
+    ]
+  }
+]

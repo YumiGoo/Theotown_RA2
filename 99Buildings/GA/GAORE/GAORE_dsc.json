@@ -1,0 +1,60 @@
+[
+  {
+    "id": "$ra2.ga.ore.anim",
+    "type": "animation",
+    "width": 3,
+    "height": 3,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "GAORE_bmp_000000.png"},
+      {"bmp": "GAORE_bmp_000001.png"},
+      {"bmp": "GAORE_bmp_000002.png"},
+      {"bmp": "GAORE_bmp_000003.png"},
+      {"bmp": "GAORE_bmp_000004.png"},
+      {"bmp": "GAORE_bmp_000005.png"},
+      {"bmp": "GAORE_bmp_000006.png"},
+      {"bmp": "GAORE_bmp_000007.png"}
+    ]
+  },
+  {
+    "id": "$ra2.ga.ore.anim.winter",
+    "type": "animation",
+    "width": 3,
+    "height": 3,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "GAORE_w_bmp_000000.png"},
+      {"bmp": "GAORE_w_bmp_000001.png"},
+      {"bmp": "GAORE_w_bmp_000002.png"},
+      {"bmp": "GAORE_w_bmp_000003.png"},
+      {"bmp": "GAORE_w_bmp_000004.png"},
+      {"bmp": "GAORE_w_bmp_000005.png"},
+      {"bmp": "GAORE_w_bmp_000006.png"},
+      {"bmp": "GAORE_w_bmp_000007.png"}
+    ]
+  },
+  {
+    "id": "$ra2.ga.ore",
+    "author": "Westwood",
+    "title": "Ore Purifier[zh]矿石精炼器",
+    "text": "Ore Purifier. +25% ore income, if it survives long enough to pay off.[zh]矿石精炼器，每车矿多赚25%，前提是能活到回本。",
+    "type": "decoration",
+    "category": "$ra2.ga.main.cat",
+    "ordinal": 100,
+    "width": 3,
+    "height": 3,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "dummy.png"}
+    ],
+    "preview frames": [
+      {"bmp": "GAORE_bmp_000000.png"}
+    ],
+    "animation": [
+      {"id": "$ra2.ga.ore.anim", "x": 0, "y": -36},
+      {"id": "$ra2.ga.ore.anim.winter", "in winter": true, "x": 0, "y": -36}
+    ]
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "id": "$ra2.land.carus03",
+    "author": "Westwood",
+    "title": "Kremlin Palace[zh]克里姆林宫主体",
+    "text": "Yuri's (crossed out) Romanov's Waterloo.[zh]尤里(划去)罗曼诺夫的滑铁卢。",
+    "type": "decoration",
+    "category": "$ra2.land.cat",
+    "ordinal": 390,
+    "width": 2,
+    "height": 5,
+    "draw ground": true,
+    "rotation aware": true,
+    "frames": [
+      {"bmp": "CARUS03_bmp.png"},
+      {"bmp": "CARUS03_bmp_mir.png"},
+      {"bmp": "CARUS03_bmp.png"},
+      {"bmp": "CARUS03_bmp_mir.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CARUS03_w_bmp.png"},
+      {"bmp": "CARUS03_w_bmp_mir.png"},
+      {"bmp": "CARUS03_w_bmp.png"},
+      {"bmp": "CARUS03_w_bmp_mir.png"}
+    ]
+  }
+]

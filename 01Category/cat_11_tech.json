@@ -1,0 +1,11 @@
+[
+  {
+    "id": "$ra2.tech.cat",
+    "type": "category",
+    "category": "$ra2.cat",
+    "ordinal": 7,
+    "frames": [{"bmp": "TECH.png"}],
+    "title": "Tech Buildings[zh]科技建筑",
+    "text": "Neutral tech buildings.[zh]中立科技建筑。"
+  }
+]

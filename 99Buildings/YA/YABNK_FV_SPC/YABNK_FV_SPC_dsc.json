@@ -1,0 +1,26 @@
+[
+  {
+    "id": "$ra2.ya.bnk_fv_spc",
+    "author": "Westwood",
+    "title": "Tank Bunker (IFV - Special)[zh]坦克碉堡·多功能步兵车（特种）",
+    "text": "Why did you stuff THAT in here?[zh]你把它塞进来干啥？",
+    "type": "decoration",
+    "category": "$ra2.ya.tbnk.cat",
+    "ordinal": 170,
+    "width": 2,
+    "height": 2,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "YABNK_FV_SPC_rot_0.png"},
+      {"bmp": "YABNK_FV_SPC_rot_1.png"},
+      {"bmp": "YABNK_FV_SPC_rot_2.png"},
+      {"bmp": "YABNK_FV_SPC_rot_3.png"}
+    ],
+    "frames winter": [
+      {"bmp": "YABNK_FV_SPC_rot_0.png"},
+      {"bmp": "YABNK_FV_SPC_rot_1.png"},
+      {"bmp": "YABNK_FV_SPC_rot_2.png"},
+      {"bmp": "YABNK_FV_SPC_rot_3.png"}
+    ]
+  }
+]

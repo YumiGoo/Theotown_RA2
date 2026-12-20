@@ -1,0 +1,96 @@
+[
+  {
+    "id": "$ra2.ga.cho.anim",
+    "type": "animation",
+    "width": 4,
+    "height": 3,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "GACHO_bmp_000000.png"},
+      {"bmp": "GACHO_bmp_000001.png"},
+      {"bmp": "GACHO_bmp_000002.png"},
+      {"bmp": "GACHO_bmp_000003.png"},
+      {"bmp": "GACHO_bmp_000004.png"}
+    ]
+  },
+  {
+    "id": "$ra2.ga.cho.anim.winter",
+    "type": "animation",
+    "width": 4,
+    "height": 3,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "GACHO_w_bmp_000000.png"},
+      {"bmp": "GACHO_w_bmp_000001.png"},
+      {"bmp": "GACHO_w_bmp_000002.png"},
+      {"bmp": "GACHO_w_bmp_000003.png"},
+      {"bmp": "GACHO_w_bmp_000004.png"}
+    ]
+  },
+  {
+    "id": "$ra2.ga.cho.anim.mir",
+    "type": "animation",
+    "width": 3,
+    "height": 4,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "GACHO_bmp_000000_mir.png"},
+      {"bmp": "GACHO_bmp_000001_mir.png"},
+      {"bmp": "GACHO_bmp_000002_mir.png"},
+      {"bmp": "GACHO_bmp_000003_mir.png"},
+      {"bmp": "GACHO_bmp_000004_mir.png"}
+    ]
+  },
+  {
+    "id": "$ra2.ga.cho.anim.mir.winter",
+    "type": "animation",
+    "width": 3,
+    "height": 4,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "GACHO_w_bmp_000000_mir.png"},
+      {"bmp": "GACHO_w_bmp_000001_mir.png"},
+      {"bmp": "GACHO_w_bmp_000002_mir.png"},
+      {"bmp": "GACHO_w_bmp_000003_mir.png"},
+      {"bmp": "GACHO_w_bmp_000004_mir.png"}
+    ]
+  },
+  {
+    "id": "$ra2.ga.cho",
+    "author": "Westwood",
+    "title": "Chronosphere (Charged)[zh]超时空传送仪（就绪）",
+    "text": "Chronosphere. Sends enemy tanks for a swim.[zh]超时空传送仪，送对面天启去海里泡澡，或者传一队光棱直接端掉老家。",
+    "type": "decoration",
+    "category": "$ra2.ga.supp.cat",
+    "ordinal": 80,
+    "width": 4,
+    "height": 3,
+    "draw ground": true,
+    "rotation aware": true,
+    "frames": [
+      {"bmp": "dummy.png"},
+      {"bmp": "dummy.png"},
+      {"bmp": "dummy.png"},
+      {"bmp": "dummy.png"}
+    ],
+    "preview frames": [
+      {"bmp": "GACHO_bmp_000000.png"}
+    ],
+    "animation": [
+      {"id": "$ra2.ga.cho.anim", "x": 0, "y": -31},
+      {"id": "$ra2.ga.cho.anim.winter", "in winter": true, "x": 0, "y": -31},
+      {"id": "$ra2.ga.cho.anim.mir", "x": 0, "y": -39},
+      {"id": "$ra2.ga.cho.anim.mir.winter", "in winter": true, "x": 0, "y": -39}
+    ],
+    "frame animation indices": [
+      [0, 1],
+      [2, 3],
+      [0, 1],
+      [2, 3]
+    ]
+  }
+]

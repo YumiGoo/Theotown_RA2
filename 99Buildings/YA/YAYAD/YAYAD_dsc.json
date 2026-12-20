@@ -1,0 +1,78 @@
+[
+  {
+    "id": "$ra2.ya.yad.anim",
+    "type": "animation",
+    "width": 4,
+    "height": 4,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "YAYAD_bmp_000000.png"},
+      {"bmp": "YAYAD_bmp_000001.png"},
+      {"bmp": "YAYAD_bmp_000002.png"},
+      {"bmp": "YAYAD_bmp_000003.png"},
+      {"bmp": "YAYAD_bmp_000004.png"},
+      {"bmp": "YAYAD_bmp_000005.png"},
+      {"bmp": "YAYAD_bmp_000006.png"},
+      {"bmp": "YAYAD_bmp_000007.png"},
+      {"bmp": "YAYAD_bmp_000008.png"},
+      {"bmp": "YAYAD_bmp_000009.png"},
+      {"bmp": "YAYAD_bmp_000010.png"},
+      {"bmp": "YAYAD_bmp_000011.png"},
+      {"bmp": "YAYAD_bmp_000012.png"},
+      {"bmp": "YAYAD_bmp_000013.png"},
+      {"bmp": "YAYAD_bmp_000014.png"},
+      {"bmp": "YAYAD_bmp_000015.png"}
+    ]
+  },
+  {
+    "id": "$ra2.ya.yad.anim.winter",
+    "type": "animation",
+    "width": 4,
+    "height": 4,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "YAYAD_w_bmp_000000.png"},
+      {"bmp": "YAYAD_w_bmp_000001.png"},
+      {"bmp": "YAYAD_w_bmp_000002.png"},
+      {"bmp": "YAYAD_w_bmp_000003.png"},
+      {"bmp": "YAYAD_w_bmp_000004.png"},
+      {"bmp": "YAYAD_w_bmp_000005.png"},
+      {"bmp": "YAYAD_w_bmp_000006.png"},
+      {"bmp": "YAYAD_w_bmp_000007.png"},
+      {"bmp": "YAYAD_w_bmp_000008.png"},
+      {"bmp": "YAYAD_w_bmp_000009.png"},
+      {"bmp": "YAYAD_w_bmp_000010.png"},
+      {"bmp": "YAYAD_w_bmp_000011.png"},
+      {"bmp": "YAYAD_w_bmp_000012.png"},
+      {"bmp": "YAYAD_w_bmp_000013.png"},
+      {"bmp": "YAYAD_w_bmp_000014.png"},
+      {"bmp": "YAYAD_w_bmp_000015.png"}
+    ]
+  },
+  {
+    "id": "$ra2.ya.yad",
+    "author": "Westwood",
+    "title": "Yuri Submarine Pen[zh]尤里船坞",
+    "text": "Yuri Submarine Pen. Builds Boomer submarines.[zh]尤里船坞，制造雷鸣攻击潜艇。",
+    "type": "decoration",
+    "category": "$ra2.ya.main.cat",
+    "ordinal": 70,
+    "width": 4,
+    "height": 4,
+    "needs land": false,
+    "needs water": true,
+    "draw ground": false,
+    "frames": [
+      {"bmp": "dummy.png"}
+    ],
+    "preview frames": [
+      {"bmp": "YAYAD_bmp_000000.png"}
+    ],
+    "animation": [
+      {"id": "$ra2.ya.yad.anim", "x": 0, "y": -64},
+      {"id": "$ra2.ya.yad.anim.winter", "in winter": true, "x": 0, "y": -64}
+    ]
+  }
+]

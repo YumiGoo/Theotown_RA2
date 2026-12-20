@@ -1,0 +1,20 @@
+[
+  {
+    "id": "$ra2.land.canewy05",
+    "author": "Westwood",
+    "title": "New York Tower[zh]纽约摩天大楼",
+    "text": "Classic New York Gothic skyscraper.[zh]纽约摩天大楼，经典哥特式高层地标，非常适合塞满大兵当城市制高点。",
+    "type": "decoration",
+    "category": "$ra2.land.cat",
+    "ordinal": 130,
+    "width": 2,
+    "height": 2,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "CANEWY05_bmp.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CANEWY05_w_bmp.png"}
+    ]
+  }
+]

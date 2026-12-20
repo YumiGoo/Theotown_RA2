@@ -1,0 +1,20 @@
+[
+  {
+    "id": "$ra2.land.cawash01",
+    "author": "Westwood",
+    "title": "White House[zh]白宫",
+    "text": "The White House. Watch out for Yuri's mind control.[zh]白宫，总统先生小心尤里来敲门。",
+    "type": "decoration",
+    "category": "$ra2.land.cat",
+    "ordinal": 60,
+    "width": 4,
+    "height": 4,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "CAWASH01_bmp.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CAWASH01_w_bmp.png"}
+    ]
+  }
+]

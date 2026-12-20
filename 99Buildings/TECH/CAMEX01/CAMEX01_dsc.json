@@ -1,0 +1,27 @@
+[
+  {
+    "id": "$ra2.tech.camex01",
+    "author": "Westwood",
+    "title": "Mayan Prism Pyramid[zh]玛雅金字塔",
+    "text": "Mayan Prism Pyramid. Fanon outdoes canon.[zh]玛雅金字塔，众所周知同人逼死官方。",
+    "type": "decoration",
+    "category": "$ra2.na.supp.cat",
+    "ordinal": 130,
+    "width": 3,
+    "height": 2,
+    "draw ground": true,
+    "rotation aware": true,
+    "frames": [
+      {"bmp": "CAMEX01_bmp.png"},
+      {"bmp": "CAMEX01_bmp_mir.png"},
+      {"bmp": "CAMEX01_bmp.png"},
+      {"bmp": "CAMEX01_bmp_mir.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CAMEX01_bmp.png"},
+      {"bmp": "CAMEX01_bmp_mir.png"},
+      {"bmp": "CAMEX01_bmp.png"},
+      {"bmp": "CAMEX01_bmp_mir.png"}
+    ]
+  }
+]

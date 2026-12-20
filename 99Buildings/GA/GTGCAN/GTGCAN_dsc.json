@@ -1,0 +1,34 @@
+[
+  {
+    "id": "$ra2.ga.gtgcan",
+    "author": "Westwood",
+    "title": "Grand Cannon[zh]法国巨炮",
+    "text": "French Grand Cannon. Ultimate turtle romance.[zh]法国巨炮，快乐老家的终极浪漫。",
+    "type": "decoration",
+    "category": "$ra2.ga.supp.cat",
+    "ordinal": 70,
+    "width": 2,
+    "height": 2,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "GTGCAN_rot_0.png"},
+      {"bmp": "GTGCAN_rot_1.png"},
+      {"bmp": "GTGCAN_rot_2.png"},
+      {"bmp": "GTGCAN_rot_3.png"},
+      {"bmp": "GTGCAN_rot_4.png"},
+      {"bmp": "GTGCAN_rot_5.png"},
+      {"bmp": "GTGCAN_rot_6.png"},
+      {"bmp": "GTGCAN_rot_7.png"}
+    ],
+    "frames winter": [
+      {"bmp": "GTGCAN_rot_0.png"},
+      {"bmp": "GTGCAN_rot_1.png"},
+      {"bmp": "GTGCAN_rot_2.png"},
+      {"bmp": "GTGCAN_rot_3.png"},
+      {"bmp": "GTGCAN_rot_4.png"},
+      {"bmp": "GTGCAN_rot_5.png"},
+      {"bmp": "GTGCAN_rot_6.png"},
+      {"bmp": "GTGCAN_rot_7.png"}
+    ]
+  }
+]

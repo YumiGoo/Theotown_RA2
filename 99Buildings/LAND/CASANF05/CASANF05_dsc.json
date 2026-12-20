@@ -1,0 +1,27 @@
+[
+  {
+    "id": "$ra2.land.casanf05",
+    "author": "Westwood",
+    "title": "Alcatraz Prison[zh]恶魔岛监狱",
+    "text": "Alcatraz Island penitentiary.[zh]旧金山恶魔岛监狱主楼，尤里心灵控制器曾经的老巢。",
+    "type": "decoration",
+    "category": "$ra2.land.cat",
+    "ordinal": 190,
+    "width": 6,
+    "height": 4,
+    "draw ground": true,
+    "rotation aware": true,
+    "frames": [
+      {"bmp": "CASANF05_bmp.png"},
+      {"bmp": "CASANF05_bmp_mir.png"},
+      {"bmp": "CASANF05_bmp.png"},
+      {"bmp": "CASANF05_bmp_mir.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CASANF05_w_bmp.png"},
+      {"bmp": "CASANF05_w_bmp_mir.png"},
+      {"bmp": "CASANF05_w_bmp.png"},
+      {"bmp": "CASANF05_w_bmp_mir.png"}
+    ]
+  }
+]

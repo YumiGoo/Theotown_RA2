@@ -1,0 +1,104 @@
+[
+  {
+    "id": "$ra2.ya.wep.anim",
+    "type": "animation",
+    "width": 5,
+    "height": 3,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "YAWEP_bmp_000000.png"},
+      {"bmp": "YAWEP_bmp_000001.png"},
+      {"bmp": "YAWEP_bmp_000002.png"},
+      {"bmp": "YAWEP_bmp_000003.png"},
+      {"bmp": "YAWEP_bmp_000004.png"},
+      {"bmp": "YAWEP_bmp_000005.png"},
+      {"bmp": "YAWEP_bmp_000006.png"}
+    ]
+  },
+  {
+    "id": "$ra2.ya.wep.anim.winter",
+    "type": "animation",
+    "width": 5,
+    "height": 3,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "YAWEP_w_bmp_000000.png"},
+      {"bmp": "YAWEP_w_bmp_000001.png"},
+      {"bmp": "YAWEP_w_bmp_000002.png"},
+      {"bmp": "YAWEP_w_bmp_000003.png"},
+      {"bmp": "YAWEP_w_bmp_000004.png"},
+      {"bmp": "YAWEP_w_bmp_000005.png"},
+      {"bmp": "YAWEP_w_bmp_000006.png"}
+    ]
+  },
+  {
+    "id": "$ra2.ya.wep.anim.mir",
+    "type": "animation",
+    "width": 3,
+    "height": 5,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "YAWEP_bmp_000000_mir.png"},
+      {"bmp": "YAWEP_bmp_000001_mir.png"},
+      {"bmp": "YAWEP_bmp_000002_mir.png"},
+      {"bmp": "YAWEP_bmp_000003_mir.png"},
+      {"bmp": "YAWEP_bmp_000004_mir.png"},
+      {"bmp": "YAWEP_bmp_000005_mir.png"},
+      {"bmp": "YAWEP_bmp_000006_mir.png"}
+    ]
+  },
+  {
+    "id": "$ra2.ya.wep.anim.mir.winter",
+    "type": "animation",
+    "width": 3,
+    "height": 5,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "YAWEP_w_bmp_000000_mir.png"},
+      {"bmp": "YAWEP_w_bmp_000001_mir.png"},
+      {"bmp": "YAWEP_w_bmp_000002_mir.png"},
+      {"bmp": "YAWEP_w_bmp_000003_mir.png"},
+      {"bmp": "YAWEP_w_bmp_000004_mir.png"},
+      {"bmp": "YAWEP_w_bmp_000005_mir.png"},
+      {"bmp": "YAWEP_w_bmp_000006_mir.png"}
+    ]
+  },
+  {
+    "id": "$ra2.ya.wep",
+    "author": "Westwood",
+    "title": "Yuri War Factory[zh]尤里战车工厂",
+    "text": "Yuri War Factory. Floating Discs and Masterminds incoming.[zh]尤里战车工厂，飞碟盖特精神车，打得对面想退游。",
+    "type": "decoration",
+    "category": "$ra2.ya.main.cat",
+    "ordinal": 60,
+    "width": 5,
+    "height": 3,
+    "draw ground": true,
+    "rotation aware": true,
+    "frames": [
+      {"bmp": "dummy.png"},
+      {"bmp": "dummy.png"},
+      {"bmp": "dummy.png"},
+      {"bmp": "dummy.png"}
+    ],
+    "preview frames": [
+      {"bmp": "YAWEP_bmp_000000.png"}
+    ],
+    "animation": [
+      {"id": "$ra2.ya.wep.anim", "x": 0, "y": -49},
+      {"id": "$ra2.ya.wep.anim.winter", "in winter": true, "x": 0, "y": -49},
+      {"id": "$ra2.ya.wep.anim.mir", "x": 0, "y": -65},
+      {"id": "$ra2.ya.wep.anim.mir.winter", "in winter": true, "x": 0, "y": -65}
+    ],
+    "frame animation indices": [
+      [0, 1],
+      [2, 3],
+      [0, 1],
+      [2, 3]
+    ]
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "id": "$ra2.tech.calab",
+    "author": "Westwood",
+    "title": "Einstein's Lab[zh]爱因斯坦实验室",
+    "text": "Einstein's Lab. Impenetrable defense, looks familiar.[zh]爱因斯坦实验室，固若金汤的防御，似曾相识啊。",
+    "type": "decoration",
+    "category": "$ra2.ga.supp.cat",
+    "ordinal": 130,
+    "width": 3,
+    "height": 4,
+    "draw ground": true,
+    "rotation aware": true,
+    "frames": [
+      {"bmp": "CALAB_bmp.png"},
+      {"bmp": "CALAB_bmp_mir.png"},
+      {"bmp": "CALAB_bmp.png"},
+      {"bmp": "CALAB_bmp_mir.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CALAB_bmp.png"},
+      {"bmp": "CALAB_bmp_mir.png"},
+      {"bmp": "CALAB_bmp.png"},
+      {"bmp": "CALAB_bmp_mir.png"}
+    ]
+  }
+]

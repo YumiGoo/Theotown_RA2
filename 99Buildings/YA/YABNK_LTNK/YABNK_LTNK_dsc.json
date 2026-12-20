@@ -1,0 +1,26 @@
+[
+  {
+    "id": "$ra2.ya.bnk_ltnk",
+    "author": "Westwood",
+    "title": "Tank Bunker (Lasher)[zh]坦克碉堡·狂风坦克",
+    "text": "Lasher Tank tucked inside a bunker.[zh]纸糊的狂风钻进碉堡，终于有了点安全感。",
+    "type": "decoration",
+    "category": "$ra2.ya.tbnk.cat",
+    "ordinal": 20,
+    "width": 2,
+    "height": 2,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "YABNK_LTNK_rot_0.png"},
+      {"bmp": "YABNK_LTNK_rot_1.png"},
+      {"bmp": "YABNK_LTNK_rot_2.png"},
+      {"bmp": "YABNK_LTNK_rot_3.png"}
+    ],
+    "frames winter": [
+      {"bmp": "YABNK_LTNK_rot_0.png"},
+      {"bmp": "YABNK_LTNK_rot_1.png"},
+      {"bmp": "YABNK_LTNK_rot_2.png"},
+      {"bmp": "YABNK_LTNK_rot_3.png"}
+    ]
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "$ra2.na.tsl.anim",
+    "type": "animation",
+    "width": 1,
+    "height": 1,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "NATSL_bmp_000000.png"},
+      {"bmp": "NATSL_bmp_000001.png"},
+      {"bmp": "NATSL_bmp_000002.png"},
+      {"bmp": "NATSL_bmp_000003.png"},
+      {"bmp": "NATSL_bmp_000004.png"},
+      {"bmp": "NATSL_bmp_000005.png"},
+      {"bmp": "NATSL_bmp_000006.png"},
+      {"bmp": "NATSL_bmp_000007.png"},
+      {"bmp": "NATSL_bmp_000008.png"}
+    ]
+  },
+  {
+    "id": "$ra2.na.tsl.anim.winter",
+    "type": "animation",
+    "width": 1,
+    "height": 1,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "NATSL_w_bmp_000000.png"},
+      {"bmp": "NATSL_w_bmp_000001.png"},
+      {"bmp": "NATSL_w_bmp_000002.png"},
+      {"bmp": "NATSL_w_bmp_000003.png"},
+      {"bmp": "NATSL_w_bmp_000004.png"},
+      {"bmp": "NATSL_w_bmp_000005.png"},
+      {"bmp": "NATSL_w_bmp_000006.png"},
+      {"bmp": "NATSL_w_bmp_000007.png"},
+      {"bmp": "NATSL_w_bmp_000008.png"}
+    ]
+  },
+  {
+    "id": "$ra2.na.tsl",
+    "author": "Westwood",
+    "title": "Tesla Coil[zh]磁暴线圈",
+    "text": "Soviet Tesla Coil, son![zh]磁暴线圈，小子！",
+    "type": "decoration",
+    "category": "$ra2.na.supp.cat",
+    "ordinal": 50,
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "dummy.png"}
+    ],
+    "preview frames": [
+      {"bmp": "NATSL_bmp_000000.png"}
+    ],
+    "animation": [
+      {"id": "$ra2.na.tsl.anim", "x": 0, "y": -39},
+      {"id": "$ra2.na.tsl.anim.winter", "in winter": true, "x": 0, "y": -39}
+    ]
+  }
+]

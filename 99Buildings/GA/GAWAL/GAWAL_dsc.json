@@ -1,0 +1,155 @@
+[
+  {
+    "id": "$ra2.ga.wal",
+    "author": "Westwood",
+    "title": "Allied Fortress Wall (Auto)[zh]盟军围墙（自动拼接）",
+    "text": "Auto-connecting Allied perimeter wall.[zh]可自动拼接的盟军防御围墙。",
+    "type": "decoration",
+    "category": "$ra2.ga.supp.cat",
+    "ordinal": 10,
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frame alignment": true,
+    "frames": [
+      {"bmp": "GAWAL_conn_00.png"},
+      {"bmp": "GAWAL_conn_02.png"},
+      {"bmp": "GAWAL_conn_01.png"},
+      {"bmp": "GAWAL_conn_03.png"},
+      {"bmp": "GAWAL_conn_08.png"},
+      {"bmp": "GAWAL_conn_10.png"},
+      {"bmp": "GAWAL_conn_09.png"},
+      {"bmp": "GAWAL_conn_11.png"},
+      {"bmp": "GAWAL_conn_04.png"},
+      {"bmp": "GAWAL_conn_06.png"},
+      {"bmp": "GAWAL_conn_05.png"},
+      {"bmp": "GAWAL_conn_07.png"},
+      {"bmp": "GAWAL_conn_12.png"},
+      {"bmp": "GAWAL_conn_14.png"},
+      {"bmp": "GAWAL_conn_13.png"},
+      {"bmp": "GAWAL_conn_15.png"}
+    ],
+    "frames winter": [
+      {"bmp": "GAWAL_w_conn_00.png"},
+      {"bmp": "GAWAL_w_conn_02.png"},
+      {"bmp": "GAWAL_w_conn_01.png"},
+      {"bmp": "GAWAL_w_conn_03.png"},
+      {"bmp": "GAWAL_w_conn_08.png"},
+      {"bmp": "GAWAL_w_conn_10.png"},
+      {"bmp": "GAWAL_w_conn_09.png"},
+      {"bmp": "GAWAL_w_conn_11.png"},
+      {"bmp": "GAWAL_w_conn_04.png"},
+      {"bmp": "GAWAL_w_conn_06.png"},
+      {"bmp": "GAWAL_w_conn_05.png"},
+      {"bmp": "GAWAL_w_conn_07.png"},
+      {"bmp": "GAWAL_w_conn_12.png"},
+      {"bmp": "GAWAL_w_conn_14.png"},
+      {"bmp": "GAWAL_w_conn_13.png"},
+      {"bmp": "GAWAL_w_conn_15.png"}
+    ],
+    "preview frames": [{"bmp": "GAWAL_conn_05.png"}]
+  },
+  {
+    "id": "$ra2.ga.wal.post",
+    "author": "Westwood",
+    "title": "Allied Wall Post[zh]盟军围墙·单柱",
+    "text": "Single decorative wall pillar.[zh]单独盟军围墙立柱，方便造景。",
+    "type": "decoration",
+    "category": "$ra2.ga.wall.cat",
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frames": [{"bmp": "GAWAL_conn_00.png"}],
+    "frames winter": [{"bmp": "GAWAL_w_conn_00.png"}]
+  },
+  {
+    "id": "$ra2.ga.wal.line",
+    "author": "Westwood",
+    "title": "Allied Wall Straight[zh]盟军围墙·直段",
+    "text": "Straight wall segments (2 directions).[zh]盟军围墙直段（2向可选），不自动拼接，方便造景。",
+    "type": "decoration",
+    "category": "$ra2.ga.wall.cat",
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "GAWAL_conn_05.png"},
+      {"bmp": "GAWAL_conn_10.png"}
+    ],
+    "frames winter": [
+      {"bmp": "GAWAL_w_conn_05.png"},
+      {"bmp": "GAWAL_w_conn_10.png"}
+    ]
+  },
+  {
+    "id": "$ra2.ga.wal.end",
+    "author": "Westwood",
+    "title": "Allied Wall End[zh]盟军围墙·端头",
+    "text": "Wall end caps (4 directions).[zh]盟军围墙端头（4向可选），方便造景。",
+    "type": "decoration",
+    "category": "$ra2.ga.wall.cat",
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "GAWAL_conn_01.png"},
+      {"bmp": "GAWAL_conn_02.png"},
+      {"bmp": "GAWAL_conn_04.png"},
+      {"bmp": "GAWAL_conn_08.png"}
+    ],
+    "frames winter": [
+      {"bmp": "GAWAL_w_conn_01.png"},
+      {"bmp": "GAWAL_w_conn_02.png"},
+      {"bmp": "GAWAL_w_conn_04.png"},
+      {"bmp": "GAWAL_w_conn_08.png"}
+    ]
+  },
+  {
+    "id": "$ra2.ga.wal.corner",
+    "author": "Westwood",
+    "title": "Allied Wall Corner[zh]盟军围墙·转角",
+    "text": "Wall corners (4 directions).[zh]盟军围墙转角（4向可选），方便造景。",
+    "type": "decoration",
+    "category": "$ra2.ga.wall.cat",
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "GAWAL_conn_03.png"},
+      {"bmp": "GAWAL_conn_06.png"},
+      {"bmp": "GAWAL_conn_09.png"},
+      {"bmp": "GAWAL_conn_12.png"}
+    ],
+    "frames winter": [
+      {"bmp": "GAWAL_w_conn_03.png"},
+      {"bmp": "GAWAL_w_conn_06.png"},
+      {"bmp": "GAWAL_w_conn_09.png"},
+      {"bmp": "GAWAL_w_conn_12.png"}
+    ]
+  },
+  {
+    "id": "$ra2.ga.wal.junction",
+    "author": "Westwood",
+    "title": "Allied Wall Junction[zh]盟军围墙·T字/十字",
+    "text": "T-junctions and 4-way cross wall pieces.[zh]盟军围墙T字口与十字口（5种可选），方便造景。",
+    "type": "decoration",
+    "category": "$ra2.ga.wall.cat",
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "GAWAL_conn_07.png"},
+      {"bmp": "GAWAL_conn_11.png"},
+      {"bmp": "GAWAL_conn_13.png"},
+      {"bmp": "GAWAL_conn_14.png"},
+      {"bmp": "GAWAL_conn_15.png"}
+    ],
+    "frames winter": [
+      {"bmp": "GAWAL_w_conn_07.png"},
+      {"bmp": "GAWAL_w_conn_11.png"},
+      {"bmp": "GAWAL_w_conn_13.png"},
+      {"bmp": "GAWAL_w_conn_14.png"},
+      {"bmp": "GAWAL_w_conn_15.png"}
+    ]
+  }
+]

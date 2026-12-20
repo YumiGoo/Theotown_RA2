@@ -1,0 +1,20 @@
+[
+  {
+    "id": "$ra2.na.tec",
+    "author": "Westwood",
+    "title": "Soviet Battle Lab[zh]苏军作战实验室",
+    "text": "Soviet Battle Lab. Beware of spies.[zh]苏军作战实验室，当心间谍。",
+    "type": "decoration",
+    "category": "$ra2.na.main.cat",
+    "ordinal": 90,
+    "width": 3,
+    "height": 3,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "NATEC_bmp.png"}
+    ],
+    "frames winter": [
+      {"bmp": "NATEC_w_bmp.png"}
+    ]
+  }
+]

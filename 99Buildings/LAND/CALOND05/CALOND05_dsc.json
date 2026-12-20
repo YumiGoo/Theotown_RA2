@@ -1,0 +1,20 @@
+[
+  {
+    "id": "$ra2.land.calond05",
+    "author": "Westwood",
+    "title": "Big Ben[zh]伦敦大本钟",
+    "text": "Allied mega-bunker.[zh]盟军大碉堡。",
+    "type": "decoration",
+    "category": "$ra2.land.cat",
+    "ordinal": 360,
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "CALOND05_bmp.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CALOND05_w_bmp.png"}
+    ]
+  }
+]

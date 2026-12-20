@@ -1,0 +1,20 @@
+[
+  {
+    "id": "$ra2.ya.cmd",
+    "author": "Westwood",
+    "title": "Yuri Lunar Base[zh]月球基地",
+    "text": "Yuri Lunar Base. Not supposed to be on Earth.[zh]尤里月球基地，不太应该出现在地球上。",
+    "type": "decoration",
+    "category": "$ra2.ya.supp.cat",
+    "ordinal": 100,
+    "width": 4,
+    "height": 4,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "YACMD_bmp.png"}
+    ],
+    "frames winter": [
+      {"bmp": "YACMD_w_bmp.png"}
+    ]
+  }
+]

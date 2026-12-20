@@ -1,0 +1,27 @@
+[
+  {
+    "id": "$ra2.land.cawash17",
+    "author": "Westwood",
+    "title": "Natural History Museum[zh]自然历史博物馆",
+    "text": "Natural History Museum. Smash for loot crate.[zh]史密森尼自然历史博物馆，馆藏丰富，尤其是炸开之后掉出来的升级箱子。",
+    "type": "decoration",
+    "category": "$ra2.land.cat",
+    "ordinal": 120,
+    "width": 6,
+    "height": 4,
+    "draw ground": true,
+    "rotation aware": true,
+    "frames": [
+      {"bmp": "CAWASH17_bmp.png"},
+      {"bmp": "CAWASH17_bmp_mir.png"},
+      {"bmp": "CAWASH17_bmp.png"},
+      {"bmp": "CAWASH17_bmp_mir.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CAWASH17_w_bmp.png"},
+      {"bmp": "CAWASH17_w_bmp_mir.png"},
+      {"bmp": "CAWASH17_w_bmp.png"},
+      {"bmp": "CAWASH17_w_bmp_mir.png"}
+    ]
+  }
+]

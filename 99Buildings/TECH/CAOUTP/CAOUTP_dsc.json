@@ -1,0 +1,51 @@
+[
+  {
+    "id": "$ra2.tech.caoutp",
+    "author": "Westwood",
+    "title": "Tech Outpost[zh]科技前哨站",
+    "text": "Tech Outpost. Forward base & repair pad.[zh]科技前哨站，自带维修台的前线据点。",
+    "type": "decoration",
+    "category": "$ra2.tech.cat",
+    "ordinal": 60,
+    "width": 5,
+    "height": 3,
+    "draw ground": true,
+    "rotation aware": true,
+    "frames": [
+      {"bmp": "CAOUTP_rot_0.png"},
+      {"bmp": "CAOUTP_rot_0_mir.png"},
+      {"bmp": "CAOUTP_rot_0.png"},
+      {"bmp": "CAOUTP_rot_0_mir.png"},
+      {"bmp": "CAOUTP_rot_2.png"},
+      {"bmp": "CAOUTP_rot_2_mir.png"},
+      {"bmp": "CAOUTP_rot_2.png"},
+      {"bmp": "CAOUTP_rot_2_mir.png"},
+      {"bmp": "CAOUTP_rot_4.png"},
+      {"bmp": "CAOUTP_rot_4_mir.png"},
+      {"bmp": "CAOUTP_rot_4.png"},
+      {"bmp": "CAOUTP_rot_4_mir.png"},
+      {"bmp": "CAOUTP_rot_6.png"},
+      {"bmp": "CAOUTP_rot_6_mir.png"},
+      {"bmp": "CAOUTP_rot_6.png"},
+      {"bmp": "CAOUTP_rot_6_mir.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CAOUTP_rot_0.png"},
+      {"bmp": "CAOUTP_rot_0_mir.png"},
+      {"bmp": "CAOUTP_rot_0.png"},
+      {"bmp": "CAOUTP_rot_0_mir.png"},
+      {"bmp": "CAOUTP_rot_2.png"},
+      {"bmp": "CAOUTP_rot_2_mir.png"},
+      {"bmp": "CAOUTP_rot_2.png"},
+      {"bmp": "CAOUTP_rot_2_mir.png"},
+      {"bmp": "CAOUTP_rot_4.png"},
+      {"bmp": "CAOUTP_rot_4_mir.png"},
+      {"bmp": "CAOUTP_rot_4.png"},
+      {"bmp": "CAOUTP_rot_4_mir.png"},
+      {"bmp": "CAOUTP_rot_6.png"},
+      {"bmp": "CAOUTP_rot_6_mir.png"},
+      {"bmp": "CAOUTP_rot_6.png"},
+      {"bmp": "CAOUTP_rot_6_mir.png"}
+    ]
+  }
+]

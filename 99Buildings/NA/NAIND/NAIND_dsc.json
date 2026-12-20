@@ -1,0 +1,68 @@
+[
+  {
+    "id": "$ra2.na.ind.anim",
+    "type": "animation",
+    "width": 3,
+    "height": 3,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "NAIND_bmp_000000.png"},
+      {"bmp": "NAIND_bmp_000001.png"},
+      {"bmp": "NAIND_bmp_000002.png"},
+      {"bmp": "NAIND_bmp_000003.png"},
+      {"bmp": "NAIND_bmp_000004.png"},
+      {"bmp": "NAIND_bmp_000005.png"},
+      {"bmp": "NAIND_bmp_000006.png"},
+      {"bmp": "NAIND_bmp_000007.png"},
+      {"bmp": "NAIND_bmp_000008.png"},
+      {"bmp": "NAIND_bmp_000009.png"},
+      {"bmp": "NAIND_bmp_000010.png"},
+      {"bmp": "NAIND_bmp_000011.png"}
+    ]
+  },
+  {
+    "id": "$ra2.na.ind.anim.winter",
+    "type": "animation",
+    "width": 3,
+    "height": 3,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "NAIND_w_bmp_000000.png"},
+      {"bmp": "NAIND_w_bmp_000001.png"},
+      {"bmp": "NAIND_w_bmp_000002.png"},
+      {"bmp": "NAIND_w_bmp_000003.png"},
+      {"bmp": "NAIND_w_bmp_000004.png"},
+      {"bmp": "NAIND_w_bmp_000005.png"},
+      {"bmp": "NAIND_w_bmp_000006.png"},
+      {"bmp": "NAIND_w_bmp_000007.png"},
+      {"bmp": "NAIND_w_bmp_000008.png"},
+      {"bmp": "NAIND_w_bmp_000009.png"},
+      {"bmp": "NAIND_w_bmp_000010.png"},
+      {"bmp": "NAIND_w_bmp_000011.png"}
+    ]
+  },
+  {
+    "id": "$ra2.na.ind",
+    "author": "Westwood",
+    "title": "Industrial Plant[zh]工业工厂",
+    "text": "Industrial Plant. 25% off Rhino rush![zh]工业工厂，天启打七五折，犀牛海启动！",
+    "type": "decoration",
+    "category": "$ra2.na.main.cat",
+    "ordinal": 110,
+    "width": 3,
+    "height": 3,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "dummy.png"}
+    ],
+    "preview frames": [
+      {"bmp": "NAIND_bmp_000000.png"}
+    ],
+    "animation": [
+      {"id": "$ra2.na.ind.anim", "x": 0, "y": -79},
+      {"id": "$ra2.na.ind.anim.winter", "in winter": true, "x": 0, "y": -79}
+    ]
+  }
+]

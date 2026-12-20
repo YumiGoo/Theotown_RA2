@@ -1,0 +1,20 @@
+[
+  {
+    "id": "$ra2.wall.carus02b",
+    "author": "Westwood",
+    "title": "Kremlin Small Tower[zh]克里姆林宫小角楼",
+    "text": "Garrisonable small Kremlin watchtower.[zh]克里姆林宫小角楼，搭配红砖城墙和端头造景刚刚好。",
+    "type": "decoration",
+    "category": "$ra2.wall.cat",
+    "ordinal": 50,
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "CARUS02B_bmp.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CARUS02B_w_bmp.png"}
+    ]
+  }
+]

@@ -1,0 +1,64 @@
+[
+  {
+    "id": "$ra2.na.ncr.anim",
+    "type": "animation",
+    "width": 4,
+    "height": 4,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "NANCR_bmp_000000.png"},
+      {"bmp": "NANCR_bmp_000001.png"},
+      {"bmp": "NANCR_bmp_000002.png"},
+      {"bmp": "NANCR_bmp_000003.png"},
+      {"bmp": "NANCR_bmp_000004.png"},
+      {"bmp": "NANCR_bmp_000005.png"},
+      {"bmp": "NANCR_bmp_000006.png"},
+      {"bmp": "NANCR_bmp_000007.png"},
+      {"bmp": "NANCR_bmp_000008.png"},
+      {"bmp": "NANCR_bmp_000009.png"}
+    ]
+  },
+  {
+    "id": "$ra2.na.ncr.anim.winter",
+    "type": "animation",
+    "width": 4,
+    "height": 4,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "NANCR_w_bmp_000000.png"},
+      {"bmp": "NANCR_w_bmp_000001.png"},
+      {"bmp": "NANCR_w_bmp_000002.png"},
+      {"bmp": "NANCR_w_bmp_000003.png"},
+      {"bmp": "NANCR_w_bmp_000004.png"},
+      {"bmp": "NANCR_w_bmp_000005.png"},
+      {"bmp": "NANCR_w_bmp_000006.png"},
+      {"bmp": "NANCR_w_bmp_000007.png"},
+      {"bmp": "NANCR_w_bmp_000008.png"},
+      {"bmp": "NANCR_w_bmp_000009.png"}
+    ]
+  },
+  {
+    "id": "$ra2.na.ncr",
+    "author": "Westwood",
+    "title": "Soviet Nuclear Reactor[zh]核子反应炉",
+    "text": "Soviet Nuclear Reactor. Well known as advanced base defense.[zh]苏军核子反应炉，知名大电，先进基地防御。",
+    "type": "decoration",
+    "category": "$ra2.na.main.cat",
+    "ordinal": 100,
+    "width": 4,
+    "height": 4,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "dummy.png"}
+    ],
+    "preview frames": [
+      {"bmp": "NANCR_bmp_000000.png"}
+    ],
+    "animation": [
+      {"id": "$ra2.na.ncr.anim", "x": 0, "y": -51},
+      {"id": "$ra2.na.ncr.anim.winter", "in winter": true, "x": 0, "y": -51}
+    ]
+  }
+]

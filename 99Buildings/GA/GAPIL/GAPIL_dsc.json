@@ -1,0 +1,20 @@
+[
+  {
+    "id": "$ra2.ga.pil",
+    "author": "Westwood",
+    "title": "Allied Pillbox[zh]盟军碉堡",
+    "text": "Allied Pillbox, strong, unbreakable.[zh]盟军碉堡，一种强大的泛用性兵器。",
+    "type": "decoration",
+    "category": "$ra2.ga.supp.cat",
+    "ordinal": 20,
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "GAPIL_bmp.png"}
+    ],
+    "frames winter": [
+      {"bmp": "GAPIL_w_bmp.png"}
+    ]
+  }
+]

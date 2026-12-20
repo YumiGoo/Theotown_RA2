@@ -1,0 +1,155 @@
+[
+  {
+    "id": "$ra2.ya.wal",
+    "author": "Westwood",
+    "title": "Citadel Wall (Auto)[zh]尤里围墙（自动拼接）",
+    "text": "Auto-connecting Yuri Citadel Wall.[zh]可自动拼接的尤里要塞围墙。",
+    "type": "decoration",
+    "category": "$ra2.ya.supp.cat",
+    "ordinal": 10,
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frame alignment": true,
+    "frames": [
+      {"bmp": "YAWAL_conn_00.png"},
+      {"bmp": "YAWAL_conn_02.png"},
+      {"bmp": "YAWAL_conn_01.png"},
+      {"bmp": "YAWAL_conn_03.png"},
+      {"bmp": "YAWAL_conn_08.png"},
+      {"bmp": "YAWAL_conn_10.png"},
+      {"bmp": "YAWAL_conn_09.png"},
+      {"bmp": "YAWAL_conn_11.png"},
+      {"bmp": "YAWAL_conn_04.png"},
+      {"bmp": "YAWAL_conn_06.png"},
+      {"bmp": "YAWAL_conn_05.png"},
+      {"bmp": "YAWAL_conn_07.png"},
+      {"bmp": "YAWAL_conn_12.png"},
+      {"bmp": "YAWAL_conn_14.png"},
+      {"bmp": "YAWAL_conn_13.png"},
+      {"bmp": "YAWAL_conn_15.png"}
+    ],
+    "frames winter": [
+      {"bmp": "YAWAL_w_conn_00.png"},
+      {"bmp": "YAWAL_w_conn_02.png"},
+      {"bmp": "YAWAL_w_conn_01.png"},
+      {"bmp": "YAWAL_w_conn_03.png"},
+      {"bmp": "YAWAL_w_conn_08.png"},
+      {"bmp": "YAWAL_w_conn_10.png"},
+      {"bmp": "YAWAL_w_conn_09.png"},
+      {"bmp": "YAWAL_w_conn_11.png"},
+      {"bmp": "YAWAL_w_conn_04.png"},
+      {"bmp": "YAWAL_w_conn_06.png"},
+      {"bmp": "YAWAL_w_conn_05.png"},
+      {"bmp": "YAWAL_w_conn_07.png"},
+      {"bmp": "YAWAL_w_conn_12.png"},
+      {"bmp": "YAWAL_w_conn_14.png"},
+      {"bmp": "YAWAL_w_conn_13.png"},
+      {"bmp": "YAWAL_w_conn_15.png"}
+    ],
+    "preview frames": [{"bmp": "YAWAL_conn_05.png"}]
+  },
+  {
+    "id": "$ra2.ya.wal.post",
+    "author": "Westwood",
+    "title": "Yuri Wall Post[zh]尤里围墙·单柱",
+    "text": "Single decorative wall pillar.[zh]单独尤里围墙立柱，方便造景。",
+    "type": "decoration",
+    "category": "$ra2.ya.wall.cat",
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frames": [{"bmp": "YAWAL_conn_00.png"}],
+    "frames winter": [{"bmp": "YAWAL_w_conn_00.png"}]
+  },
+  {
+    "id": "$ra2.ya.wal.line",
+    "author": "Westwood",
+    "title": "Yuri Wall Straight[zh]尤里围墙·直段",
+    "text": "Straight wall segments (2 directions).[zh]尤里围墙直段（2向可选），不自动拼接，方便造景。",
+    "type": "decoration",
+    "category": "$ra2.ya.wall.cat",
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "YAWAL_conn_05.png"},
+      {"bmp": "YAWAL_conn_10.png"}
+    ],
+    "frames winter": [
+      {"bmp": "YAWAL_w_conn_05.png"},
+      {"bmp": "YAWAL_w_conn_10.png"}
+    ]
+  },
+  {
+    "id": "$ra2.ya.wal.end",
+    "author": "Westwood",
+    "title": "Yuri Wall End[zh]尤里围墙·端头",
+    "text": "Wall end caps (4 directions).[zh]尤里围墙端头（4向可选），方便造景。",
+    "type": "decoration",
+    "category": "$ra2.ya.wall.cat",
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "YAWAL_conn_01.png"},
+      {"bmp": "YAWAL_conn_02.png"},
+      {"bmp": "YAWAL_conn_04.png"},
+      {"bmp": "YAWAL_conn_08.png"}
+    ],
+    "frames winter": [
+      {"bmp": "YAWAL_w_conn_01.png"},
+      {"bmp": "YAWAL_w_conn_02.png"},
+      {"bmp": "YAWAL_w_conn_04.png"},
+      {"bmp": "YAWAL_w_conn_08.png"}
+    ]
+  },
+  {
+    "id": "$ra2.ya.wal.corner",
+    "author": "Westwood",
+    "title": "Yuri Wall Corner[zh]尤里围墙·转角",
+    "text": "Wall corners (4 directions).[zh]尤里围墙转角（4向可选），方便造景。",
+    "type": "decoration",
+    "category": "$ra2.ya.wall.cat",
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "YAWAL_conn_03.png"},
+      {"bmp": "YAWAL_conn_06.png"},
+      {"bmp": "YAWAL_conn_09.png"},
+      {"bmp": "YAWAL_conn_12.png"}
+    ],
+    "frames winter": [
+      {"bmp": "YAWAL_w_conn_03.png"},
+      {"bmp": "YAWAL_w_conn_06.png"},
+      {"bmp": "YAWAL_w_conn_09.png"},
+      {"bmp": "YAWAL_w_conn_12.png"}
+    ]
+  },
+  {
+    "id": "$ra2.ya.wal.junction",
+    "author": "Westwood",
+    "title": "Yuri Wall Junction[zh]尤里围墙·T字/十字",
+    "text": "T-junctions and 4-way cross wall pieces.[zh]尤里围墙T字口与十字口（5种可选），方便造景。",
+    "type": "decoration",
+    "category": "$ra2.ya.wall.cat",
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "YAWAL_conn_07.png"},
+      {"bmp": "YAWAL_conn_11.png"},
+      {"bmp": "YAWAL_conn_13.png"},
+      {"bmp": "YAWAL_conn_14.png"},
+      {"bmp": "YAWAL_conn_15.png"}
+    ],
+    "frames winter": [
+      {"bmp": "YAWAL_w_conn_07.png"},
+      {"bmp": "YAWAL_w_conn_11.png"},
+      {"bmp": "YAWAL_w_conn_13.png"},
+      {"bmp": "YAWAL_w_conn_14.png"},
+      {"bmp": "YAWAL_w_conn_15.png"}
+    ]
+  }
+]

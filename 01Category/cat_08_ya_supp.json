@@ -1,0 +1,11 @@
+[
+  {
+    "id": "$ra2.ya.supp.cat",
+    "type": "category",
+    "category": "$ra2.cat",
+    "ordinal": 6,
+    "frames": [{"bmp": "YR_SUPP.png"}],
+    "title": "Yuri Support[zh]尤里支援建筑",
+    "text": "Yuri defenses & superweapons.[zh]尤里防御、特殊与超级武器建筑。"
+  }
+]

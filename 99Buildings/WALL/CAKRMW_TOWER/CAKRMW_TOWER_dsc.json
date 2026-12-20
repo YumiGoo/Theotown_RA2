@@ -1,0 +1,52 @@
+[
+  {
+    "id": "$ra2.wall.cakrmw_tower",
+    "author": "Westwood",
+    "title": "Kremlin Wall (Auto Towers)[zh]克里姆林宫围墙（自动角楼）",
+    "text": "Auto-connecting Kremlin wall with corner towers & clock towers.[zh]自带角楼与钟楼的克里姆林宫城墙，拉一条防线自动在转角立大角楼、端头立小角楼、交汇处立钟楼！",
+    "type": "decoration",
+    "category": "$ra2.wall.cat",
+    "ordinal": 30,
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frame alignment": true,
+    "frames": [
+      {"bmp": "CAKRMW_TOWER_conn_00.png"},
+      {"bmp": "CAKRMW_TOWER_conn_02.png"},
+      {"bmp": "CAKRMW_TOWER_conn_01.png"},
+      {"bmp": "CAKRMW_TOWER_conn_03.png"},
+      {"bmp": "CAKRMW_TOWER_conn_08.png"},
+      {"bmp": "CAKRMW_TOWER_conn_10.png"},
+      {"bmp": "CAKRMW_TOWER_conn_09.png"},
+      {"bmp": "CAKRMW_TOWER_conn_11.png"},
+      {"bmp": "CAKRMW_TOWER_conn_04.png"},
+      {"bmp": "CAKRMW_TOWER_conn_06.png"},
+      {"bmp": "CAKRMW_TOWER_conn_05.png"},
+      {"bmp": "CAKRMW_TOWER_conn_07.png"},
+      {"bmp": "CAKRMW_TOWER_conn_12.png"},
+      {"bmp": "CAKRMW_TOWER_conn_14.png"},
+      {"bmp": "CAKRMW_TOWER_conn_13.png"},
+      {"bmp": "CAKRMW_TOWER_conn_15.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CAKRMW_TOWER_w_conn_00.png"},
+      {"bmp": "CAKRMW_TOWER_w_conn_02.png"},
+      {"bmp": "CAKRMW_TOWER_w_conn_01.png"},
+      {"bmp": "CAKRMW_TOWER_w_conn_03.png"},
+      {"bmp": "CAKRMW_TOWER_w_conn_08.png"},
+      {"bmp": "CAKRMW_TOWER_w_conn_10.png"},
+      {"bmp": "CAKRMW_TOWER_w_conn_09.png"},
+      {"bmp": "CAKRMW_TOWER_w_conn_11.png"},
+      {"bmp": "CAKRMW_TOWER_w_conn_04.png"},
+      {"bmp": "CAKRMW_TOWER_w_conn_06.png"},
+      {"bmp": "CAKRMW_TOWER_w_conn_05.png"},
+      {"bmp": "CAKRMW_TOWER_w_conn_07.png"},
+      {"bmp": "CAKRMW_TOWER_w_conn_12.png"},
+      {"bmp": "CAKRMW_TOWER_w_conn_14.png"},
+      {"bmp": "CAKRMW_TOWER_w_conn_13.png"},
+      {"bmp": "CAKRMW_TOWER_w_conn_15.png"}
+    ],
+    "preview frames": [{"bmp": "CAKRMW_TOWER_conn_03.png"}]
+  }
+]

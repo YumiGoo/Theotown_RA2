@@ -1,0 +1,11 @@
+[
+  {
+    "id": "$ra2.wall.man.cat",
+    "type": "category",
+    "category": "$ra2.wall.cat",
+    "ordinal": 1,
+    "frames": [{"bmp": "WALL_MAN.png"}],
+    "title": "Manual Wall Pieces[zh]手动围墙造景",
+    "text": "Single-segment non-connecting walls for detailing.[zh]各式中立与战役围墙单段造景件（不自动拼接）。"
+  }
+]

@@ -1,0 +1,155 @@
+[
+  {
+    "id": "$ra2.na.wal",
+    "author": "Westwood",
+    "title": "Soviet Fortress Wall (Auto)[zh]苏军围墙（自动拼接）",
+    "text": "Auto-connecting Soviet perimeter wall.[zh]可自动拼接的苏军防御围墙。",
+    "type": "decoration",
+    "category": "$ra2.na.supp.cat",
+    "ordinal": 10,
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frame alignment": true,
+    "frames": [
+      {"bmp": "NAWAL_conn_00.png"},
+      {"bmp": "NAWAL_conn_02.png"},
+      {"bmp": "NAWAL_conn_01.png"},
+      {"bmp": "NAWAL_conn_03.png"},
+      {"bmp": "NAWAL_conn_08.png"},
+      {"bmp": "NAWAL_conn_10.png"},
+      {"bmp": "NAWAL_conn_09.png"},
+      {"bmp": "NAWAL_conn_11.png"},
+      {"bmp": "NAWAL_conn_04.png"},
+      {"bmp": "NAWAL_conn_06.png"},
+      {"bmp": "NAWAL_conn_05.png"},
+      {"bmp": "NAWAL_conn_07.png"},
+      {"bmp": "NAWAL_conn_12.png"},
+      {"bmp": "NAWAL_conn_14.png"},
+      {"bmp": "NAWAL_conn_13.png"},
+      {"bmp": "NAWAL_conn_15.png"}
+    ],
+    "frames winter": [
+      {"bmp": "NAWAL_w_conn_00.png"},
+      {"bmp": "NAWAL_w_conn_02.png"},
+      {"bmp": "NAWAL_w_conn_01.png"},
+      {"bmp": "NAWAL_w_conn_03.png"},
+      {"bmp": "NAWAL_w_conn_08.png"},
+      {"bmp": "NAWAL_w_conn_10.png"},
+      {"bmp": "NAWAL_w_conn_09.png"},
+      {"bmp": "NAWAL_w_conn_11.png"},
+      {"bmp": "NAWAL_w_conn_04.png"},
+      {"bmp": "NAWAL_w_conn_06.png"},
+      {"bmp": "NAWAL_w_conn_05.png"},
+      {"bmp": "NAWAL_w_conn_07.png"},
+      {"bmp": "NAWAL_w_conn_12.png"},
+      {"bmp": "NAWAL_w_conn_14.png"},
+      {"bmp": "NAWAL_w_conn_13.png"},
+      {"bmp": "NAWAL_w_conn_15.png"}
+    ],
+    "preview frames": [{"bmp": "NAWAL_conn_05.png"}]
+  },
+  {
+    "id": "$ra2.na.wal.post",
+    "author": "Westwood",
+    "title": "Soviet Wall Post[zh]苏军围墙·单柱",
+    "text": "Single decorative wall pillar.[zh]单独苏军围墙立柱，方便造景。",
+    "type": "decoration",
+    "category": "$ra2.na.wall.cat",
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frames": [{"bmp": "NAWAL_conn_00.png"}],
+    "frames winter": [{"bmp": "NAWAL_w_conn_00.png"}]
+  },
+  {
+    "id": "$ra2.na.wal.line",
+    "author": "Westwood",
+    "title": "Soviet Wall Straight[zh]苏军围墙·直段",
+    "text": "Straight wall segments (2 directions).[zh]苏军围墙直段（2向可选），不自动拼接，方便造景。",
+    "type": "decoration",
+    "category": "$ra2.na.wall.cat",
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "NAWAL_conn_05.png"},
+      {"bmp": "NAWAL_conn_10.png"}
+    ],
+    "frames winter": [
+      {"bmp": "NAWAL_w_conn_05.png"},
+      {"bmp": "NAWAL_w_conn_10.png"}
+    ]
+  },
+  {
+    "id": "$ra2.na.wal.end",
+    "author": "Westwood",
+    "title": "Soviet Wall End[zh]苏军围墙·端头",
+    "text": "Wall end caps (4 directions).[zh]苏军围墙端头（4向可选），方便造景。",
+    "type": "decoration",
+    "category": "$ra2.na.wall.cat",
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "NAWAL_conn_01.png"},
+      {"bmp": "NAWAL_conn_02.png"},
+      {"bmp": "NAWAL_conn_04.png"},
+      {"bmp": "NAWAL_conn_08.png"}
+    ],
+    "frames winter": [
+      {"bmp": "NAWAL_w_conn_01.png"},
+      {"bmp": "NAWAL_w_conn_02.png"},
+      {"bmp": "NAWAL_w_conn_04.png"},
+      {"bmp": "NAWAL_w_conn_08.png"}
+    ]
+  },
+  {
+    "id": "$ra2.na.wal.corner",
+    "author": "Westwood",
+    "title": "Soviet Wall Corner[zh]苏军围墙·转角",
+    "text": "Wall corners (4 directions).[zh]苏军围墙转角（4向可选），方便造景。",
+    "type": "decoration",
+    "category": "$ra2.na.wall.cat",
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "NAWAL_conn_03.png"},
+      {"bmp": "NAWAL_conn_06.png"},
+      {"bmp": "NAWAL_conn_09.png"},
+      {"bmp": "NAWAL_conn_12.png"}
+    ],
+    "frames winter": [
+      {"bmp": "NAWAL_w_conn_03.png"},
+      {"bmp": "NAWAL_w_conn_06.png"},
+      {"bmp": "NAWAL_w_conn_09.png"},
+      {"bmp": "NAWAL_w_conn_12.png"}
+    ]
+  },
+  {
+    "id": "$ra2.na.wal.junction",
+    "author": "Westwood",
+    "title": "Soviet Wall Junction[zh]苏军围墙·T字/十字",
+    "text": "T-junctions and 4-way cross wall pieces.[zh]苏军围墙T字口与十字口（5种可选），方便造景。",
+    "type": "decoration",
+    "category": "$ra2.na.wall.cat",
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "NAWAL_conn_07.png"},
+      {"bmp": "NAWAL_conn_11.png"},
+      {"bmp": "NAWAL_conn_13.png"},
+      {"bmp": "NAWAL_conn_14.png"},
+      {"bmp": "NAWAL_conn_15.png"}
+    ],
+    "frames winter": [
+      {"bmp": "NAWAL_w_conn_07.png"},
+      {"bmp": "NAWAL_w_conn_11.png"},
+      {"bmp": "NAWAL_w_conn_13.png"},
+      {"bmp": "NAWAL_w_conn_14.png"},
+      {"bmp": "NAWAL_w_conn_15.png"}
+    ]
+  }
+]

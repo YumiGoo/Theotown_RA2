@@ -1,0 +1,64 @@
+[
+  {
+    "id": "$ra2.ya.clo.anim",
+    "type": "animation",
+    "width": 2,
+    "height": 2,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "YACLO_bmp_000000.png"},
+      {"bmp": "YACLO_bmp_000001.png"},
+      {"bmp": "YACLO_bmp_000002.png"},
+      {"bmp": "YACLO_bmp_000003.png"},
+      {"bmp": "YACLO_bmp_000004.png"},
+      {"bmp": "YACLO_bmp_000005.png"},
+      {"bmp": "YACLO_bmp_000006.png"},
+      {"bmp": "YACLO_bmp_000007.png"},
+      {"bmp": "YACLO_bmp_000008.png"},
+      {"bmp": "YACLO_bmp_000009.png"}
+    ]
+  },
+  {
+    "id": "$ra2.ya.clo.anim.winter",
+    "type": "animation",
+    "width": 2,
+    "height": 2,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "YACLO_w_bmp_000000.png"},
+      {"bmp": "YACLO_w_bmp_000001.png"},
+      {"bmp": "YACLO_w_bmp_000002.png"},
+      {"bmp": "YACLO_w_bmp_000003.png"},
+      {"bmp": "YACLO_w_bmp_000004.png"},
+      {"bmp": "YACLO_w_bmp_000005.png"},
+      {"bmp": "YACLO_w_bmp_000006.png"},
+      {"bmp": "YACLO_w_bmp_000007.png"},
+      {"bmp": "YACLO_w_bmp_000008.png"},
+      {"bmp": "YACLO_w_bmp_000009.png"}
+    ]
+  },
+  {
+    "id": "$ra2.ya.clo",
+    "author": "Westwood",
+    "title": "Cloning Vats[zh]尤里复制中心",
+    "text": "Yuri Cloning Vats, taken from Soviet Cloning Vats.[zh]尤里复制中心，换了个标贴上去。",
+    "type": "decoration",
+    "category": "$ra2.ya.supp.cat",
+    "ordinal": 40,
+    "width": 2,
+    "height": 2,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "dummy.png"}
+    ],
+    "preview frames": [
+      {"bmp": "YACLO_bmp_000000.png"}
+    ],
+    "animation": [
+      {"id": "$ra2.ya.clo.anim", "x": 0, "y": -59},
+      {"id": "$ra2.ya.clo.anim.winter", "in winter": true, "x": 0, "y": -59}
+    ]
+  }
+]

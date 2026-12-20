@@ -1,0 +1,155 @@
+[
+  {
+    "id": "$ra2.wall.cakrmw",
+    "author": "Westwood",
+    "title": "Kremlin Wall[zh]克里姆林宫围墙",
+    "text": "Iconic red-brick Kremlin fortress wall.[zh]莫斯科红场同款红砖城墙，气势拉满的苏维埃地标围墙。",
+    "type": "decoration",
+    "category": "$ra2.wall.cat",
+    "ordinal": 20,
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frame alignment": true,
+    "frames": [
+      {"bmp": "CAKRMW_conn_00.png"},
+      {"bmp": "CAKRMW_conn_02.png"},
+      {"bmp": "CAKRMW_conn_01.png"},
+      {"bmp": "CAKRMW_conn_03.png"},
+      {"bmp": "CAKRMW_conn_08.png"},
+      {"bmp": "CAKRMW_conn_10.png"},
+      {"bmp": "CAKRMW_conn_09.png"},
+      {"bmp": "CAKRMW_conn_11.png"},
+      {"bmp": "CAKRMW_conn_04.png"},
+      {"bmp": "CAKRMW_conn_06.png"},
+      {"bmp": "CAKRMW_conn_05.png"},
+      {"bmp": "CAKRMW_conn_07.png"},
+      {"bmp": "CAKRMW_conn_12.png"},
+      {"bmp": "CAKRMW_conn_14.png"},
+      {"bmp": "CAKRMW_conn_13.png"},
+      {"bmp": "CAKRMW_conn_15.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CAKRMW_w_conn_00.png"},
+      {"bmp": "CAKRMW_w_conn_02.png"},
+      {"bmp": "CAKRMW_w_conn_01.png"},
+      {"bmp": "CAKRMW_w_conn_03.png"},
+      {"bmp": "CAKRMW_w_conn_08.png"},
+      {"bmp": "CAKRMW_w_conn_10.png"},
+      {"bmp": "CAKRMW_w_conn_09.png"},
+      {"bmp": "CAKRMW_w_conn_11.png"},
+      {"bmp": "CAKRMW_w_conn_04.png"},
+      {"bmp": "CAKRMW_w_conn_06.png"},
+      {"bmp": "CAKRMW_w_conn_05.png"},
+      {"bmp": "CAKRMW_w_conn_07.png"},
+      {"bmp": "CAKRMW_w_conn_12.png"},
+      {"bmp": "CAKRMW_w_conn_14.png"},
+      {"bmp": "CAKRMW_w_conn_13.png"},
+      {"bmp": "CAKRMW_w_conn_15.png"}
+    ],
+    "preview frames": [{"bmp": "CAKRMW_conn_05.png"}]
+  },
+  {
+    "id": "$ra2.wall.cakrmw.post",
+    "author": "Westwood",
+    "title": "Kremlin Wall Post[zh]克里姆林宫围墙·单柱",
+    "text": "Single decorative wall pillar.[zh]单独克里姆林宫围墙立柱，方便造景。",
+    "type": "decoration",
+    "category": "$ra2.wall.man.cat",
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frames": [{"bmp": "CAKRMW_conn_00.png"}],
+    "frames winter": [{"bmp": "CAKRMW_w_conn_00.png"}]
+  },
+  {
+    "id": "$ra2.wall.cakrmw.line",
+    "author": "Westwood",
+    "title": "Kremlin Wall Straight[zh]克里姆林宫围墙·直段",
+    "text": "Straight wall segments (2 directions).[zh]克里姆林宫围墙直段（2向可选），不自动拼接，方便造景。",
+    "type": "decoration",
+    "category": "$ra2.wall.man.cat",
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "CAKRMW_conn_05.png"},
+      {"bmp": "CAKRMW_conn_10.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CAKRMW_w_conn_05.png"},
+      {"bmp": "CAKRMW_w_conn_10.png"}
+    ]
+  },
+  {
+    "id": "$ra2.wall.cakrmw.end",
+    "author": "Westwood",
+    "title": "Kremlin Wall End[zh]克里姆林宫围墙·端头",
+    "text": "Wall end caps (4 directions).[zh]克里姆林宫围墙端头（4向可选），方便造景。",
+    "type": "decoration",
+    "category": "$ra2.wall.man.cat",
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "CAKRMW_conn_01.png"},
+      {"bmp": "CAKRMW_conn_02.png"},
+      {"bmp": "CAKRMW_conn_04.png"},
+      {"bmp": "CAKRMW_conn_08.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CAKRMW_w_conn_01.png"},
+      {"bmp": "CAKRMW_w_conn_02.png"},
+      {"bmp": "CAKRMW_w_conn_04.png"},
+      {"bmp": "CAKRMW_w_conn_08.png"}
+    ]
+  },
+  {
+    "id": "$ra2.wall.cakrmw.corner",
+    "author": "Westwood",
+    "title": "Kremlin Wall Corner[zh]克里姆林宫围墙·转角",
+    "text": "Wall corners (4 directions).[zh]克里姆林宫围墙转角（4向可选），方便造景。",
+    "type": "decoration",
+    "category": "$ra2.wall.man.cat",
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "CAKRMW_conn_03.png"},
+      {"bmp": "CAKRMW_conn_06.png"},
+      {"bmp": "CAKRMW_conn_09.png"},
+      {"bmp": "CAKRMW_conn_12.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CAKRMW_w_conn_03.png"},
+      {"bmp": "CAKRMW_w_conn_06.png"},
+      {"bmp": "CAKRMW_w_conn_09.png"},
+      {"bmp": "CAKRMW_w_conn_12.png"}
+    ]
+  },
+  {
+    "id": "$ra2.wall.cakrmw.junction",
+    "author": "Westwood",
+    "title": "Kremlin Wall Junction[zh]克里姆林宫围墙·T字/十字",
+    "text": "T-junctions and 4-way cross wall pieces.[zh]克里姆林宫围墙T字口与十字口（5种可选），方便造景。",
+    "type": "decoration",
+    "category": "$ra2.wall.man.cat",
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "CAKRMW_conn_07.png"},
+      {"bmp": "CAKRMW_conn_11.png"},
+      {"bmp": "CAKRMW_conn_13.png"},
+      {"bmp": "CAKRMW_conn_14.png"},
+      {"bmp": "CAKRMW_conn_15.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CAKRMW_w_conn_07.png"},
+      {"bmp": "CAKRMW_w_conn_11.png"},
+      {"bmp": "CAKRMW_w_conn_13.png"},
+      {"bmp": "CAKRMW_w_conn_14.png"},
+      {"bmp": "CAKRMW_w_conn_15.png"}
+    ]
+  }
+]

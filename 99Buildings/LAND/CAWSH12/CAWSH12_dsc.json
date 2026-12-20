@@ -1,0 +1,20 @@
+[
+  {
+    "id": "$ra2.land.cawsh12",
+    "author": "Westwood",
+    "title": "Washington Monument[zh]华盛顿纪念碑",
+    "text": "Washington Monument. Another crate hiding inside.[zh]华盛顿纪念碑，这根大柱子拆开里面也有箱子，红警拆迁办狂喜。",
+    "type": "decoration",
+    "category": "$ra2.land.cat",
+    "ordinal": 50,
+    "width": 3,
+    "height": 3,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "CAWSH12_bmp.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CAWSH12_w_bmp.png"}
+    ]
+  }
+]

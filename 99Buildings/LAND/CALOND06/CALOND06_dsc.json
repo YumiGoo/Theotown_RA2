@@ -1,0 +1,20 @@
+[
+  {
+    "id": "$ra2.land.calond06",
+    "author": "Westwood",
+    "title": "Tower of London[zh]伦敦塔",
+    "text": "English Castle Age Landmark.[zh]英格兰城堡时代地标。",
+    "type": "decoration",
+    "category": "$ra2.land.cat",
+    "ordinal": 370,
+    "width": 4,
+    "height": 4,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "CALOND06_bmp.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CALOND06_w_bmp.png"}
+    ]
+  }
+]

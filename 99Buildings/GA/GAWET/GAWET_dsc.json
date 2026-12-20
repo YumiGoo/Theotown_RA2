@@ -1,0 +1,66 @@
+[
+  {
+    "id": "$ra2.ga.wet.anim",
+    "type": "animation",
+    "width": 3,
+    "height": 3,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "GAWET_bmp_000000.png"},
+      {"bmp": "GAWET_bmp_000001.png"},
+      {"bmp": "GAWET_bmp_000002.png"},
+      {"bmp": "GAWET_bmp_000003.png"},
+      {"bmp": "GAWET_bmp_000004.png"},
+      {"bmp": "GAWET_bmp_000005.png"},
+      {"bmp": "GAWET_bmp_000006.png"},
+      {"bmp": "GAWET_bmp_000007.png"},
+      {"bmp": "GAWET_bmp_000008.png"},
+      {"bmp": "GAWET_bmp_000009.png"},
+      {"bmp": "GAWET_bmp_000010.png"}
+    ]
+  },
+  {
+    "id": "$ra2.ga.wet.anim.winter",
+    "type": "animation",
+    "width": 3,
+    "height": 3,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "GAWET_w_bmp_000000.png"},
+      {"bmp": "GAWET_w_bmp_000001.png"},
+      {"bmp": "GAWET_w_bmp_000002.png"},
+      {"bmp": "GAWET_w_bmp_000003.png"},
+      {"bmp": "GAWET_w_bmp_000004.png"},
+      {"bmp": "GAWET_w_bmp_000005.png"},
+      {"bmp": "GAWET_w_bmp_000006.png"},
+      {"bmp": "GAWET_w_bmp_000007.png"},
+      {"bmp": "GAWET_w_bmp_000008.png"},
+      {"bmp": "GAWET_w_bmp_000009.png"},
+      {"bmp": "GAWET_w_bmp_000010.png"}
+    ]
+  },
+  {
+    "id": "$ra2.ga.wet",
+    "author": "Westwood",
+    "title": "Weather Control (Charged)[zh]天气控制器（就绪）",
+    "text": "Warning: Lightning Storm created. Prepare for lag.[zh]天气控制器，警告：闪电风暴已就绪，你的电脑和对手基地即将一起卡顿。",
+    "type": "decoration",
+    "category": "$ra2.ga.supp.cat",
+    "ordinal": 100,
+    "width": 3,
+    "height": 3,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "dummy.png"}
+    ],
+    "preview frames": [
+      {"bmp": "GAWET_bmp_000000.png"}
+    ],
+    "animation": [
+      {"id": "$ra2.ga.wet.anim", "x": 0, "y": -41},
+      {"id": "$ra2.ga.wet.anim.winter", "in winter": true, "x": 0, "y": -41}
+    ]
+  }
+]

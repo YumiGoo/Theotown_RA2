@@ -1,0 +1,88 @@
+[
+  {
+    "id": "$ra2.na.ref.anim",
+    "type": "animation",
+    "width": 4,
+    "height": 3,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "NAREF_bmp_000000.png"},
+      {"bmp": "NAREF_bmp_000001.png"},
+      {"bmp": "NAREF_bmp_000002.png"}
+    ]
+  },
+  {
+    "id": "$ra2.na.ref.anim.winter",
+    "type": "animation",
+    "width": 4,
+    "height": 3,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "NAREF_w_bmp_000000.png"},
+      {"bmp": "NAREF_w_bmp_000001.png"},
+      {"bmp": "NAREF_w_bmp_000002.png"}
+    ]
+  },
+  {
+    "id": "$ra2.na.ref.anim.mir",
+    "type": "animation",
+    "width": 3,
+    "height": 4,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "NAREF_bmp_000000_mir.png"},
+      {"bmp": "NAREF_bmp_000001_mir.png"},
+      {"bmp": "NAREF_bmp_000002_mir.png"}
+    ]
+  },
+  {
+    "id": "$ra2.na.ref.anim.mir.winter",
+    "type": "animation",
+    "width": 3,
+    "height": 4,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "NAREF_w_bmp_000000_mir.png"},
+      {"bmp": "NAREF_w_bmp_000001_mir.png"},
+      {"bmp": "NAREF_w_bmp_000002_mir.png"}
+    ]
+  },
+  {
+    "id": "$ra2.na.ref",
+    "author": "Westwood",
+    "title": "Soviet Ore Refinery[zh]苏军矿石精炼厂",
+    "text": "Soviet Ore Refinery. War Miner fights back.[zh]苏军矿石精炼厂，武装采矿车甚至能反杀灰熊。",
+    "type": "decoration",
+    "category": "$ra2.na.main.cat",
+    "ordinal": 30,
+    "width": 4,
+    "height": 3,
+    "draw ground": true,
+    "rotation aware": true,
+    "frames": [
+      {"bmp": "dummy.png"},
+      {"bmp": "dummy.png"},
+      {"bmp": "dummy.png"},
+      {"bmp": "dummy.png"}
+    ],
+    "preview frames": [
+      {"bmp": "NAREF_bmp_000000.png"}
+    ],
+    "animation": [
+      {"id": "$ra2.na.ref.anim", "x": 0, "y": -52},
+      {"id": "$ra2.na.ref.anim.winter", "in winter": true, "x": 0, "y": -52},
+      {"id": "$ra2.na.ref.anim.mir", "x": 0, "y": -60},
+      {"id": "$ra2.na.ref.anim.mir.winter", "in winter": true, "x": 0, "y": -60}
+    ],
+    "frame animation indices": [
+      [0, 1],
+      [2, 3],
+      [0, 1],
+      [2, 3]
+    ]
+  }
+]

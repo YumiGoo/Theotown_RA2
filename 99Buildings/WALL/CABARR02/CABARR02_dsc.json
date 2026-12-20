@@ -1,0 +1,20 @@
+[
+  {
+    "id": "$ra2.wall.cabarr02",
+    "author": "Westwood",
+    "title": "Anti-Tank Barricade B[zh]反坦克拒马 B",
+    "text": "Heavy steel anti-tank barricade.[zh]大号钢制反坦克拒马（正向），专治各种不看路的坦克。",
+    "type": "decoration",
+    "category": "$ra2.wall.cat",
+    "ordinal": 110,
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "CABARR02_bmp.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CABARR02_w_bmp.png"}
+    ]
+  }
+]

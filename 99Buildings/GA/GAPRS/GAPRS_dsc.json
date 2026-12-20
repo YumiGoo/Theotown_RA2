@@ -1,0 +1,60 @@
+[
+  {
+    "id": "$ra2.ga.prs.anim",
+    "type": "animation",
+    "width": 1,
+    "height": 1,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "GAPRS_bmp_000000.png"},
+      {"bmp": "GAPRS_bmp_000001.png"},
+      {"bmp": "GAPRS_bmp_000002.png"},
+      {"bmp": "GAPRS_bmp_000003.png"},
+      {"bmp": "GAPRS_bmp_000004.png"},
+      {"bmp": "GAPRS_bmp_000005.png"},
+      {"bmp": "GAPRS_bmp_000006.png"},
+      {"bmp": "GAPRS_bmp_000007.png"}
+    ]
+  },
+  {
+    "id": "$ra2.ga.prs.anim.winter",
+    "type": "animation",
+    "width": 1,
+    "height": 1,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "GAPRS_w_bmp_000000.png"},
+      {"bmp": "GAPRS_w_bmp_000001.png"},
+      {"bmp": "GAPRS_w_bmp_000002.png"},
+      {"bmp": "GAPRS_w_bmp_000003.png"},
+      {"bmp": "GAPRS_w_bmp_000004.png"},
+      {"bmp": "GAPRS_w_bmp_000005.png"},
+      {"bmp": "GAPRS_w_bmp_000006.png"},
+      {"bmp": "GAPRS_w_bmp_000007.png"}
+    ]
+  },
+  {
+    "id": "$ra2.ga.prs",
+    "author": "Westwood",
+    "title": "Prism Tower[zh]光棱塔",
+    "text": "Allied Prism Tower. Column Like You See 'Em.[zh]盟军光棱塔，看它们像柱子一样。",
+    "type": "decoration",
+    "category": "$ra2.ga.supp.cat",
+    "ordinal": 40,
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "dummy.png"}
+    ],
+    "preview frames": [
+      {"bmp": "GAPRS_bmp_000000.png"}
+    ],
+    "animation": [
+      {"id": "$ra2.ga.prs.anim", "x": 0, "y": -47},
+      {"id": "$ra2.ga.prs.anim.winter", "in winter": true, "x": 0, "y": -47}
+    ]
+  }
+]

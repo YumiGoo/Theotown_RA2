@@ -1,0 +1,26 @@
+[
+  {
+    "id": "$ra2.ya.bnk_sref",
+    "author": "Westwood",
+    "title": "Tank Bunker (Prism)[zh]坦克碉堡·光棱坦克",
+    "text": "Prism Tank in a bunker.[zh]不用耗电的超级光棱塔，谁来谁融化。",
+    "type": "decoration",
+    "category": "$ra2.ya.tbnk.cat",
+    "ordinal": 120,
+    "width": 2,
+    "height": 2,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "YABNK_SREF_rot_0.png"},
+      {"bmp": "YABNK_SREF_rot_1.png"},
+      {"bmp": "YABNK_SREF_rot_2.png"},
+      {"bmp": "YABNK_SREF_rot_3.png"}
+    ],
+    "frames winter": [
+      {"bmp": "YABNK_SREF_rot_0.png"},
+      {"bmp": "YABNK_SREF_rot_1.png"},
+      {"bmp": "YABNK_SREF_rot_2.png"},
+      {"bmp": "YABNK_SREF_rot_3.png"}
+    ]
+  }
+]

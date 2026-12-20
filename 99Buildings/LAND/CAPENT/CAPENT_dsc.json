@@ -1,0 +1,20 @@
+[
+  {
+    "id": "$ra2.land.capent",
+    "author": "Westwood",
+    "title": "The Pentagon[zh]五角大楼",
+    "text": "Wrapped up S1, now rushing to the A6 set.[zh]S1杀青还要赶去A6片场。",
+    "type": "decoration",
+    "category": "$ra2.land.cat",
+    "ordinal": 70,
+    "width": 8,
+    "height": 8,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "CAPENT_bmp.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CAPENT_w_bmp.png"}
+    ]
+  }
+]

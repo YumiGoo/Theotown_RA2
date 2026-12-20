@@ -1,0 +1,26 @@
+[
+  {
+    "id": "$ra2.ya.bnk_robo",
+    "author": "Westwood",
+    "title": "Tank Bunker (Robot Tank)[zh]坦克碉堡·遥控坦克",
+    "text": "Don't ask how it got in or got mind-controlled, just say if it's OP.[zh]你先别问这玩意怎么进来的，也别问这玩意怎么被控制的，你就说这dbd吧。",
+    "type": "decoration",
+    "category": "$ra2.ya.tbnk.cat",
+    "ordinal": 180,
+    "width": 2,
+    "height": 2,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "YABNK_ROBO_rot_0.png"},
+      {"bmp": "YABNK_ROBO_rot_1.png"},
+      {"bmp": "YABNK_ROBO_rot_2.png"},
+      {"bmp": "YABNK_ROBO_rot_3.png"}
+    ],
+    "frames winter": [
+      {"bmp": "YABNK_ROBO_rot_0.png"},
+      {"bmp": "YABNK_ROBO_rot_1.png"},
+      {"bmp": "YABNK_ROBO_rot_2.png"},
+      {"bmp": "YABNK_ROBO_rot_3.png"}
+    ]
+  }
+]

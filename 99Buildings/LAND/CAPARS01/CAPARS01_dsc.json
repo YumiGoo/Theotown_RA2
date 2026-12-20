@@ -1,0 +1,20 @@
+[
+  {
+    "id": "$ra2.land.capars01",
+    "author": "Westwood",
+    "title": "Eiffel Tower[zh]埃菲尔铁塔",
+    "text": "Eiffel Tower. Looks peaceful until three Tesla Troopers show up.[zh]埃菲尔铁塔，平时很浪漫，直到三个磁暴步兵走过来给它充了个电。",
+    "type": "decoration",
+    "category": "$ra2.land.cat",
+    "ordinal": 30,
+    "width": 4,
+    "height": 4,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "CAPARS01_bmp.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CAPARS01_w_bmp.png"}
+    ]
+  }
+]

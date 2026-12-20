@@ -1,0 +1,20 @@
+[
+  {
+    "id": "$ra2.ya.catran03",
+    "author": "Westwood",
+    "title": "Yuri's Fortress[zh]尤里要塞",
+    "text": "Yuri's Transylvania Castle. Hiding call call back underground.[zh]罗马尼亚特兰西瓦尼亚的尤里要塞，地下藏着call call back。",
+    "type": "decoration",
+    "category": "$ra2.ya.supp.cat",
+    "ordinal": 120,
+    "width": 4,
+    "height": 4,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "CATRAN03_bmp.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CATRAN03_bmp.png"}
+    ]
+  }
+]

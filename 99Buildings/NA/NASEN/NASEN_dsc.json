@@ -1,0 +1,34 @@
+[
+  {
+    "id": "$ra2.na.sen",
+    "author": "Westwood",
+    "title": "Sentry Gun[zh]哨戒炮",
+    "text": "Soviet Sentry Gun. Anti-infantry stalwart.[zh]苏军哨戒炮，专治各种不服的步兵。",
+    "type": "decoration",
+    "category": "$ra2.na.supp.cat",
+    "ordinal": 20,
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "NASEN_rot_0.png"},
+      {"bmp": "NASEN_rot_1.png"},
+      {"bmp": "NASEN_rot_2.png"},
+      {"bmp": "NASEN_rot_3.png"},
+      {"bmp": "NASEN_rot_4.png"},
+      {"bmp": "NASEN_rot_5.png"},
+      {"bmp": "NASEN_rot_6.png"},
+      {"bmp": "NASEN_rot_7.png"}
+    ],
+    "frames winter": [
+      {"bmp": "NASEN_rot_0.png"},
+      {"bmp": "NASEN_rot_1.png"},
+      {"bmp": "NASEN_rot_2.png"},
+      {"bmp": "NASEN_rot_3.png"},
+      {"bmp": "NASEN_rot_4.png"},
+      {"bmp": "NASEN_rot_5.png"},
+      {"bmp": "NASEN_rot_6.png"},
+      {"bmp": "NASEN_rot_7.png"}
+    ]
+  }
+]

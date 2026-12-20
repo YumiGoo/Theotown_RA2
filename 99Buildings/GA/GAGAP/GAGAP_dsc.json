@@ -1,0 +1,20 @@
+[
+  {
+    "id": "$ra2.ga.gap",
+    "author": "Westwood",
+    "title": "Gap Generator[zh]裂缝产生器",
+    "text": "Allied Gap Generator. Deep Dark.[zh]盟军裂缝产生器，一整个黑住了。",
+    "type": "decoration",
+    "category": "$ra2.ga.supp.cat",
+    "ordinal": 50,
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "GAGAP_bmp.png"}
+    ],
+    "frames winter": [
+      {"bmp": "GAGAP_w_bmp.png"}
+    ]
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "$ra2.tech.caslab.anim",
+    "type": "animation",
+    "width": 3,
+    "height": 3,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "CASLAB_bmp_000000.png"},
+      {"bmp": "CASLAB_bmp_000001.png"},
+      {"bmp": "CASLAB_bmp_000002.png"},
+      {"bmp": "CASLAB_bmp_000003.png"},
+      {"bmp": "CASLAB_bmp_000004.png"},
+      {"bmp": "CASLAB_bmp_000005.png"},
+      {"bmp": "CASLAB_bmp_000006.png"},
+      {"bmp": "CASLAB_bmp_000007.png"},
+      {"bmp": "CASLAB_bmp_000008.png"},
+      {"bmp": "CASLAB_bmp_000009.png"},
+      {"bmp": "CASLAB_bmp_000010.png"},
+      {"bmp": "CASLAB_bmp_000011.png"},
+      {"bmp": "CASLAB_bmp_000012.png"},
+      {"bmp": "CASLAB_bmp_000013.png"},
+      {"bmp": "CASLAB_bmp_000014.png"},
+      {"bmp": "CASLAB_bmp_000015.png"}
+    ]
+  },
+  {
+    "id": "$ra2.tech.caslab.anim.winter",
+    "type": "animation",
+    "width": 3,
+    "height": 3,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "CASLAB_bmp_000000.png"},
+      {"bmp": "CASLAB_bmp_000001.png"},
+      {"bmp": "CASLAB_bmp_000002.png"},
+      {"bmp": "CASLAB_bmp_000003.png"},
+      {"bmp": "CASLAB_bmp_000004.png"},
+      {"bmp": "CASLAB_bmp_000005.png"},
+      {"bmp": "CASLAB_bmp_000006.png"},
+      {"bmp": "CASLAB_bmp_000007.png"},
+      {"bmp": "CASLAB_bmp_000008.png"},
+      {"bmp": "CASLAB_bmp_000009.png"},
+      {"bmp": "CASLAB_bmp_000010.png"},
+      {"bmp": "CASLAB_bmp_000011.png"},
+      {"bmp": "CASLAB_bmp_000012.png"},
+      {"bmp": "CASLAB_bmp_000013.png"},
+      {"bmp": "CASLAB_bmp_000014.png"},
+      {"bmp": "CASLAB_bmp_000015.png"}
+    ]
+  },
+  {
+    "id": "$ra2.tech.caslab",
+    "author": "Westwood",
+    "title": "Tech Secret Lab[zh]科技秘密实验室",
+    "text": "Tech Secret Lab. Unlocks random secret tech.[zh]科技秘密实验室，占领开盲盒解锁隐藏科技。",
+    "type": "decoration",
+    "category": "$ra2.tech.cat",
+    "ordinal": 50,
+    "width": 3,
+    "height": 3,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "dummy.png"}
+    ],
+    "preview frames": [
+      {"bmp": "CASLAB_bmp_000000.png"}
+    ],
+    "animation": [
+      {"id": "$ra2.tech.caslab.anim", "x": 0, "y": -67},
+      {"id": "$ra2.tech.caslab.anim.winter", "in winter": true, "x": 0, "y": -67}
+    ]
+  }
+]

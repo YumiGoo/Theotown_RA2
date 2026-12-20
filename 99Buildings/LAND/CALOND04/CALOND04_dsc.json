@@ -1,0 +1,27 @@
+[
+  {
+    "id": "$ra2.land.calond04",
+    "author": "Westwood",
+    "title": "Palace of Westminster[zh]英国议会大厦",
+    "text": "London Palace of Westminster.[zh]伦敦英国议会大厦，伦敦保卫战核心地标。",
+    "type": "decoration",
+    "category": "$ra2.land.cat",
+    "ordinal": 350,
+    "width": 6,
+    "height": 4,
+    "draw ground": true,
+    "rotation aware": true,
+    "frames": [
+      {"bmp": "CALOND04_bmp.png"},
+      {"bmp": "CALOND04_bmp_mir.png"},
+      {"bmp": "CALOND04_bmp.png"},
+      {"bmp": "CALOND04_bmp_mir.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CALOND04_w_bmp.png"},
+      {"bmp": "CALOND04_w_bmp_mir.png"},
+      {"bmp": "CALOND04_w_bmp.png"},
+      {"bmp": "CALOND04_w_bmp_mir.png"}
+    ]
+  }
+]

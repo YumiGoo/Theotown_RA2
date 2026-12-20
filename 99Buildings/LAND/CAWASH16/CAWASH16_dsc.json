@@ -1,0 +1,27 @@
+[
+  {
+    "id": "$ra2.land.cawash16",
+    "author": "Westwood",
+    "title": "Smithsonian Castle[zh]史密森尼城堡",
+    "text": "Smithsonian Castle. Full of artifacts—and a crate.[zh]史密森尼城堡，红砖博物馆里珍藏着大量文物——以及拆完掉出来的神秘箱子。",
+    "type": "decoration",
+    "category": "$ra2.land.cat",
+    "ordinal": 110,
+    "width": 5,
+    "height": 3,
+    "draw ground": true,
+    "rotation aware": true,
+    "frames": [
+      {"bmp": "CAWASH16_bmp.png"},
+      {"bmp": "CAWASH16_bmp_mir.png"},
+      {"bmp": "CAWASH16_bmp.png"},
+      {"bmp": "CAWASH16_bmp_mir.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CAWASH16_w_bmp.png"},
+      {"bmp": "CAWASH16_w_bmp_mir.png"},
+      {"bmp": "CAWASH16_w_bmp.png"},
+      {"bmp": "CAWASH16_w_bmp_mir.png"}
+    ]
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "id": "$ra2.land.cawash15",
+    "author": "Westwood",
+    "title": "Lincoln Memorial[zh]林肯纪念堂",
+    "text": "Lincoln Memorial. Smash it for a free crate![zh]林肯纪念堂，别光顾着瞻仰，拆了底下藏着好箱子！",
+    "type": "decoration",
+    "category": "$ra2.land.cat",
+    "ordinal": 40,
+    "width": 3,
+    "height": 4,
+    "draw ground": true,
+    "rotation aware": true,
+    "frames": [
+      {"bmp": "CAWASH15_bmp.png"},
+      {"bmp": "CAWASH15_bmp_mir.png"},
+      {"bmp": "CAWASH15_bmp.png"},
+      {"bmp": "CAWASH15_bmp_mir.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CAWASH15_w_bmp.png"},
+      {"bmp": "CAWASH15_w_bmp_mir.png"},
+      {"bmp": "CAWASH15_w_bmp.png"},
+      {"bmp": "CAWASH15_w_bmp_mir.png"}
+    ]
+  }
+]

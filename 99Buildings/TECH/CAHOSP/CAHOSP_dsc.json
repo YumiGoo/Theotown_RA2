@@ -1,0 +1,140 @@
+[
+  {
+    "id": "$ra2.tech.cahosp.anim",
+    "type": "animation",
+    "width": 6,
+    "height": 4,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "CAHOSP_bmp_000000.png"},
+      {"bmp": "CAHOSP_bmp_000001.png"},
+      {"bmp": "CAHOSP_bmp_000002.png"},
+      {"bmp": "CAHOSP_bmp_000003.png"},
+      {"bmp": "CAHOSP_bmp_000004.png"},
+      {"bmp": "CAHOSP_bmp_000005.png"},
+      {"bmp": "CAHOSP_bmp_000006.png"},
+      {"bmp": "CAHOSP_bmp_000007.png"},
+      {"bmp": "CAHOSP_bmp_000008.png"},
+      {"bmp": "CAHOSP_bmp_000009.png"},
+      {"bmp": "CAHOSP_bmp_000010.png"},
+      {"bmp": "CAHOSP_bmp_000011.png"},
+      {"bmp": "CAHOSP_bmp_000012.png"},
+      {"bmp": "CAHOSP_bmp_000013.png"},
+      {"bmp": "CAHOSP_bmp_000014.png"},
+      {"bmp": "CAHOSP_bmp_000015.png"}
+    ]
+  },
+  {
+    "id": "$ra2.tech.cahosp.anim.winter",
+    "type": "animation",
+    "width": 6,
+    "height": 4,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "CAHOSP_bmp_000000.png"},
+      {"bmp": "CAHOSP_bmp_000001.png"},
+      {"bmp": "CAHOSP_bmp_000002.png"},
+      {"bmp": "CAHOSP_bmp_000003.png"},
+      {"bmp": "CAHOSP_bmp_000004.png"},
+      {"bmp": "CAHOSP_bmp_000005.png"},
+      {"bmp": "CAHOSP_bmp_000006.png"},
+      {"bmp": "CAHOSP_bmp_000007.png"},
+      {"bmp": "CAHOSP_bmp_000008.png"},
+      {"bmp": "CAHOSP_bmp_000009.png"},
+      {"bmp": "CAHOSP_bmp_000010.png"},
+      {"bmp": "CAHOSP_bmp_000011.png"},
+      {"bmp": "CAHOSP_bmp_000012.png"},
+      {"bmp": "CAHOSP_bmp_000013.png"},
+      {"bmp": "CAHOSP_bmp_000014.png"},
+      {"bmp": "CAHOSP_bmp_000015.png"}
+    ]
+  },
+  {
+    "id": "$ra2.tech.cahosp.anim.mir",
+    "type": "animation",
+    "width": 4,
+    "height": 6,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "CAHOSP_bmp_000000_mir.png"},
+      {"bmp": "CAHOSP_bmp_000001_mir.png"},
+      {"bmp": "CAHOSP_bmp_000002_mir.png"},
+      {"bmp": "CAHOSP_bmp_000003_mir.png"},
+      {"bmp": "CAHOSP_bmp_000004_mir.png"},
+      {"bmp": "CAHOSP_bmp_000005_mir.png"},
+      {"bmp": "CAHOSP_bmp_000006_mir.png"},
+      {"bmp": "CAHOSP_bmp_000007_mir.png"},
+      {"bmp": "CAHOSP_bmp_000008_mir.png"},
+      {"bmp": "CAHOSP_bmp_000009_mir.png"},
+      {"bmp": "CAHOSP_bmp_000010_mir.png"},
+      {"bmp": "CAHOSP_bmp_000011_mir.png"},
+      {"bmp": "CAHOSP_bmp_000012_mir.png"},
+      {"bmp": "CAHOSP_bmp_000013_mir.png"},
+      {"bmp": "CAHOSP_bmp_000014_mir.png"},
+      {"bmp": "CAHOSP_bmp_000015_mir.png"}
+    ]
+  },
+  {
+    "id": "$ra2.tech.cahosp.anim.mir.winter",
+    "type": "animation",
+    "width": 4,
+    "height": 6,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "CAHOSP_bmp_000000_mir.png"},
+      {"bmp": "CAHOSP_bmp_000001_mir.png"},
+      {"bmp": "CAHOSP_bmp_000002_mir.png"},
+      {"bmp": "CAHOSP_bmp_000003_mir.png"},
+      {"bmp": "CAHOSP_bmp_000004_mir.png"},
+      {"bmp": "CAHOSP_bmp_000005_mir.png"},
+      {"bmp": "CAHOSP_bmp_000006_mir.png"},
+      {"bmp": "CAHOSP_bmp_000007_mir.png"},
+      {"bmp": "CAHOSP_bmp_000008_mir.png"},
+      {"bmp": "CAHOSP_bmp_000009_mir.png"},
+      {"bmp": "CAHOSP_bmp_000010_mir.png"},
+      {"bmp": "CAHOSP_bmp_000011_mir.png"},
+      {"bmp": "CAHOSP_bmp_000012_mir.png"},
+      {"bmp": "CAHOSP_bmp_000013_mir.png"},
+      {"bmp": "CAHOSP_bmp_000014_mir.png"},
+      {"bmp": "CAHOSP_bmp_000015_mir.png"}
+    ]
+  },
+  {
+    "id": "$ra2.tech.cahosp",
+    "author": "Westwood",
+    "title": "Tech Hospital[zh]科技医院",
+    "text": "Tech Hospital. Auto-heals all infantry.[zh]科技医院，全图步兵自动回血。",
+    "type": "decoration",
+    "category": "$ra2.tech.cat",
+    "ordinal": 70,
+    "width": 6,
+    "height": 4,
+    "draw ground": true,
+    "rotation aware": true,
+    "frames": [
+      {"bmp": "dummy.png"},
+      {"bmp": "dummy.png"},
+      {"bmp": "dummy.png"},
+      {"bmp": "dummy.png"}
+    ],
+    "preview frames": [
+      {"bmp": "CAHOSP_bmp_000000.png"}
+    ],
+    "animation": [
+      {"id": "$ra2.tech.cahosp.anim", "x": 0, "y": -65},
+      {"id": "$ra2.tech.cahosp.anim.winter", "in winter": true, "x": 0, "y": -65},
+      {"id": "$ra2.tech.cahosp.anim.mir", "x": 0, "y": -81},
+      {"id": "$ra2.tech.cahosp.anim.mir.winter", "in winter": true, "x": 0, "y": -81}
+    ],
+    "frame animation indices": [
+      [0, 1],
+      [2, 3],
+      [0, 1],
+      [2, 3]
+    ]
+  }
+]

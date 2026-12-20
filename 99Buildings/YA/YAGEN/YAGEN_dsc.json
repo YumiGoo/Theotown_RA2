@@ -1,0 +1,76 @@
+[
+  {
+    "id": "$ra2.ya.gen.anim",
+    "type": "animation",
+    "width": 3,
+    "height": 3,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "YAGEN_bmp_000000.png"},
+      {"bmp": "YAGEN_bmp_000001.png"},
+      {"bmp": "YAGEN_bmp_000002.png"},
+      {"bmp": "YAGEN_bmp_000003.png"},
+      {"bmp": "YAGEN_bmp_000004.png"},
+      {"bmp": "YAGEN_bmp_000005.png"},
+      {"bmp": "YAGEN_bmp_000006.png"},
+      {"bmp": "YAGEN_bmp_000007.png"},
+      {"bmp": "YAGEN_bmp_000008.png"},
+      {"bmp": "YAGEN_bmp_000009.png"},
+      {"bmp": "YAGEN_bmp_000010.png"},
+      {"bmp": "YAGEN_bmp_000011.png"},
+      {"bmp": "YAGEN_bmp_000012.png"},
+      {"bmp": "YAGEN_bmp_000013.png"},
+      {"bmp": "YAGEN_bmp_000014.png"},
+      {"bmp": "YAGEN_bmp_000015.png"}
+    ]
+  },
+  {
+    "id": "$ra2.ya.gen.anim.winter",
+    "type": "animation",
+    "width": 3,
+    "height": 3,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "YAGEN_w_bmp_000000.png"},
+      {"bmp": "YAGEN_w_bmp_000001.png"},
+      {"bmp": "YAGEN_w_bmp_000002.png"},
+      {"bmp": "YAGEN_w_bmp_000003.png"},
+      {"bmp": "YAGEN_w_bmp_000004.png"},
+      {"bmp": "YAGEN_w_bmp_000005.png"},
+      {"bmp": "YAGEN_w_bmp_000006.png"},
+      {"bmp": "YAGEN_w_bmp_000007.png"},
+      {"bmp": "YAGEN_w_bmp_000008.png"},
+      {"bmp": "YAGEN_w_bmp_000009.png"},
+      {"bmp": "YAGEN_w_bmp_000010.png"},
+      {"bmp": "YAGEN_w_bmp_000011.png"},
+      {"bmp": "YAGEN_w_bmp_000012.png"},
+      {"bmp": "YAGEN_w_bmp_000013.png"},
+      {"bmp": "YAGEN_w_bmp_000014.png"},
+      {"bmp": "YAGEN_w_bmp_000015.png"}
+    ]
+  },
+  {
+    "id": "$ra2.ya.gen",
+    "author": "Westwood",
+    "title": "Genetic Mutator (Charged)[zh]基因突变器（就绪）",
+    "text": "Genetic Mutator. Free Brutes from your slaves.[zh]基因突变器，好消息：你白嫖了一堆狂兽人；坏消息：原本是你的奴隶。",
+    "type": "decoration",
+    "category": "$ra2.ya.supp.cat",
+    "ordinal": 50,
+    "width": 3,
+    "height": 3,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "dummy.png"}
+    ],
+    "preview frames": [
+      {"bmp": "YAGEN_bmp_000000.png"}
+    ],
+    "animation": [
+      {"id": "$ra2.ya.gen.anim", "x": 0, "y": -80},
+      {"id": "$ra2.ya.gen.anim.winter", "in winter": true, "x": 0, "y": -80}
+    ]
+  }
+]

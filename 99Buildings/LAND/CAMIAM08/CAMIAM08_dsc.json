@@ -1,0 +1,27 @@
+[
+  {
+    "id": "$ra2.land.camiam08",
+    "author": "Westwood",
+    "title": "USS Arizona Memorial[zh]亚利桑那号纪念馆",
+    "text": "Shouldn't this be on the water?[zh]这个不应该在水上吗？",
+    "type": "decoration",
+    "category": "$ra2.land.cat",
+    "ordinal": 240,
+    "width": 3,
+    "height": 1,
+    "draw ground": true,
+    "rotation aware": true,
+    "frames": [
+      {"bmp": "CAMIAM08_bmp.png"},
+      {"bmp": "CAMIAM08_bmp_mir.png"},
+      {"bmp": "CAMIAM08_bmp.png"},
+      {"bmp": "CAMIAM08_bmp_mir.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CAMIAM08_w_bmp.png"},
+      {"bmp": "CAMIAM08_w_bmp_mir.png"},
+      {"bmp": "CAMIAM08_w_bmp.png"},
+      {"bmp": "CAMIAM08_w_bmp_mir.png"}
+    ]
+  }
+]

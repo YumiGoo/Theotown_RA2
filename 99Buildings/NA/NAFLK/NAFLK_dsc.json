@@ -1,0 +1,34 @@
+[
+  {
+    "id": "$ra2.na.flk",
+    "author": "Westwood",
+    "title": "Flak Cannon[zh]防空炮",
+    "text": "Soviet Flak Cannon. Eats Rocketeers for breakfast.[zh]苏军防空炮，对空听个响，专治火箭飞行兵。",
+    "type": "decoration",
+    "category": "$ra2.na.supp.cat",
+    "ordinal": 40,
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "NAFLK_rot_0.png"},
+      {"bmp": "NAFLK_rot_1.png"},
+      {"bmp": "NAFLK_rot_2.png"},
+      {"bmp": "NAFLK_rot_3.png"},
+      {"bmp": "NAFLK_rot_4.png"},
+      {"bmp": "NAFLK_rot_5.png"},
+      {"bmp": "NAFLK_rot_6.png"},
+      {"bmp": "NAFLK_rot_7.png"}
+    ],
+    "frames winter": [
+      {"bmp": "NAFLK_rot_0.png"},
+      {"bmp": "NAFLK_rot_1.png"},
+      {"bmp": "NAFLK_rot_2.png"},
+      {"bmp": "NAFLK_rot_3.png"},
+      {"bmp": "NAFLK_rot_4.png"},
+      {"bmp": "NAFLK_rot_5.png"},
+      {"bmp": "NAFLK_rot_6.png"},
+      {"bmp": "NAFLK_rot_7.png"}
+    ]
+  }
+]

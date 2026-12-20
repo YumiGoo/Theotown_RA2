@@ -1,0 +1,96 @@
+[
+  {
+    "id": "$ra2.ya.pst.anim",
+    "type": "animation",
+    "width": 1,
+    "height": 1,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "YAPST_bmp_000000.png"},
+      {"bmp": "YAPST_bmp_000001.png"},
+      {"bmp": "YAPST_bmp_000002.png"},
+      {"bmp": "YAPST_bmp_000003.png"},
+      {"bmp": "YAPST_bmp_000004.png"},
+      {"bmp": "YAPST_bmp_000005.png"},
+      {"bmp": "YAPST_bmp_000006.png"},
+      {"bmp": "YAPST_bmp_000007.png"},
+      {"bmp": "YAPST_bmp_000008.png"},
+      {"bmp": "YAPST_bmp_000009.png"},
+      {"bmp": "YAPST_bmp_000010.png"},
+      {"bmp": "YAPST_bmp_000011.png"},
+      {"bmp": "YAPST_bmp_000012.png"},
+      {"bmp": "YAPST_bmp_000013.png"},
+      {"bmp": "YAPST_bmp_000014.png"},
+      {"bmp": "YAPST_bmp_000015.png"},
+      {"bmp": "YAPST_bmp_000016.png"},
+      {"bmp": "YAPST_bmp_000017.png"},
+      {"bmp": "YAPST_bmp_000018.png"},
+      {"bmp": "YAPST_bmp_000019.png"},
+      {"bmp": "YAPST_bmp_000020.png"},
+      {"bmp": "YAPST_bmp_000021.png"},
+      {"bmp": "YAPST_bmp_000022.png"},
+      {"bmp": "YAPST_bmp_000023.png"},
+      {"bmp": "YAPST_bmp_000024.png"},
+      {"bmp": "YAPST_bmp_000025.png"}
+    ]
+  },
+  {
+    "id": "$ra2.ya.pst.anim.winter",
+    "type": "animation",
+    "width": 1,
+    "height": 1,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "YAPST_w_bmp_000000.png"},
+      {"bmp": "YAPST_w_bmp_000001.png"},
+      {"bmp": "YAPST_w_bmp_000002.png"},
+      {"bmp": "YAPST_w_bmp_000003.png"},
+      {"bmp": "YAPST_w_bmp_000004.png"},
+      {"bmp": "YAPST_w_bmp_000005.png"},
+      {"bmp": "YAPST_w_bmp_000006.png"},
+      {"bmp": "YAPST_w_bmp_000007.png"},
+      {"bmp": "YAPST_w_bmp_000008.png"},
+      {"bmp": "YAPST_w_bmp_000009.png"},
+      {"bmp": "YAPST_w_bmp_000010.png"},
+      {"bmp": "YAPST_w_bmp_000011.png"},
+      {"bmp": "YAPST_w_bmp_000012.png"},
+      {"bmp": "YAPST_w_bmp_000013.png"},
+      {"bmp": "YAPST_w_bmp_000014.png"},
+      {"bmp": "YAPST_w_bmp_000015.png"},
+      {"bmp": "YAPST_w_bmp_000016.png"},
+      {"bmp": "YAPST_w_bmp_000017.png"},
+      {"bmp": "YAPST_w_bmp_000018.png"},
+      {"bmp": "YAPST_w_bmp_000019.png"},
+      {"bmp": "YAPST_w_bmp_000020.png"},
+      {"bmp": "YAPST_w_bmp_000021.png"},
+      {"bmp": "YAPST_w_bmp_000022.png"},
+      {"bmp": "YAPST_w_bmp_000023.png"},
+      {"bmp": "YAPST_w_bmp_000024.png"},
+      {"bmp": "YAPST_w_bmp_000025.png"}
+    ]
+  },
+  {
+    "id": "$ra2.ya.pst",
+    "author": "Westwood",
+    "title": "Psychic Tower[zh]心灵控制塔",
+    "text": "Psychic Tower. The last thing you want to see in campaign.[zh]心灵控制塔，战役最不想见到的东西。",
+    "type": "decoration",
+    "category": "$ra2.ya.supp.cat",
+    "ordinal": 30,
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "dummy.png"}
+    ],
+    "preview frames": [
+      {"bmp": "YAPST_bmp_000000.png"}
+    ],
+    "animation": [
+      {"id": "$ra2.ya.pst.anim", "x": 0, "y": -72},
+      {"id": "$ra2.ya.pst.anim.winter", "in winter": true, "x": 0, "y": -72}
+    ]
+  }
+]

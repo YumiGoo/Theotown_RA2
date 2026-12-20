@@ -1,0 +1,27 @@
+[
+  {
+    "id": "$ra2.land.castl04",
+    "author": "Westwood",
+    "title": "St. Louis Arch[zh]圣路易斯拱门",
+    "text": "Gateway Arch of St. Louis.[zh]圣路易斯大拱门，红警2心灵信标战役经典地标。",
+    "type": "decoration",
+    "category": "$ra2.land.cat",
+    "ordinal": 140,
+    "width": 2,
+    "height": 6,
+    "draw ground": true,
+    "rotation aware": true,
+    "frames": [
+      {"bmp": "CASTL04_bmp.png"},
+      {"bmp": "CASTL04_bmp_mir.png"},
+      {"bmp": "CASTL04_bmp.png"},
+      {"bmp": "CASTL04_bmp_mir.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CASTL04_w_bmp.png"},
+      {"bmp": "CASTL04_w_bmp_mir.png"},
+      {"bmp": "CASTL04_w_bmp.png"},
+      {"bmp": "CASTL04_w_bmp_mir.png"}
+    ]
+  }
+]

@@ -1,0 +1,11 @@
+[
+  {
+    "id": "$ra2.ga.main.cat",
+    "type": "category",
+    "category": "$ra2.cat",
+    "ordinal": 1,
+    "frames": [{"bmp": "ALLY.png"}],
+    "title": "Allied Main[zh]盟军主要建筑",
+    "text": "Allied core base structures.[zh]盟军核心基地建筑。"
+  }
+]

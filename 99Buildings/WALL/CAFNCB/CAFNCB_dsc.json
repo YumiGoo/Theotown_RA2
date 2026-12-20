@@ -1,0 +1,155 @@
+[
+  {
+    "id": "$ra2.wall.cafncb",
+    "author": "Westwood",
+    "title": "Black Iron Fence[zh]黑色铁栅栏",
+    "text": "Wrought-iron perimeter fence.[zh]经典黑色铸铁栅栏，华盛顿与白宫周边造景必备。",
+    "type": "decoration",
+    "category": "$ra2.wall.cat",
+    "ordinal": 80,
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frame alignment": true,
+    "frames": [
+      {"bmp": "CAFNCB_conn_00.png"},
+      {"bmp": "CAFNCB_conn_02.png"},
+      {"bmp": "CAFNCB_conn_01.png"},
+      {"bmp": "CAFNCB_conn_03.png"},
+      {"bmp": "CAFNCB_conn_08.png"},
+      {"bmp": "CAFNCB_conn_10.png"},
+      {"bmp": "CAFNCB_conn_09.png"},
+      {"bmp": "CAFNCB_conn_11.png"},
+      {"bmp": "CAFNCB_conn_04.png"},
+      {"bmp": "CAFNCB_conn_06.png"},
+      {"bmp": "CAFNCB_conn_05.png"},
+      {"bmp": "CAFNCB_conn_07.png"},
+      {"bmp": "CAFNCB_conn_12.png"},
+      {"bmp": "CAFNCB_conn_14.png"},
+      {"bmp": "CAFNCB_conn_13.png"},
+      {"bmp": "CAFNCB_conn_15.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CAFNCB_w_conn_00.png"},
+      {"bmp": "CAFNCB_w_conn_02.png"},
+      {"bmp": "CAFNCB_w_conn_01.png"},
+      {"bmp": "CAFNCB_w_conn_03.png"},
+      {"bmp": "CAFNCB_w_conn_08.png"},
+      {"bmp": "CAFNCB_w_conn_10.png"},
+      {"bmp": "CAFNCB_w_conn_09.png"},
+      {"bmp": "CAFNCB_w_conn_11.png"},
+      {"bmp": "CAFNCB_w_conn_04.png"},
+      {"bmp": "CAFNCB_w_conn_06.png"},
+      {"bmp": "CAFNCB_w_conn_05.png"},
+      {"bmp": "CAFNCB_w_conn_07.png"},
+      {"bmp": "CAFNCB_w_conn_12.png"},
+      {"bmp": "CAFNCB_w_conn_14.png"},
+      {"bmp": "CAFNCB_w_conn_13.png"},
+      {"bmp": "CAFNCB_w_conn_15.png"}
+    ],
+    "preview frames": [{"bmp": "CAFNCB_conn_05.png"}]
+  },
+  {
+    "id": "$ra2.wall.cafncb.post",
+    "author": "Westwood",
+    "title": "Black Fence Post[zh]黑色铁栅栏·单柱",
+    "text": "Single decorative wall pillar.[zh]单独黑色铁栅栏立柱，方便造景。",
+    "type": "decoration",
+    "category": "$ra2.wall.man.cat",
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frames": [{"bmp": "CAFNCB_conn_00.png"}],
+    "frames winter": [{"bmp": "CAFNCB_w_conn_00.png"}]
+  },
+  {
+    "id": "$ra2.wall.cafncb.line",
+    "author": "Westwood",
+    "title": "Black Fence Straight[zh]黑色铁栅栏·直段",
+    "text": "Straight wall segments (2 directions).[zh]黑色铁栅栏直段（2向可选），不自动拼接，方便造景。",
+    "type": "decoration",
+    "category": "$ra2.wall.man.cat",
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "CAFNCB_conn_05.png"},
+      {"bmp": "CAFNCB_conn_10.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CAFNCB_w_conn_05.png"},
+      {"bmp": "CAFNCB_w_conn_10.png"}
+    ]
+  },
+  {
+    "id": "$ra2.wall.cafncb.end",
+    "author": "Westwood",
+    "title": "Black Fence End[zh]黑色铁栅栏·端头",
+    "text": "Wall end caps (4 directions).[zh]黑色铁栅栏端头（4向可选），方便造景。",
+    "type": "decoration",
+    "category": "$ra2.wall.man.cat",
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "CAFNCB_conn_01.png"},
+      {"bmp": "CAFNCB_conn_02.png"},
+      {"bmp": "CAFNCB_conn_04.png"},
+      {"bmp": "CAFNCB_conn_08.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CAFNCB_w_conn_01.png"},
+      {"bmp": "CAFNCB_w_conn_02.png"},
+      {"bmp": "CAFNCB_w_conn_04.png"},
+      {"bmp": "CAFNCB_w_conn_08.png"}
+    ]
+  },
+  {
+    "id": "$ra2.wall.cafncb.corner",
+    "author": "Westwood",
+    "title": "Black Fence Corner[zh]黑色铁栅栏·转角",
+    "text": "Wall corners (4 directions).[zh]黑色铁栅栏转角（4向可选），方便造景。",
+    "type": "decoration",
+    "category": "$ra2.wall.man.cat",
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "CAFNCB_conn_03.png"},
+      {"bmp": "CAFNCB_conn_06.png"},
+      {"bmp": "CAFNCB_conn_09.png"},
+      {"bmp": "CAFNCB_conn_12.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CAFNCB_w_conn_03.png"},
+      {"bmp": "CAFNCB_w_conn_06.png"},
+      {"bmp": "CAFNCB_w_conn_09.png"},
+      {"bmp": "CAFNCB_w_conn_12.png"}
+    ]
+  },
+  {
+    "id": "$ra2.wall.cafncb.junction",
+    "author": "Westwood",
+    "title": "Black Fence Junction[zh]黑色铁栅栏·T字/十字",
+    "text": "T-junctions and 4-way cross wall pieces.[zh]黑色铁栅栏T字口与十字口（5种可选），方便造景。",
+    "type": "decoration",
+    "category": "$ra2.wall.man.cat",
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "CAFNCB_conn_07.png"},
+      {"bmp": "CAFNCB_conn_11.png"},
+      {"bmp": "CAFNCB_conn_13.png"},
+      {"bmp": "CAFNCB_conn_14.png"},
+      {"bmp": "CAFNCB_conn_15.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CAFNCB_w_conn_07.png"},
+      {"bmp": "CAFNCB_w_conn_11.png"},
+      {"bmp": "CAFNCB_w_conn_13.png"},
+      {"bmp": "CAFNCB_w_conn_14.png"},
+      {"bmp": "CAFNCB_w_conn_15.png"}
+    ]
+  }
+]

@@ -1,0 +1,11 @@
+[
+  {
+    "id": "$ra2.ya.tbnk.cat",
+    "type": "category",
+    "category": "$ra2.ya.supp.cat",
+    "ordinal": 2,
+    "frames": [{"bmp": "YR_TBNK.png"}],
+    "title": "Tank Bunkers[zh]坦克碉堡",
+    "text": "Yuri Tank Bunkers with garrisoned tanks.[zh]各种进驻坦克的尤里坦克碉堡。"
+  }
+]

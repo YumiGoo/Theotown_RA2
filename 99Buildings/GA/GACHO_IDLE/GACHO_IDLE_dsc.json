@@ -1,0 +1,27 @@
+[
+  {
+    "id": "$ra2.ga.cho_idle",
+    "author": "Westwood",
+    "title": "Chronosphere (Idle)[zh]超时空传送仪（待机）",
+    "text": "Chronosphere charging up.[zh]超时空传送仪，还在蓄能中，先别急着把坦克往水里点。",
+    "type": "decoration",
+    "category": "$ra2.ga.supp.cat",
+    "ordinal": 90,
+    "width": 4,
+    "height": 3,
+    "draw ground": true,
+    "rotation aware": true,
+    "frames": [
+      {"bmp": "GACHO_IDLE_bmp.png"},
+      {"bmp": "GACHO_IDLE_bmp_mir.png"},
+      {"bmp": "GACHO_IDLE_bmp.png"},
+      {"bmp": "GACHO_IDLE_bmp_mir.png"}
+    ],
+    "frames winter": [
+      {"bmp": "GACHO_IDLE_w_bmp.png"},
+      {"bmp": "GACHO_IDLE_w_bmp_mir.png"},
+      {"bmp": "GACHO_IDLE_w_bmp.png"},
+      {"bmp": "GACHO_IDLE_w_bmp_mir.png"}
+    ]
+  }
+]

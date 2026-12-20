@@ -1,0 +1,104 @@
+[
+  {
+    "id": "$ra2.ya.brk.anim",
+    "type": "animation",
+    "width": 2,
+    "height": 3,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "YABRK_bmp_000000.png"},
+      {"bmp": "YABRK_bmp_000001.png"},
+      {"bmp": "YABRK_bmp_000002.png"},
+      {"bmp": "YABRK_bmp_000003.png"},
+      {"bmp": "YABRK_bmp_000004.png"},
+      {"bmp": "YABRK_bmp_000005.png"},
+      {"bmp": "YABRK_bmp_000006.png"}
+    ]
+  },
+  {
+    "id": "$ra2.ya.brk.anim.winter",
+    "type": "animation",
+    "width": 2,
+    "height": 3,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "YABRK_w_bmp_000000.png"},
+      {"bmp": "YABRK_w_bmp_000001.png"},
+      {"bmp": "YABRK_w_bmp_000002.png"},
+      {"bmp": "YABRK_w_bmp_000003.png"},
+      {"bmp": "YABRK_w_bmp_000004.png"},
+      {"bmp": "YABRK_w_bmp_000005.png"},
+      {"bmp": "YABRK_w_bmp_000006.png"}
+    ]
+  },
+  {
+    "id": "$ra2.ya.brk.anim.mir",
+    "type": "animation",
+    "width": 3,
+    "height": 2,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "YABRK_bmp_000000_mir.png"},
+      {"bmp": "YABRK_bmp_000001_mir.png"},
+      {"bmp": "YABRK_bmp_000002_mir.png"},
+      {"bmp": "YABRK_bmp_000003_mir.png"},
+      {"bmp": "YABRK_bmp_000004_mir.png"},
+      {"bmp": "YABRK_bmp_000005_mir.png"},
+      {"bmp": "YABRK_bmp_000006_mir.png"}
+    ]
+  },
+  {
+    "id": "$ra2.ya.brk.anim.mir.winter",
+    "type": "animation",
+    "width": 3,
+    "height": 2,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "YABRK_w_bmp_000000_mir.png"},
+      {"bmp": "YABRK_w_bmp_000001_mir.png"},
+      {"bmp": "YABRK_w_bmp_000002_mir.png"},
+      {"bmp": "YABRK_w_bmp_000003_mir.png"},
+      {"bmp": "YABRK_w_bmp_000004_mir.png"},
+      {"bmp": "YABRK_w_bmp_000005_mir.png"},
+      {"bmp": "YABRK_w_bmp_000006_mir.png"}
+    ]
+  },
+  {
+    "id": "$ra2.ya.brk",
+    "author": "Westwood",
+    "title": "Yuri Barracks[zh]尤里兵营",
+    "text": "Yuri Barracks. Big bald head![zh]尤里兵营，大光头！",
+    "type": "decoration",
+    "category": "$ra2.ya.main.cat",
+    "ordinal": 50,
+    "width": 2,
+    "height": 3,
+    "draw ground": true,
+    "rotation aware": true,
+    "frames": [
+      {"bmp": "dummy.png"},
+      {"bmp": "dummy.png"},
+      {"bmp": "dummy.png"},
+      {"bmp": "dummy.png"}
+    ],
+    "preview frames": [
+      {"bmp": "YABRK_bmp_000000.png"}
+    ],
+    "animation": [
+      {"id": "$ra2.ya.brk.anim", "x": 0, "y": -70},
+      {"id": "$ra2.ya.brk.anim.winter", "in winter": true, "x": 0, "y": -70},
+      {"id": "$ra2.ya.brk.anim.mir", "x": 0, "y": -62},
+      {"id": "$ra2.ya.brk.anim.mir.winter", "in winter": true, "x": 0, "y": -62}
+    ],
+    "frame animation indices": [
+      [0, 1],
+      [2, 3],
+      [0, 1],
+      [2, 3]
+    ]
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "id": "$ra2.tech.catime",
+    "author": "Westwood",
+    "title": "Time Machine[zh]时间机器",
+    "text": "Time Machine. Mind the dinosaurs when power is low.[zh]时间机器，电力不足时容易把大兵传去白垩纪喂霸王龙。",
+    "type": "decoration",
+    "category": "$ra2.ga.supp.cat",
+    "ordinal": 120,
+    "width": 4,
+    "height": 3,
+    "draw ground": true,
+    "rotation aware": true,
+    "frames": [
+      {"bmp": "CATIME_rot_0.png"},
+      {"bmp": "CATIME_rot_0_mir.png"},
+      {"bmp": "CATIME_rot_0.png"},
+      {"bmp": "CATIME_rot_0_mir.png"},
+      {"bmp": "CATIME_rot_1.png"},
+      {"bmp": "CATIME_rot_1_mir.png"},
+      {"bmp": "CATIME_rot_1.png"},
+      {"bmp": "CATIME_rot_1_mir.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CATIME_w_rot_0.png"},
+      {"bmp": "CATIME_w_rot_0_mir.png"},
+      {"bmp": "CATIME_w_rot_0.png"},
+      {"bmp": "CATIME_w_rot_0_mir.png"},
+      {"bmp": "CATIME_w_rot_1.png"},
+      {"bmp": "CATIME_w_rot_1_mir.png"},
+      {"bmp": "CATIME_w_rot_1.png"},
+      {"bmp": "CATIME_w_rot_1_mir.png"}
+    ]
+  }
+]

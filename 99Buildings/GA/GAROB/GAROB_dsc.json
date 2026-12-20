@@ -1,0 +1,82 @@
+[
+  {
+    "id": "$ra2.ga.rob.anim",
+    "type": "animation",
+    "width": 2,
+    "height": 2,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "GAROB_bmp_000000.png"},
+      {"bmp": "GAROB_bmp_000001.png"},
+      {"bmp": "GAROB_bmp_000002.png"},
+      {"bmp": "GAROB_bmp_000003.png"},
+      {"bmp": "GAROB_bmp_000004.png"},
+      {"bmp": "GAROB_bmp_000005.png"},
+      {"bmp": "GAROB_bmp_000006.png"},
+      {"bmp": "GAROB_bmp_000007.png"},
+      {"bmp": "GAROB_bmp_000008.png"},
+      {"bmp": "GAROB_bmp_000009.png"},
+      {"bmp": "GAROB_bmp_000010.png"},
+      {"bmp": "GAROB_bmp_000011.png"},
+      {"bmp": "GAROB_bmp_000012.png"},
+      {"bmp": "GAROB_bmp_000013.png"},
+      {"bmp": "GAROB_bmp_000014.png"},
+      {"bmp": "GAROB_bmp_000015.png"},
+      {"bmp": "GAROB_bmp_000016.png"},
+      {"bmp": "GAROB_bmp_000017.png"},
+      {"bmp": "GAROB_bmp_000018.png"}
+    ]
+  },
+  {
+    "id": "$ra2.ga.rob.anim.winter",
+    "type": "animation",
+    "width": 2,
+    "height": 2,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "GAROB_w_bmp_000000.png"},
+      {"bmp": "GAROB_w_bmp_000001.png"},
+      {"bmp": "GAROB_w_bmp_000002.png"},
+      {"bmp": "GAROB_w_bmp_000003.png"},
+      {"bmp": "GAROB_w_bmp_000004.png"},
+      {"bmp": "GAROB_w_bmp_000005.png"},
+      {"bmp": "GAROB_w_bmp_000006.png"},
+      {"bmp": "GAROB_w_bmp_000007.png"},
+      {"bmp": "GAROB_w_bmp_000008.png"},
+      {"bmp": "GAROB_w_bmp_000009.png"},
+      {"bmp": "GAROB_w_bmp_000010.png"},
+      {"bmp": "GAROB_w_bmp_000011.png"},
+      {"bmp": "GAROB_w_bmp_000012.png"},
+      {"bmp": "GAROB_w_bmp_000013.png"},
+      {"bmp": "GAROB_w_bmp_000014.png"},
+      {"bmp": "GAROB_w_bmp_000015.png"},
+      {"bmp": "GAROB_w_bmp_000016.png"},
+      {"bmp": "GAROB_w_bmp_000017.png"},
+      {"bmp": "GAROB_w_bmp_000018.png"}
+    ]
+  },
+  {
+    "id": "$ra2.ga.rob",
+    "author": "Westwood",
+    "title": "Robot Control Center[zh]遥控中心",
+    "text": "Allied Robot Control Center. Fall on the floor.[zh]盟军遥控中心，尽量别掉水里。",
+    "type": "decoration",
+    "category": "$ra2.ga.main.cat",
+    "ordinal": 110,
+    "width": 2,
+    "height": 2,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "dummy.png"}
+    ],
+    "preview frames": [
+      {"bmp": "GAROB_bmp_000000.png"}
+    ],
+    "animation": [
+      {"id": "$ra2.ga.rob.anim", "x": 0, "y": -45},
+      {"id": "$ra2.ga.rob.anim.winter", "in winter": true, "x": 0, "y": -45}
+    ]
+  }
+]

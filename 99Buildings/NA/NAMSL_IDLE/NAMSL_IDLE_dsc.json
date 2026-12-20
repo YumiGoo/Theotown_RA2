@@ -1,0 +1,20 @@
+[
+  {
+    "id": "$ra2.na.msl_idle",
+    "author": "Westwood",
+    "title": "Nuclear Missile Silo (Idle)[zh]核弹发射井（待机）",
+    "text": "Nuclear Silo counting down.[zh]核弹发射井，正在紧张装填中，请稍候。",
+    "type": "decoration",
+    "category": "$ra2.na.supp.cat",
+    "ordinal": 100,
+    "width": 3,
+    "height": 3,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "NAMSL_IDLE_bmp.png"}
+    ],
+    "frames winter": [
+      {"bmp": "NAMSL_IDLE_bmp.png"}
+    ]
+  }
+]

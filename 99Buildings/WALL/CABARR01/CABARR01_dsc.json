@@ -1,0 +1,20 @@
+[
+  {
+    "id": "$ra2.wall.cabarr01",
+    "author": "Westwood",
+    "title": "Anti-Tank Barricade A[zh]反坦克拒马 A",
+    "text": "Steel Czech hedgehog anti-tank obstacle.[zh]钢制反坦克拒马（斜向），海滩与路口防线经典造景。",
+    "type": "decoration",
+    "category": "$ra2.wall.cat",
+    "ordinal": 100,
+    "width": 1,
+    "height": 1,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "CABARR01_bmp.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CABARR01_w_bmp.png"}
+    ]
+  }
+]

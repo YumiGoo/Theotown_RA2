@@ -1,0 +1,20 @@
+[
+  {
+    "id": "$ra2.land.canewy04_base",
+    "author": "Westwood",
+    "title": "Statue of Liberty (Star Fort)[zh]自由女神像（星形要塞底座）",
+    "text": "Statue of Liberty atop the 11-pointed Fort Wood star pedestal.[zh]带原版十一角星形要塞底座（Fort Wood）的自由女神像完整版！",
+    "type": "decoration",
+    "category": "$ra2.land.cat",
+    "ordinal": 20,
+    "width": 6,
+    "height": 6,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "CANEWY04_BASE_bmp.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CANEWY04_BASE_w_bmp.png"}
+    ]
+  }
+]

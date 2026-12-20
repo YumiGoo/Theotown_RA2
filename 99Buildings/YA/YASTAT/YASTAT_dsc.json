@@ -1,0 +1,34 @@
+[
+  {
+    "id": "$ra2.ya.stat",
+    "author": "Westwood",
+    "title": "Yuri Statue[zh]尤里雕像",
+    "text": "Yuri Statue. Devilman heat-ray eyes![zh]尤里雕像，恶魔人的眼发射热光线！",
+    "type": "decoration",
+    "category": "$ra2.ya.supp.cat",
+    "ordinal": 110,
+    "width": 2,
+    "height": 2,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "YASTAT_rot_0.png"},
+      {"bmp": "YASTAT_rot_1.png"},
+      {"bmp": "YASTAT_rot_2.png"},
+      {"bmp": "YASTAT_rot_3.png"},
+      {"bmp": "YASTAT_rot_4.png"},
+      {"bmp": "YASTAT_rot_5.png"},
+      {"bmp": "YASTAT_rot_6.png"},
+      {"bmp": "YASTAT_rot_7.png"}
+    ],
+    "frames winter": [
+      {"bmp": "YASTAT_rot_0.png"},
+      {"bmp": "YASTAT_rot_1.png"},
+      {"bmp": "YASTAT_rot_2.png"},
+      {"bmp": "YASTAT_rot_3.png"},
+      {"bmp": "YASTAT_rot_4.png"},
+      {"bmp": "YASTAT_rot_5.png"},
+      {"bmp": "YASTAT_rot_6.png"},
+      {"bmp": "YASTAT_rot_7.png"}
+    ]
+  }
+]

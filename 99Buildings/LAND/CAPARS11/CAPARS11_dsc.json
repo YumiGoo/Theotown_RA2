@@ -1,0 +1,27 @@
+[
+  {
+    "id": "$ra2.land.capars11",
+    "author": "Westwood",
+    "title": "Arc de Triomphe[zh]巴黎凯旋门",
+    "text": "Paris Arc de Triomphe.[zh]巴黎凯旋门，香榭丽舍大街尽头的经典地标。",
+    "type": "decoration",
+    "category": "$ra2.land.cat",
+    "ordinal": 330,
+    "width": 3,
+    "height": 4,
+    "draw ground": true,
+    "rotation aware": true,
+    "frames": [
+      {"bmp": "CAPARS11_bmp.png"},
+      {"bmp": "CAPARS11_bmp_mir.png"},
+      {"bmp": "CAPARS11_bmp.png"},
+      {"bmp": "CAPARS11_bmp_mir.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CAPARS11_w_bmp.png"},
+      {"bmp": "CAPARS11_w_bmp_mir.png"},
+      {"bmp": "CAPARS11_w_bmp.png"},
+      {"bmp": "CAPARS11_w_bmp_mir.png"}
+    ]
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "$ra2.land.camex04",
+    "author": "Westwood",
+    "title": "Mayan Large Temple[zh]玛雅大神庙",
+    "text": "Mayan large stone temple.[zh]玛雅大型石砌神庙遗址。",
+    "type": "decoration",
+    "category": "$ra2.land.cat",
+    "ordinal": 320,
+    "width": 4,
+    "height": 4,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "CAMEX04_bmp.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CAMEX04_w_bmp.png"}
+    ]
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "$ra2.na.bar",
+    "author": "Westwood",
+    "title": "Soviet Barracks[zh]苏军兵营",
+    "text": "Soviet Barracks, not Hand of Nod.[zh]苏军兵营，并非Nod之手。",
+    "type": "decoration",
+    "category": "$ra2.na.main.cat",
+    "ordinal": 40,
+    "width": 2,
+    "height": 2,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "NABAR_bmp.png"}
+    ],
+    "frames winter": [
+      {"bmp": "NABAR_w_bmp.png"}
+    ]
+  }
+]

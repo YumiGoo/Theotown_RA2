@@ -1,0 +1,48 @@
+[
+  {
+    "id": "$ra2.ya.ref.anim",
+    "type": "animation",
+    "width": 2,
+    "height": 2,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "YAREF_bmp_000000.png"},
+      {"bmp": "YAREF_bmp_000001.png"}
+    ]
+  },
+  {
+    "id": "$ra2.ya.ref.anim.winter",
+    "type": "animation",
+    "width": 2,
+    "height": 2,
+    "speed": 1.0,
+    "handle interpolation": 2,
+    "frames": [
+      {"bmp": "YAREF_w_bmp_000000.png"},
+      {"bmp": "YAREF_w_bmp_000001.png"}
+    ]
+  },
+  {
+    "id": "$ra2.ya.ref",
+    "author": "Westwood",
+    "title": "Slave Miner[zh]奴隶矿场",
+    "text": "Slave Miner. Capitalism at its finest.[zh]奴隶矿场，自带矿车还能白嫖奴隶，资本家看了直呼内行。",
+    "type": "decoration",
+    "category": "$ra2.ya.main.cat",
+    "ordinal": 40,
+    "width": 2,
+    "height": 2,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "dummy.png"}
+    ],
+    "preview frames": [
+      {"bmp": "YAREF_bmp_000000.png"}
+    ],
+    "animation": [
+      {"id": "$ra2.ya.ref.anim", "x": 0, "y": -26},
+      {"id": "$ra2.ya.ref.anim.winter", "in winter": true, "x": 0, "y": -26}
+    ]
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "id": "$ra2.land.casydn03",
+    "author": "Westwood",
+    "title": "Sydney Opera House[zh]悉尼歌剧院",
+    "text": "Sydney Opera House. Watch out for Yuri's Boomers![zh]悉尼歌剧院，澳洲海湾明珠，记得防着尤里雷鸣潜艇。",
+    "type": "decoration",
+    "category": "$ra2.land.cat",
+    "ordinal": 260,
+    "width": 6,
+    "height": 4,
+    "draw ground": true,
+    "rotation aware": true,
+    "frames": [
+      {"bmp": "CASYDN03_bmp.png"},
+      {"bmp": "CASYDN03_bmp_mir.png"},
+      {"bmp": "CASYDN03_bmp.png"},
+      {"bmp": "CASYDN03_bmp_mir.png"}
+    ],
+    "frames winter": [
+      {"bmp": "CASYDN03_w_bmp.png"},
+      {"bmp": "CASYDN03_w_bmp_mir.png"},
+      {"bmp": "CASYDN03_w_bmp.png"},
+      {"bmp": "CASYDN03_w_bmp_mir.png"}
+    ]
+  }
+]

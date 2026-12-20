@@ -1,0 +1,22 @@
+[
+  {
+    "id": "$ra2.ya.bnk",
+    "author": "Westwood",
+    "title": "Yuri Tank Bunker[zh]坦克碉堡（空）",
+    "text": "Yuri Tank Bunker. But it's empty.[zh]尤里坦克碉堡，快摇个磁能装进来。",
+    "type": "decoration",
+    "category": "$ra2.ya.tbnk.cat",
+    "ordinal": 10,
+    "width": 2,
+    "height": 2,
+    "draw ground": true,
+    "frames": [
+      {"bmp": "YABNK_rot_0.png"},
+      {"bmp": "YABNK_rot_1.png"}
+    ],
+    "frames winter": [
+      {"bmp": "YABNK_w_rot_0.png"},
+      {"bmp": "YABNK_w_rot_1.png"}
+    ]
+  }
+]
