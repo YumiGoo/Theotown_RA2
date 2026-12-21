@@ -32,8 +32,11 @@
 
 ### 安装
 1. 将整个 `RA2` 文件夹放入 TheoTown 的 `plugins` 插件目录：
-   - **Windows / Steam**：`C:\Users\<你的用户名>\TheoTown\plugins\RA2`
-   - **Android / 移动端**：`TheoTown/plugins/RA2`
+   - **Windows（Steam / 独立版）**：`C:\Users\<你的用户名>\TheoTown\plugins\RA2`（可按 `Win + R` 输入 `%USERPROFILE%\TheoTown\plugins` 直达）
+   - **macOS**：`/Users/<你的用户名>/TheoTown/plugins/RA2`
+   - **Android**：`Android/data/info.flowersoft.theotown.theotown/files/plugins/RA2`（高版本安卓受限时可用 ZArchiver 或游戏内自带文件管理器导入）
+   - **iOS**：通过系统「文件」App（或 iTunes / Finder 文件共享）放入 `TheoTown/plugins/RA2`
+   - **通用定位方式**：如果找不到目录，可在游戏内 **地区界面 → 菜单 → 文件管理器 → plugins** 直接查看或导入。
 2. 重启游戏，在插件列表中确认 **RA2YR** 已启用。
 
 ### 使用说明
